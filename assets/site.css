@@ -312,3 +312,11 @@ html.rv-on .rv:not(.in){ opacity:0; transform:translateY(16px); }
   footer.foot a, .crumb a{display:inline-block;padding:8px 0}
   .link, button.link{padding-block:9px}
 }
+/* Contact (launch, 2 Dec): assets/contact.js fills #c-extra (the message box) after the first paint; hold its space so
+   the form does not jump (CLS 0.155 at 390 on slow first paints). Heights are the default topic's message box. */
+#c-extra:empty{min-height:134.3px}
+@media (max-width:640px){ #c-extra:empty{min-height:129.6px} }
+/* The lead under the contact headline is also written by contact.js: reserve its lines (line-height is 1.4em). */
+#c-lead:empty{min-height:4.2em}
+@media (max-width:380px){ #c-lead:empty{min-height:5.6em} }
+@media (min-width:521px) and (max-width:640px){ #c-lead:empty{min-height:2.8em} }
