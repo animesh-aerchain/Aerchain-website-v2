@@ -1,0 +1,187 @@
+/* Aerchain site · depth, colour and motion lift (design audit, 28 Nov 2026).
+   Loaded after site.css and pages.css. Answers: too beige, too flat, orange not popping, no motion. */
+
+/* ---------- 1. Colour: cleaner stone, warmer light on dark ---------- */
+:root{
+  --s50:#F6F6F3; --s100:#EAE9E4; --s200:#DEDDD6;       /* lighter, less beige stone (was F2F1ED / DCDAD2 / D0CFC7) */
+  --ink-glow:radial-gradient(70% 80% at 0% 0%, rgba(255,255,255,.045), rgba(255,255,255,0) 70%);   /* neutral light from the top-left; orange is a point, never a wash */
+  --lift: drop-shadow(0 1px 1px rgba(17,17,16,.05)) drop-shadow(2px 10px 14px rgba(17,17,16,.07)) drop-shadow(6px 28px 36px rgba(17,17,16,.07));
+  --lift-d: drop-shadow(0 1px 0 rgba(255,255,255,.04)) drop-shadow(4px 22px 34px rgba(0,0,0,.55));
+  --t-fast:.25s; --t-mid:.5s; --t-slow:1.1s;
+}
+body{ background:var(--s50); }
+.s-page{ background:var(--s50); }
+.s-alt{ background:var(--s100); }
+.s-mid{ background:var(--s200); }
+
+/* Dark sections: graphite with a quiet light from the top-left (plan 2.5: no pointer glow, no orange wash) */
+.s-dark{ background:var(--ink-glow), var(--s1400); }
+.s-ink{ background:var(--ink-glow), var(--s1500); }
+.s-dark2{ background:var(--ink-glow), var(--s1300); }
+.s-steel{ background:var(--ink-glow), var(--st1); }
+/* seams keep the site.css hairline field; the orange bar is gone (plan 2.5) */
+
+/* ---------- 2. Orange that pops (one event per view) ---------- */
+.nav-cta.btn-ink, .is-dark .nav-cta.btn-ink{ background:var(--blaze); color:var(--s1500); box-shadow:0 6px 18px rgba(245,90,0,.28); }
+.nav-cta.btn-ink:hover, .is-dark .nav-cta.btn-ink:hover{ background:var(--b700); }
+.btn-ink .ar{ background:var(--blaze); color:var(--s1500); }
+.dark .btn-stone .ar, .on-dark .btn-stone .ar, .btn-stone .ar{ background:var(--blaze); color:var(--s1500); }
+.btn-sig{ background:var(--blaze); color:var(--s1500); }
+.btn-sig:hover{ background:var(--b700); }
+.link .ar, .ilink .ar{ color:var(--b1000); transition:transform var(--t-fast) var(--ease); display:inline-block; }
+.dark .link .ar, .on-dark .link .ar{ color:var(--b700); }
+.link:hover .ar{ transform:translateX(4px); }
+/* the first figure in a dark proof row carries the light */
+.s-ink .measures .stat:first-child .n-xl, .s-dark .measures .stat:first-child .n-xl, .s-ink .stats .stat:first-child .n-xl{ color:var(--hot); }
+/* lens: orange figures on light need the AA orange */
+.ln-stats .lk b{ color:var(--b1000); }
+
+/* ---------- 3. Depth: shadows that follow the chamfer ---------- */
+/* clip-path cuts box-shadow, so the shadow goes on the parent and follows the cut corner */
+:where(.hub, body:not([data-page="trust"]):not([data-page="spendos"]) .doors, .pains, .bns, .sgs, .cal-s, .icats, .plays, .marks, .grid .r, .r, .split2 .r, .live-w, .two, .stack, .form-w, .thx-g, .tabs, .walk, .lens, .ln-r-w, .fcw):has(> .cham){ filter:var(--lift); }
+.dark :where(.hub, body:not([data-page="trust"]):not([data-page="spendos"]) .doors, .pains, .thx-g, .r):has(> .cham), body:not([data-page="trust"]):not([data-page="spendos"]) .s-ink :where(.doors):has(> .cham), body:not([data-page="trust"]):not([data-page="spendos"]) .s-dark :where(.doors, .hub):has(> .cham){ filter:var(--lift-d); }
+.hc, body:not([data-page="trust"]):not([data-page="spendos"]) .door, .pain, .wc, .bn, .sg, .cal-i, .lx-r, .oc{ background:var(--paper); }
+body:not([data-page="trust"]):not([data-page="spendos"]) .door.next{ background:radial-gradient(70% 90% at 100% 0%, rgba(245,90,0,.28), transparent 70%), linear-gradient(160deg, var(--s1200), var(--s1500) 70%), var(--s1500); }
+body:not([data-page="trust"]):not([data-page="spendos"]) .door, .hc, .pain, .bn, .sg, .lx-r, .rl2, .cal-i{ position:relative; }
+/* hover: the chamfer closes by 4px (plan 2.5). No lifts, no orange rules. */
+@property --cc{ syntax:'<length>'; inherits:false; initial-value:0px; }
+a.cham, a.hc, a.door, a.pain, .hc, body:not([data-page="trust"]):not([data-page="spendos"]) .door, .bn, .sg{ transition:--cc .3s cubic-bezier(.16,1,.3,1); }
+a.cham:hover, a.hc:hover, a.door:hover, a.pain:hover, a.bn:hover, a.sg:hover{ --cc:4px; }
+a.cham:active, a.hc:active, a.door:active{ transform:translateY(1px); }
+/* dark cards: lit from the top-left, warm edge on hover */
+.thx-c{ background:linear-gradient(165deg, var(--s1100), var(--s1300)), var(--s1300); box-shadow:inset 1px 1px 0 rgba(255,255,255,.08), 0 30px 60px rgba(0,0,0,.35); }
+.thx-c.hu{ background:linear-gradient(165deg, #3a2a20, var(--s1300) 70%), var(--s1300); box-shadow:inset 3px 0 0 var(--hot), inset 1px 1px 0 rgba(255,255,255,.08), 0 30px 60px rgba(0,0,0,.35); }
+.lx-r{ box-shadow:0 1px 2px rgba(17,17,16,.05), 0 8px 24px rgba(17,17,16,.05); }
+.lx-r .ag a{ text-decoration:underline; text-decoration-color:var(--s300); text-underline-offset:3px; }
+.lx-r .ag a:hover{ text-decoration-color:var(--blaze); }
+.lx-r .ag{ font-size:var(--fs-small); color:var(--s800); }
+.stat{ position:relative; }
+.ln-r{ box-shadow:var(--float); }
+.ln-inds button{ transition:background .2s, color .2s, box-shadow .2s; }
+.ln-inds button[aria-checked="true"]{ box-shadow:0 8px 18px rgba(17,17,16,.25), inset 0 -2px 0 var(--blaze); }
+
+/* ---------- 4. Material: photo heros with ribbed glass ---------- */
+.ph.has-img{ overflow:hidden; }
+.ph-img{ position:absolute; z-index:0; top:88px; right:0; bottom:0; width:44%; background-size:cover; background-position:center; background-repeat:no-repeat; --c:56px;
+  clip-path:polygon(0 0,100% 0,100% 100%,var(--c) 100%,0 calc(100% - var(--c))); overflow:hidden; }
+.ph-img::before{ content:""; position:absolute; inset:-4%; background:inherit; animation:kb 22s var(--ease) both; }
+.ph-img::after{ content:""; position:absolute; inset:0; pointer-events:none;
+  background:repeating-linear-gradient(90deg, rgba(255,255,255,.10) 0 1px, rgba(255,255,255,0) 1px 14px, rgba(17,17,16,.16) 14px 15px, rgba(17,17,16,0) 15px 28px),
+             linear-gradient(90deg, rgba(17,17,16,.35), rgba(17,17,16,0) 40%), linear-gradient(0deg, rgba(17,17,16,.35), rgba(17,17,16,0) 45%); }
+.ph-img .cap{ position:absolute; right:20px; bottom:20px; z-index:2; color:var(--s50); }
+@keyframes kb{ from{ transform:scale(1.08); } to{ transform:scale(1); } }
+.ph.has-img .r{ z-index:2; }
+.ph.has-img .r > *{ position:relative; }
+.dark.ph.has-img .ph-img{ top:80px; width:56%; clip-path:none; }
+.dark.ph.has-img .ph-img::after{ background:repeating-linear-gradient(90deg, rgba(255,255,255,.06) 0 1px, rgba(255,255,255,0) 1px 14px, rgba(0,0,0,.18) 14px 15px, rgba(0,0,0,0) 15px 28px),
+             linear-gradient(90deg, var(--s1400) 0, rgba(27,27,25,.6) 30%, rgba(27,27,25,.1) 70%), linear-gradient(0deg, rgba(27,27,25,.8), rgba(27,27,25,0) 40%); }
+.s-ink.ph.has-img .ph-img::after{ background:repeating-linear-gradient(90deg, rgba(255,255,255,.06) 0 1px, rgba(255,255,255,0) 1px 14px, rgba(0,0,0,.18) 14px 15px, rgba(0,0,0,0) 15px 28px),
+             linear-gradient(90deg, var(--s1500) 0, rgba(17,17,16,.6) 30%, rgba(17,17,16,.1) 70%), linear-gradient(0deg, rgba(17,17,16,.85), rgba(17,17,16,0) 40%); }
+.ph-vid{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+@media (max-width:900px){
+  .ph-img{ top:auto; width:100%; height:300px; --c:40px; clip-path:polygon(0 0,100% 0,100% 100%,0 100%); }
+  .ph-img::after{ background:linear-gradient(180deg, var(--s50), rgba(246,246,243,0) 50%), repeating-linear-gradient(90deg, rgba(255,255,255,.10) 0 1px, transparent 1px 14px, rgba(17,17,16,.14) 14px 15px, transparent 15px 28px); }
+  .dark.ph.has-img .ph-img{ top:auto; width:100%; }
+  .ph.has-img:has(.grid.solo){ padding-bottom:380px; }
+  .dark.ph.has-img .ph-img::after{ background:linear-gradient(180deg, var(--s1400), rgba(27,27,25,.2) 60%), repeating-linear-gradient(90deg, rgba(255,255,255,.06) 0 1px, transparent 1px 14px); }
+  .s-ink.ph.has-img .ph-img::after{ background:linear-gradient(180deg, var(--s1500), rgba(17,17,16,.2) 60%); }
+  .ph.has-img{ padding-bottom:calc(72px + 120px); }
+  .ph.has-img .r{ margin-top:24px; }
+}
+
+/* ---------- 5. Type: fewer small mono labels ---------- */
+.micro{ font-size:var(--fs-mono); letter-spacing:.1em; }
+.lx-r .a .cats, .bn .cats{ font-size:var(--fs-small); line-height:1.4; color:var(--s800); }
+.btn-s{ height:44px; }
+.nav .nav-cta.btn-s{ height:40px; }
+
+/* ---------- 6. Motion ---------- */
+.st-live{ position:relative; padding-left:14px !important; }
+.st-live::before{ content:""; position:absolute; left:5px; top:50%; width:5px; height:5px; margin-top:-2.5px; border-radius:50%; background:var(--ok); animation:pulse 2.4s ease-out infinite; }
+@keyframes pulse{ 0%{ box-shadow:0 0 0 0 rgba(47,107,64,.5); } 70%,100%{ box-shadow:0 0 0 6px rgba(47,107,64,0); } }
+.field-drift{ animation:drift 30s linear infinite; }
+@keyframes drift{ to{ background-position:0 120px; } }
+.ph.s-dark .itile, .ph.s-ink .itile{ animation:drift 40s linear infinite; }
+.tag-need, .need .tag{ position:relative; }
+.tag-need::after{ content:""; position:absolute; inset:-3px; border:1px solid var(--blaze); border-radius:inherit; opacity:0; animation:ring 2.8s var(--ease) infinite; }
+@keyframes ring{ 0%{ opacity:.7; transform:scale(.96); } 80%,100%{ opacity:0; transform:scale(1.12); } }
+.qa summary .pl, .qa summary::after{ transition:transform var(--t-fast) var(--ease); }
+.nl{ position:relative; }
+.nl::after{ content:""; position:absolute; left:12px; right:12px; bottom:6px; height:1px; background:currentColor; transform:scaleX(0); transform-origin:left; transition:transform var(--t-fast) var(--ease); }
+.nl:hover::after{ transform:scaleX(1); }
+.btn-ink, .btn-sig, .nav-cta{ position:relative; overflow:hidden; }
+.btn-sig::after, .nav-cta::after{ content:""; position:absolute; top:0; bottom:0; left:-60%; width:40%; background:linear-gradient(100deg, transparent, rgba(255,255,255,.45), transparent); transform:skewX(-20deg); transition:left .7s var(--ease); }
+.btn-sig:hover::after, .nav-cta:hover::after{ left:120%; }
+/* Lab flow composer */
+.fc{ background:linear-gradient(165deg, var(--s1200), var(--s1400)), var(--s1400); padding:28px; --c:40px; color:var(--s50); box-shadow:inset 1px 1px 0 rgba(255,255,255,.08); }
+.fc-rows{ display:flex; flex-direction:column; }
+.fc-r{ display:grid; grid-template-columns:minmax(0,2.2fr) auto minmax(0,1.6fr) minmax(0,2.2fr); grid-template-rows:auto auto; gap:6px 24px; align-items:center; padding:18px 0; border-bottom:1px solid rgba(255,255,255,.1); transition:opacity .3s; }
+.fc-r.off .fc-lim{ opacity:.4; }
+.fc-n{ display:flex; flex-direction:column; gap:2px; grid-row:span 2; }
+.fc-n b{ font-weight:500; font-size:var(--fs-lead); }
+.fc-n .bs, .fc-lim .bs{ color:var(--s400); }
+.fc-lv{ display:inline-flex; padding:3px; border-radius:999px; background:rgba(255,255,255,.08); grid-row:span 2; }
+.fc-lv button{ padding:8px 14px; min-height:36px; border-radius:999px; font-weight:600; font-size:var(--fs-small); color:var(--s300); transition:background .25s, color .25s; }
+.fc-lv button[aria-pressed="true"]{ background:var(--s50); color:var(--s1500); }
+.fc-lim{ display:flex; flex-direction:column; gap:6px; grid-row:span 2; }
+.fc-lim b{ color:var(--s50); font-weight:500; }
+.fc-lim input{ accent-color:var(--blaze); width:100%; }
+.fc-bar{ display:flex; height:12px; background:rgba(255,255,255,.06); }
+.fc-bar i{ display:block; height:100%; transition:width .6s var(--ease); }
+.fc-bar .a{ background:var(--s50); }
+.fc-bar .p{ background:var(--hot); }
+.fc-c{ color:var(--s400); font-size:var(--fs-small); }
+.fc-sum{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; padding-top:28px; }
+.fc-sum div{ display:flex; flex-direction:column; gap:6px; }
+.fc-sum .n{ font-weight:300; font-size:var(--fs-h1); line-height:1; letter-spacing:-.02em; font-variant-numeric:tabular-nums; }
+.fc-sum .hot{ color:var(--hot); }
+.fc-sum .bs{ color:var(--s300); max-width:30ch; }
+.fc-how{ color:var(--s400); margin-top:20px; }
+@media (max-width:900px){ .fc-r{ grid-template-columns:1fr auto; } .fc-n{ grid-row:auto; grid-column:1 / -1; } .fc-lv{ grid-row:auto; } .fc-lim{ grid-row:auto; grid-column:1 / -1; } .fc-bar, .fc-c{ grid-column:1 / -1; } .fc-sum{ grid-template-columns:1fr; } .fc-sum .n{ font-size:var(--fs-h2); } .fc{ padding:20px 16px; } }
+/* contact: security pack gate */
+.form .pack{ background:var(--s50); padding:16px; border-left:3px solid var(--blaze); display:grid; gap:6px; }
+.form .err{ color:var(--b1100); font-weight:500; }
+.form [aria-invalid="true"]{ border-color:var(--b1100) !important; box-shadow:0 0 0 3px rgba(196,61,0,.15); }
+/* home router link row */
+.rt-ft{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px 24px; align-items:baseline; }
+
+/* figures that just changed with the lens glow once */
+.upd .bn .v, .upd .lx-r .m b, .upd .lx-sum b{ animation:flash 1.1s var(--ease); }
+@keyframes flash{ 0%{ color:var(--blaze); text-shadow:0 0 18px rgba(245,90,0,.35); } 100%{ text-shadow:none; } }
+@media (prefers-reduced-motion:reduce){
+  .ph-img::before, .field-drift, .ph .itile, .st-live::before, .tag-need::after{ animation:none; }
+  a.cham, a.hc, a.door, a.pain, .hc, .door, .bn, .sg{ transition:none; }
+}
+
+/* ---------- 7. The exit: a stone closing section (plan 2.4). One headline, one sentence, one Ink button, two text links. ---------- */
+.closer{ background:var(--s100); color:var(--s1500); }
+.closer.grain::after{ opacity:.05; }
+.closer .wrap{ position:relative; z-index:1; }
+.closer .tone2{ color:var(--s800); }
+.closer .t2{ color:var(--s900); }
+.closer .closer-top{ margin-bottom:0 !important; }
+.closer .closer-top:has(+ .doors){ margin-bottom:72px !important; }
+.closer .btn-ink .ar{ background:var(--blaze); color:var(--s1500); }
+.closer-links{ display:flex; flex-wrap:wrap; gap:12px 32px; margin-top:32px; max-width:none; }
+.closer-links .link{ font-size:var(--fs-body); }
+.closer :where(.doors):has(> .cham){ filter:var(--lift); }
+
+/* 8. Small feedback motions: free-mail gate nudges once; leak rows fade in when a filter re-renders them */
+@media (prefers-reduced-motion: no-preference){
+  .form .err:not([hidden]){ animation:nudge .42s var(--ease) 1; }
+  @keyframes nudge{ 0%,100%{ transform:translateX(0); } 20%{ transform:translateX(-6px); } 45%{ transform:translateX(5px); } 70%{ transform:translateX(-3px); } }
+  .lx-r{ animation:rowin .36s var(--ease) backwards; }
+  .lx-r:nth-child(2){ animation-delay:.03s } .lx-r:nth-child(3){ animation-delay:.06s } .lx-r:nth-child(4){ animation-delay:.09s } .lx-r:nth-child(n+5){ animation-delay:.12s }
+  @keyframes rowin{ from{ opacity:0; transform:translateY(6px); } to{ opacity:1; transform:none; } }
+}
+
+/* Mock decision cards (agent pages, Aiera, integrations): the options read as a static line, not as buttons (1 Dec 2026, round 2) */
+.dcard .acts{ display:block; font:500 12px/1.5 var(--mono); letter-spacing:.08em; text-transform:uppercase; color:rgba(242,241,237,.6); }
+.dcard .acts::before{ content:"Your call · "; }
+.dcard .acts span, .dcard .acts span:first-child{ all:unset; display:inline; color:var(--s50); }
+.dcard .acts span + span::before{ content:" or "; color:rgba(242,241,237,.6); }
+
+/* Nav call to action (1 Dec, round 3): white label on the deeper Blaze step, so it reads and stands out. Ask Aiera lives only in the floater. */
+.nav-cta.btn-ink, .is-dark .nav-cta.btn-ink{ background:var(--b900, #DE4A00); color:#fff; font-weight:600; box-shadow:0 6px 18px rgba(222,74,0,.32); }
+.nav-cta.btn-ink:hover, .is-dark .nav-cta.btn-ink:hover{ background:var(--b1000, #C43D00); color:#fff; }
+.nav .ask{ display:none; }

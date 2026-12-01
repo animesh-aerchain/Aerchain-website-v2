@@ -1,0 +1,49 @@
+/* Narrated walkthroughs (lab.html) and small helpers for the agent pages. Owner: Engineer 4.
+   Uses only the shared tokens; the product panel itself (.panel) is styled in pages.css. */
+
+/* Two text links under a closing button (fallback until the shared style lands) */
+:where(.next-links){ display:flex; flex-wrap:wrap; gap:12px 24px; margin-top:4px; }
+
+/* ---------- Hero index of the five walkthroughs ---------- */
+.wk-index{ background:var(--paper); padding:8px 24px; --c:32px; box-shadow:var(--raised); }
+.wk-index ol{ counter-reset:wki; }
+.wk-index li{ counter-increment:wki; border-bottom:1px solid var(--s200); }
+.wk-index li:last-child{ border-bottom:0; }
+.wk-index a{ display:grid; grid-template-columns:32px 1fr; gap:8px; padding:16px 0; font-size:var(--fs-body); line-height:1.35; font-weight:500; color:var(--s1500); }
+.wk-index a::before{ content:counter(wki); font-family:var(--mono); font-size:var(--fs-mono); color:var(--s800); padding-top:3px; }
+.wk-index a:hover{ color:var(--s900); }
+
+/* ---------- Walkthrough: sticky panel left, narration right ---------- */
+.wk{ display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:24px; align-items:start; }
+.wk-stage{ grid-column:1 / span 6; position:sticky; top:112px; }
+.wk-side{ grid-column:8 / span 5; display:grid; gap:24px; align-content:start; }
+
+.wk-frames{ counter-reset:wkf; border-top:1px solid var(--s300); }
+.wk-frames li{ counter-increment:wkf; display:grid; grid-template-columns:32px minmax(0,1fr); gap:8px; padding:16px 0 16px 16px; border-bottom:1px solid var(--s300); border-left:2px solid transparent; color:var(--s1500); transition:color .3s var(--ease), border-color .3s var(--ease); }
+.wk-frames li::before{ content:counter(wkf); font-family:var(--mono); font-size:var(--fs-mono); color:var(--s800); padding-top:4px; }
+.wk-frames p{ font-size:var(--fs-body); line-height:1.5; max-width:46ch; }
+
+/* Script running: the current frame is ink with a bar; the others step back but stay readable */
+.wk-js .wk-frames li{ color:var(--s800); }
+.wk-js .wk-frames li.is-on{ color:var(--s1500); border-left-color:var(--s1500); }
+.wk-js .wk-frames li.is-on::before{ color:var(--s1500); }
+
+.wk-js .panel-rows > li{ transition:opacity .4s var(--ease); }
+.wk-js .panel-rows > li.wk-later{ opacity:.34; }   /* launch fix B14e (2 Dec): was .28. Lab scene parts: kit-agents.css */
+
+.wk-close{ font-weight:500; font-size:var(--fs-body); padding-left:18px; position:relative; max-width:46ch; }
+.wk-close::before{ content:""; position:absolute; left:0; top:.55em; width:8px; height:8px; background:var(--s1500); }
+
+.wk-ctl{ display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+.wk-ctl .btn{ min-width:84px; }
+.wk-pos{ font-size:var(--fs-small); color:var(--s800); margin-left:8px; }
+
+@media (max-width:900px){
+  .wk-stage, .wk-side{ grid-column:1 / -1; }
+  .wk-stage{ position:static; }
+}
+@media (prefers-reduced-motion: reduce){
+  .wk-stage{ position:static; }
+  .wk-frames li, .panel-rows > li{ transition:none; }
+}
+@media (max-width:900px){ .ph .wk-index{ display:none; } }

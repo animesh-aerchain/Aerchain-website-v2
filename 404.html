@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+/* Set <base> first, so every relative link below works at any depth.
+   /<folder>/404.html     -> that folder (opened directly, or served by a host that keeps the path)
+   *.github.io            -> /<first path part>/ (a project site such as <user>.github.io/aerchain-site/)
+   anything else          -> /  (a custom domain such as www.aerchain.io)
+   Not covered: a user site at <user>.github.io with no repo folder; see README.md. */
+(function () {
+  var p = location.pathname, b = "/";
+  if (/\/404\.html$/.test(p)) b = p.replace(/[^\/]*$/, "");
+  else if (/github\.io$/.test(location.hostname)) { var f = p.split("/").filter(Boolean)[0]; b = f ? "/" + f + "/" : "/"; }
+  document.write('<base href="' + b.replace(/"/g, "%22") + '">');
+})();
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | Aerchain</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/bricolage-grotesque-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/aiera-widget.css">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site-config.js"></script>
+<script src="assets/aiera-widget.js" defer></script>
+<style>
+  .nf{ min-height:min(72vh, 720px); display:grid; align-content:center; padding-top:140px; padding-bottom:96px; }
+  .nf .d-l{ max-width:18ch; }
+  .nf .lead{ margin-top:20px; }
+  .nf-go{ display:flex; flex-wrap:wrap; gap:16px 32px; align-items:center; margin-top:40px; }
+</style>
+</head>
+<body data-page="404">
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
+<section class="sec s-page grain nf" data-nav="light" aria-labelledby="h1">
+  <div class="wrap">
+    <h1 class="d-l" id="h1">This page has moved or never existed.</h1>
+    <p class="lead t2">The address may be from our old site. Start from one of these.</p>
+    <div class="nf-go">
+      <a class="btn btn-ink btn-l" href="./">Home <span class="ar">→</span></a>
+      <a class="link" href="products.html">Products <span class="ar">→</span></a>
+      <a class="link" href="contact.html">Contact <span class="ar">→</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot" data-nav="dark"></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

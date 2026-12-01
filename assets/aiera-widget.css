@@ -1,0 +1,90 @@
+/* Ask Aiera widget (plan 2.7). Self-contained: works on pages without site.css (industries.html, products.html).
+   Sizes use the site's type tokens when present, with the same values as fallbacks. */
+.aiera{ --a-ink:#111110; --a-1400:#1B1B19; --a-1200:#2E2E2C; --a-1100:#383735; --a-50:#F6F6F3; --a-300:#C1BFB8; --a-400:#AFADA7; --a-500:#9C9B95; --a-hot:#FB5006;
+  --a-ff:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif; --a-fm:"Geist Mono",ui-monospace,Menlo,monospace; --a-ease:cubic-bezier(.22,1,.36,1);
+  position:fixed; z-index:90; left:50%; bottom:calc(16px + env(safe-area-inset-bottom, 0px)); transform:translateX(-50%); width:min(560px, calc(100vw - 24px));
+  font-family:var(--a-ff); color:var(--a-50); -webkit-font-smoothing:antialiased; view-transition-name:aiera; transition:opacity .25s var(--a-ease), visibility .25s; }
+.aiera *, .aiera *::before, .aiera *::after{ box-sizing:border-box; }
+.aiera.is-hidden{ opacity:0; visibility:hidden; pointer-events:none; }
+.aiera-sr{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+.aiera-mk{ display:inline-block; width:10px; height:10px; border:1.5px solid var(--a-hot); flex:none; }
+
+/* Resting bar */
+.aiera-bar{ all:unset; box-sizing:border-box; cursor:pointer; width:100%; height:56px; padding:0 12px 0 20px; display:flex; align-items:center; gap:12px; border-radius:999px;
+  background:var(--a-ink); color:var(--a-50); font-family:var(--a-ff); font-size:var(--fs-small, 15px); font-weight:500; line-height:1;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.10), inset 1px 1px 0 rgba(255,255,255,.14), 0 10px 30px rgba(17,17,16,.28), 0 2px 6px rgba(17,17,16,.18); transition:background-color .2s var(--a-ease); }
+.aiera-bar:hover{ background:var(--a-1400); }
+.aiera-bar:focus-visible{ outline:2px solid var(--a-hot); outline-offset:3px; }
+.aiera-bar-t{ flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; color:var(--a-300); }
+.aiera-bar:hover .aiera-bar-t{ color:var(--a-50); }
+.aiera-bar-s{ display:none; }
+.aiera-kbd{ font-family:var(--a-fm); font-size:var(--fs-mono, 12px); letter-spacing:.04em; padding:6px 10px; border-radius:999px; border:1px solid rgba(255,255,255,.18); color:var(--a-400); white-space:nowrap; }
+.aiera.is-open .aiera-bar{ visibility:hidden; }
+
+/* Open panel: grows up from the bar */
+.aiera-pop{ position:absolute; bottom:0; left:50%; width:min(440px, calc(100vw - 24px)); height:min(560px, calc(100vh - 120px)); transform:translateX(-50%);
+  display:flex; flex-direction:column; background:var(--a-ink); color:var(--a-50); border-radius:20px; overflow:hidden;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.10), inset 1px 1px 0 rgba(255,255,255,.12), 0 24px 64px rgba(17,17,16,.40), 0 4px 12px rgba(17,17,16,.2);
+  transform-origin:50% 100%; animation:aiera-up .28s var(--a-ease); }
+.aiera-pop[hidden]{ display:none; }
+@keyframes aiera-up{ from{ opacity:0; transform:translateX(-50%) translateY(12px) scale(.98); } }
+.aiera-hd{ display:flex; align-items:center; justify-content:space-between; gap:12px; padding:14px 14px 14px 20px; border-bottom:1px solid rgba(255,255,255,.08); }
+.aiera-title{ display:inline-flex; align-items:center; gap:10px; font-size:var(--fs-body, 17px); font-weight:500; }
+.aiera-x{ all:unset; cursor:pointer; width:36px; height:36px; display:grid; place-items:center; border-radius:999px; color:var(--a-400); }
+.aiera-x svg{ width:12px; height:12px; }
+.aiera-x:hover{ background:rgba(255,255,255,.08); color:var(--a-50); }
+.aiera-x:focus-visible, .aiera-send:focus-visible, .aiera-q:focus-visible{ outline:2px solid var(--a-hot); outline-offset:2px; }
+.aiera-body{ flex:1; min-height:0; overflow:auto; padding:18px 20px; display:flex; flex-direction:column; gap:14px; }
+.aiera-body p{ margin:0; max-width:none; }
+.aiera-body ul{ list-style:none; margin:0; padding:0; }
+.aiera-body [hidden]{ display:none !important; }
+.aiera-lead{ font-size:var(--fs-small, 15px); line-height:1.5; color:var(--a-300); }
+.aiera-h{ font-family:var(--a-fm); font-size:var(--fs-mono, 12px); letter-spacing:.08em; text-transform:uppercase; color:var(--a-500); }
+.aiera-sug{ display:grid; gap:10px; }
+.aiera-list{ display:grid; gap:6px; }
+.aiera-q{ display:grid; gap:4px; padding:12px 14px; border-radius:12px; background:rgba(255,255,255,.05); color:var(--a-50); text-decoration:none; transition:background-color .2s var(--a-ease); }
+.aiera-q:hover{ background:rgba(255,255,255,.10); }
+.aiera-q span:first-child{ font-size:var(--fs-small, 15px); font-weight:500; line-height:1.35; }
+.aiera-to{ font-size:var(--fs-small, 15px); color:var(--a-400); }
+.aiera-ans{ display:grid; gap:12px; }
+.aiera-ans:empty{ display:none; }
+.aiera-you{ justify-self:end; max-width:85% !important; padding:10px 14px; border-radius:14px 14px 4px 14px; background:var(--a-1100); font-size:var(--fs-small, 15px); line-height:1.4; }
+.aiera-miss{ font-size:var(--fs-small, 15px); line-height:1.5; color:var(--a-300); }
+.aiera-note{ margin-top:auto !important; padding-top:12px; border-top:1px solid rgba(255,255,255,.08); font-size:var(--fs-small, 15px); line-height:1.45; color:var(--a-400); }
+.aiera-form{ display:flex; gap:8px; align-items:center; margin:0; padding:10px 10px 10px 16px; border-top:1px solid rgba(255,255,255,.08); background:var(--a-1400); }
+.aiera-in{ flex:1; min-width:0; height:44px; border:0; outline:0; background:transparent; color:var(--a-50); font-family:var(--a-ff); font-size:var(--fs-body, 17px); }
+.aiera-in::placeholder{ color:var(--a-500); }
+.aiera-form:focus-within{ box-shadow:inset 0 1px 0 var(--a-hot); }
+.aiera-send{ all:unset; cursor:pointer; width:44px; height:44px; border-radius:999px; display:grid; place-items:center; background:var(--a-50); color:var(--a-ink); flex:none; }
+.aiera-send svg{ width:16px; height:16px; }
+.aiera-send:hover{ background:#fff; }
+.aiera-spacer{ height:88px; }
+
+/* Phones: full width less 12px margins; bottom sheet when open */
+@media (max-width:640px){
+  .aiera{ left:12px; right:12px; width:auto; transform:none; bottom:calc(12px + env(safe-area-inset-bottom, 0px)); }
+  .aiera-bar{ height:52px; padding-left:18px; }
+  .aiera-kbd{ display:none; }
+  .aiera.is-open{ left:0; right:0; bottom:0; }
+  .aiera.is-open::before{ content:""; position:fixed; inset:0; background:rgba(17,17,16,.45); }
+  .aiera-pop{ position:fixed; left:0; right:0; bottom:0; width:100%; height:85vh; height:85dvh; transform:none; border-radius:20px 20px 0 0; padding-bottom:env(safe-area-inset-bottom, 0px); animation-name:aiera-sheet; }
+  @keyframes aiera-sheet{ from{ transform:translateY(24px); opacity:0; } }
+  .aiera-spacer{ height:76px; }
+  /* Phones (1 Dec, round 2): a compact pill on the right, so the bar never covers the page */
+  .aiera:not(.is-open){ left:auto; right:12px; }
+  .aiera-bar{ height:48px; padding:0 18px 0 16px; width:auto; }
+  /* the short label is its own element (no font-size:0 text, which the type gate counts as text under 12px) */
+  .aiera-bar-t{ flex:none; }
+  .aiera-bar-l{ display:none; }
+  .aiera-bar-s{ display:inline; font-size:15px; color:var(--a-50); }
+}
+@media (prefers-reduced-motion:reduce){ .aiera, .aiera-pop{ animation:none !important; transition:none !important; } }
+@media print{ .aiera, .aiera-spacer{ display:none !important; } }
+
+/* Touch screens (iPad, phones): no keyboard shortcut hint */
+@media (hover:none) and (pointer:coarse){ .aiera-kbd{ display:none; } }
+
+/* Skip link (launch, 2 Dec). This stylesheet is the one every page loads, including industries.html and products.html,
+   so the rule lives here as well as in site.css. Plain colours: this file does not rely on site.css tokens. */
+.skip{position:absolute;left:16px;top:-48px;z-index:200;padding:10px 16px;background:#111110;color:#F2F1ED;font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:500;line-height:1.4;text-decoration:none}
+.skip:focus{top:12px}

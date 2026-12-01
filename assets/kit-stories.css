@@ -1,0 +1,248 @@
+/* Aerchain depth kit · proof scenes (visual rebuild plan §4.5, batch 5): the six customer stories and customers.html.
+   Loaded after kit.css by those seven pages only. Built by build/depth_stories.py. Every font size is a type token; nothing new.
+   One picture per customer, drawn from what that customer did. Orange: one glimpse per view, attached to an object or a line. */
+
+/* =========================================================================================== hero (K6) */
+/* horizontal blinds over the photo, washed into the section colour on the text side */
+.ks-ph.ph.dark.has-img{ --ph-rgb:27,27,25; }
+.ks-ph.ph.dark.has-img.s-ink{ --ph-rgb:17,17,16; }
+.ks-ph .ph-img.k-photo::after{
+  background:
+    repeating-linear-gradient(180deg, rgba(255,255,255,.07) 0 1px, rgba(255,255,255,.012) 1px 7px, rgba(0,0,0,.16) 7px 8px, transparent 8px 12px),
+    linear-gradient(90deg, rgb(var(--ph-rgb)) 0, rgba(var(--ph-rgb),.62) 26%, rgba(var(--ph-rgb),.08) 64%),
+    linear-gradient(0deg, rgba(var(--ph-rgb),.82), rgba(var(--ph-rgb),0) 42%); }
+@media (max-width:900px){
+  .ks-ph .ph-img.k-photo::after{
+    background:linear-gradient(180deg, rgb(var(--ph-rgb)), rgba(var(--ph-rgb),.25) 55%),
+      repeating-linear-gradient(180deg, rgba(255,255,255,.07) 0 1px, rgba(255,255,255,.012) 1px 7px, rgba(0,0,0,.16) 7px 8px, transparent 8px 12px); }
+}
+/* paper on a dark photo casts a darker shadow */
+.ks-ph .k-hobj .k-doc{ filter:drop-shadow(1px 2px 2px rgba(0,0,0,.3)) drop-shadow(8px 22px 24px rgba(0,0,0,.42)); }
+.ks-ph .k-hobj .k-doc.float, .ks-ph .k-hobj.k-done .k-settle{ filter:drop-shadow(2px 3px 3px rgba(0,0,0,.32)) drop-shadow(16px 46px 36px rgba(0,0,0,.55)); }
+.ks-ph .k-hobj .k-sh{ background:linear-gradient(180deg,#F4F2EC,#E6E3DB); }
+.ks-note{ margin-top:12px; font-size:var(--fs-small); color:var(--s500); max-width:none; }
+.ks-h .k-path path{ stroke:rgba(255,255,255,.5); }
+.ks-h .k-doc .k-path path{ stroke:var(--s400); }
+.ks-h .k-doc .k-path .ink{ stroke:var(--s1500); }
+.ks-h .k-tot .k-st:empty{ gap:0; }
+
+/* Reliance · a requisition raised in SAP runs to the buyer's signature and becomes a PO written back to SAP */
+.ks-reliance{ --k-hh:450px; }
+.ks-reliance .pr{ left:-56px; top:16px; width:286px; --tilt:-1.8deg; }
+.ks-reliance .po{ right:0; top:214px; width:300px; --tilt:.8deg; z-index:2; }
+.ks-reliance .ks-run{ position:absolute; inset:0; }
+.ks-tick{ position:absolute; z-index:3; display:inline-flex; align-items:center; gap:8px; translate:-50% -34px; font-size:var(--fs-small); color:var(--s50); white-space:nowrap;
+  padding:5px 10px; background:rgba(17,17,16,.55); -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px); border-radius:6px; box-shadow:inset 1px 1px 0 rgba(255,255,255,.1); }
+.ks-tick .k-st{ gap:0; }
+.ks-reliance .k-spill{ --sx:16%; --sr:8%; }
+
+/* AB InBev · the invoice on top of its order and its receipt, the match strip filled */
+.ks-ab-inbev{ --k-hh:440px; }
+.ks-ab-inbev .po{ left:-48px; top:14px; width:250px; --tilt:-2.2deg; }
+.ks-ab-inbev .gr{ right:-6px; top:0; width:236px; --tilt:1.6deg; }
+.ks-ab-inbev .inv{ left:56px; top:142px; width:340px; --tilt:.4deg; z-index:3; gap:11px; }
+.ks-ab-inbev .k-match{ gap:18px; }
+.ks-ab-inbev .k-spill{ --sx:14%; --sr:8%; }
+html.k-js .ks-ab-inbev:not(.k-done) .ks-rs::before{ background:transparent; border-color:var(--s900); }
+.ks-rs::before{ transition:background-color .4s var(--ease), border-color .4s var(--ease); }
+
+/* JDE Peet's · a request in plain words over a punch-out catalog, and the order it became in SAP ECC */
+.ks-jde-peets{ --k-hh:450px; }
+.ks-jde-peets .cat{ right:-4px; top:0; width:300px; --tilt:1.4deg; }
+.ks-jde-peets .po{ right:24px; top:214px; width:290px; z-index:2; --tilt:-.6deg; }
+.ks-jde-peets .req{ left:-64px; top:118px; width:270px; --tilt:-2.6deg; z-index:3; }
+.ks-jde-peets .req .k-say{ font-size:var(--fs-body); }
+.ks-tiles{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; }
+.ks-tiles span{ display:grid; place-items:center; height:58px; background:var(--s50); box-shadow:inset 0 0 0 1px var(--s200); }
+.ks-tiles span.on{ background:#fff; box-shadow:inset 0 0 0 1.5px var(--s1500); }
+.ks-tiles svg{ width:42px; height:28px; overflow:visible; }
+.ks-tiles path{ fill:none; stroke:var(--s700); stroke-width:1.2; stroke-linejoin:round; }
+.ks-tiles path.f{ fill:var(--s100); stroke:none; }
+.ks-tiles .on path{ stroke:var(--s1500); }
+.ks-jde-peets .k-spill{ --sx:18%; --sr:6%; }
+
+/* Manjushree · an auction staircase: bids step down past the last price paid */
+.ks-manjushree{ --k-hh:430px; }
+.ks-manjushree .auc{ left:-36px; top:22px; width:min(450px,100%); --tilt:-.8deg; gap:12px; padding:22px 26px 22px 34px; }
+.ks-stair{ position:relative; height:150px; margin:6px 0 2px; }
+.ks-stair .k-path{ position:absolute; inset:0; }
+.ks-stair .k-line{ --k-ink-line:var(--s700); border-top-style:dashed; z-index:1; }
+.ks-stair .k-line > span{ left:0; right:auto; bottom:auto; top:8px; color:var(--s800); }
+.ks-bid{ position:absolute; width:7px; height:7px; translate:-50% -50%; background:var(--s1500); }
+.ks-gap{ position:absolute; left:calc(98% - 1px); top:64%; height:6%; width:3px; background:var(--blaze); }
+.ks-bidders{ display:flex; align-items:center; justify-content:space-between; gap:12px; padding-top:10px; border-top:1px solid var(--s200); color:var(--s800); }
+.ks-sq{ display:flex; gap:5px; }
+.ks-sq i{ width:8px; height:8px; background:var(--s1500); }
+.ks-sq i.off{ background:transparent; box-shadow:inset 0 0 0 1px var(--s900); }
+.ks-manjushree .k-spill{ --sx:12%; --sr:10%; }
+html.k-js .ks-manjushree:not(.k-done) .ks-gap{ opacity:0; }
+.ks-gap{ transition:opacity .4s var(--ease); }
+
+/* Cars24 · invited users as one hundred squares, ninety-nine filled */
+.ks-cars24{ --k-hh:430px; }
+.ks-cars24 .ad{ left:-30px; top:26px; width:min(380px,92%); --tilt:-1deg; gap:14px; }
+.ks-grid{ display:grid; grid-template-columns:repeat(20,minmax(0,1fr)); gap:5px; padding:4px 0; }
+.ks-grid i{ aspect-ratio:1; background:var(--s1500); }
+.ks-grid i.off{ background:transparent; box-shadow:inset 0 0 0 1px var(--s900); }
+.ks-cars24 .req{ right:-8px; top:262px; width:260px; --tilt:2deg; z-index:2; }
+.ks-cars24 .req .k-say{ font-size:var(--fs-body); }
+.ks-cars24 .k-spill{ --sx:14%; --sr:10%; }
+html.k-js .ks-cars24:not(.k-on) .ks-grid i{ background:var(--s200); }
+.ks-grid i{ transition:background-color .9s var(--ease); }
+
+/* food and beverage group · a stack of sourcing events, the top one opened */
+.ks-food-beverage{ --k-hh:450px; }
+.ks-food-beverage .ev{ width:300px; }
+.ks-food-beverage .ev .k-hd{ justify-content:flex-end; }
+.ks-food-beverage .e3{ left:150px; top:0; --tilt:2deg; }
+.ks-food-beverage .e2{ left:96px; top:34px; --tilt:.6deg; }
+.ks-food-beverage .e1{ left:42px; top:70px; --tilt:-1deg; }
+.ks-food-beverage .top{ left:-20px; top:118px; width:330px; --tilt:-.4deg; z-index:3; gap:11px; }
+.ks-bids{ display:grid; gap:5px; margin:2px 0 0; padding:0; list-style:none; }
+.ks-bids li{ height:6px; width:var(--v); background:var(--s300); }
+.ks-bids li.on{ background:var(--s1500); }
+.ks-food-beverage .k-spill{ --sx:12%; --sr:10%; }
+
+/* customers · a measured sheet from one deployment */
+.ks-cu{ --k-hh:400px; }
+.ks-cu .ms{ left:-30px; top:30px; width:min(400px,94%); --tilt:-.8deg; gap:16px; padding:22px 26px 24px 34px; }
+.ks-mrow{ display:grid; gap:6px; padding-top:12px; border-top:1px solid var(--s200); }
+.ks-mrow .n-xl{ font-size:var(--fs-h2); }
+.ks-mrow b{ font-weight:500; font-size:var(--fs-small); color:var(--s900); }
+.ks-cu .k-spill{ --sx:14%; --sr:10%; }
+
+@media (max-width:900px){
+  .ks-h{ max-width:560px; }
+  .ks-reliance .pr, .ks-ab-inbev .po, .ks-manjushree .auc, .ks-cars24 .ad, .ks-cu .ms, .ks-food-beverage .top{ left:0; }
+  .ks-jde-peets .req{ left:0; }
+}
+@media (max-width:640px){
+  .ks-h .k-doc{ font-size:var(--fs-small); }
+  .ks-reliance{ --k-hh-m:400px; } .ks-reliance .ks-run{ display:none; } .ks-reliance .ks-tick{ left:0 !important; top:150px !important; translate:0 0; } .ks-reliance .pr{ width:72%; top:0; } .ks-reliance .po{ width:80%; top:190px; }
+  .ks-ab-inbev{ --k-hh-m:410px; } .ks-ab-inbev .po{ width:62%; } .ks-ab-inbev .gr{ width:52%; right:0; top:24px; } .ks-ab-inbev .po .k-ty, .ks-ab-inbev .gr .k-ty{ display:none; } .ks-ab-inbev .inv{ left:4%; width:92%; top:150px; }
+  .ks-ab-inbev .k-match{ gap:12px; flex-wrap:wrap; }
+  .ks-jde-peets{ --k-hh-m:440px; } .ks-jde-peets .cat{ right:0; width:78%; } .ks-jde-peets .req{ width:76%; top:150px; } .ks-jde-peets .po{ right:0; width:80%; top:270px; }
+  .ks-manjushree{ --k-hh-m:410px; } .ks-manjushree .auc{ width:100%; top:8px; padding:18px 18px 18px 28px; }
+  .ks-cars24{ --k-hh-m:420px; } .ks-cars24 .ad{ width:92%; top:8px; } .ks-cars24 .req{ right:0; width:72%; top:280px; }
+  .ks-food-beverage{ --k-hh-m:420px; } .ks-food-beverage .ev{ width:74%; } .ks-food-beverage .e3{ left:24%; } .ks-food-beverage .e2{ left:16%; } .ks-food-beverage .e1{ left:8%; }
+  .ks-food-beverage .top{ left:0; width:90%; top:110px; }
+  .ks-cu{ --k-hh-m:380px; } .ks-cu .ms{ width:94%; top:8px; }
+}
+
+/* =========================================================================================== results: figure plates (K8) */
+.ks-figs{ margin-top:8px; }
+.ks-fig{ gap:12px; }
+.ks-fig .n-xl{ display:block; }
+.ks-fig > b{ font-size:var(--fs-body); }
+/* labelled bars: the baseline in grey, after in ink, the delta in orange on one plate per row */
+.ks-ch{ display:grid; grid-template-columns:max-content minmax(0,1fr); align-items:center; gap:9px 16px; padding:6px 0 4px; max-width:420px; }
+.ks-br{ display:contents; }
+.ks-br > span{ font-family:var(--mono); font-size:var(--fs-mono); letter-spacing:.02em; color:var(--s800); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.ks-br > i{ display:flex; height:8px; }
+.ks-br b{ display:block; height:100%; width:var(--v); flex:none; background:var(--s300); }
+.ks-br b.ink{ background:var(--s1500); }
+.ks-br b.hot{ background:var(--blaze); }
+.ks-br b.gap{ background:none; box-shadow:inset 0 0 0 1px var(--s400); background-image:repeating-linear-gradient(90deg, var(--s200) 0 2px, transparent 2px 6px); }
+.ks-br b.gr{ transform-origin:0 50%; transition:transform .9s var(--ease); }
+html.k-js [data-k]:not(.k-done) .ks-br b.gr{ transform:scaleX(0); }
+/* line glyphs for figures with no baseline */
+.ks-gl{ display:block; width:100%; max-width:360px; height:auto; overflow:visible; margin:6px 0 4px; }
+.ks-gl rect{ fill:var(--s300); }
+.ks-gl rect.ink{ fill:var(--s1500); }
+.ks-gl .tk{ fill:var(--s700); }
+.ks-gl .ln{ fill:none; stroke:var(--s400); stroke-width:1.5; }
+.ks-gl .ln.ink{ stroke:var(--s1500); }
+.ks-gl .dash{ fill:none; stroke:var(--s600); stroke-width:1; stroke-dasharray:4 4; }
+.ks-gl .nd{ fill:var(--s50); stroke:var(--s900); stroke-width:1; }
+.ks-gl .nd.on{ fill:var(--s1500); stroke:var(--s1500); }
+.ks-gl .nd.hot, .ks-gl .hotb{ fill:var(--blaze); stroke:none; }
+.ks-gl .pl{ fill:var(--s200); }
+.ks-gl .pl.paper{ fill:#FFFFFF; stroke:var(--s300); stroke-width:1; }
+.ks-gl .pl.steel{ fill:#4A4F54; }
+.ks-gl .pl.steelf{ fill:#2B2E31; }
+.ks-gl .sk{ fill:var(--s100); }
+.ks-gl .tile{ fill:var(--s50); stroke:var(--s300); stroke-width:1; }
+.ks-gl .tile.on{ fill:#FFFFFF; stroke:var(--s1500); stroke-width:1.5; }
+/* a day ruler: about ten days, and thirty minutes at its very start */
+.ks-rl{ max-width:360px; }
+.ks-rl .ks-gl{ margin-bottom:0; }
+.ks-rl p{ display:flex; justify-content:space-between; font-family:var(--mono); font-size:var(--fs-mono); letter-spacing:.02em; color:var(--s800); max-width:none; }
+.ks-rl p span:first-child{ color:var(--b1000); }
+
+/* =========================================================================================== before / after: tangled vs straight */
+.ks-ba{ margin-top:48px; }
+.ks-ba .k-stage{ --k-h:400px; }
+.ks-b4{ position:absolute; left:36px; top:34px; width:calc(23% - 36px); display:grid; gap:10px; }
+.ks-lab{ font-weight:500; font-size:var(--fs-body); line-height:1.3; }
+.ks-lab.b{ position:absolute; left:36px; top:calc(72% - 12px); }
+.ks-say{ font-size:var(--fs-small); line-height:1.5; color:var(--s900); max-width:none; }
+.ks-tw{ position:absolute; left:27%; right:4%; top:13%; height:30%; }
+.ks-tg{ position:absolute; inset:0; width:100%; height:100%; overflow:visible; }
+.ks-tg path{ fill:none; stroke:var(--s700); stroke-width:1.5; vector-effect:non-scaling-stroke; }
+.ks-st .k-path path{ stroke-width:2; }
+.ks-end{ position:absolute; width:8px; height:8px; translate:-50% -50%; border:1px solid var(--s800); background:var(--s100); }
+.ks-st.k-thread{ position:absolute; left:27%; right:4%; top:62%; height:20%; }
+.ks-st .k-node{ --k-nbg:var(--s100); }
+.ks-st .k-node > b{ font-size:var(--fs-small); color:var(--s900); }
+.ks-st .k-node.on > b{ color:var(--s1500); }
+html.k-js .ks-ba:not(.k-done) .ks-st .k-node.on::before{ background:var(--k-nbg); border-color:var(--s900); }
+/* the three places the lines differ: a dashed drop from the stage to each note below */
+.ks-col{ position:absolute; top:7%; bottom:-40px; left:calc(27% + 69% * var(--c) / 3); width:1px; z-index:1; pointer-events:none;
+  background:repeating-linear-gradient(180deg, var(--s500) 0 3px, transparent 3px 7px); }
+.ks-caps{ position:relative; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); margin:40px 4% 0 27%; }
+.ks-caps > div{ display:grid; gap:8px; align-content:start; padding:16px 24px 0 0; border-top:1px solid var(--s300); }
+.ks-caps .k-st{ font-weight:500; font-size:var(--fs-body); color:var(--s1500); gap:10px; translate:-4px 0; white-space:normal; }
+.ks-caps .k-st::before{ background:var(--s50); }
+.ks-caps .k-st.k-o::before{ background:var(--blaze); }
+html.k-js .ks-ba:not(.k-done) .ks-caps .k-st.k-resolve::before{ background:var(--s300); border-color:var(--s500); }
+.ks-caps p{ color:var(--s900); }
+@media (max-width:1100px){ .ks-b4{ width:calc(25% - 36px); } }
+@media (max-width:900px){
+  .ks-ba .k-stage{ --k-h:auto; display:grid; gap:14px; }
+  .ks-b4, .ks-lab.b{ position:static; width:auto; }
+  .ks-say{ max-width:60ch; }
+  .ks-tw{ position:relative; left:auto; right:auto; top:auto; height:110px; margin:4px 0 18px; }
+  .ks-st.k-thread{ position:relative; left:auto; right:auto; top:auto; height:84px; margin:0 0 8px; }
+  .ks-col{ display:none; }
+  .ks-caps{ margin:32px 0 0; gap:24px; }
+  .ks-caps > div{ padding-right:0; }
+}
+@media (max-width:640px){
+  .ks-tw{ height:84px; margin-bottom:10px; }
+  .ks-st.k-thread{ height:auto; }
+  .ks-caps{ grid-template-columns:1fr; gap:20px; }
+}
+
+/* =========================================================================================== customers: case files */
+.ks-files .k-stage{ --k-h:auto; display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:32px 28px; padding:48px 40px 64px; }
+.ks-file{ --tilt:0deg; display:flex; flex-direction:column; color:var(--s1500); text-decoration:none; gap:10px; padding:18px 24px 24px 32px; transition:translate .5s var(--ease), filter .5s var(--ease), opacity .6s var(--ease); }
+.ks-file:hover, .ks-file:focus-visible{ translate:0 -4px; filter:var(--k-float); }
+.ks-file:focus-visible{ outline:2px solid var(--s1500); outline-offset:4px; }
+.ks-strip{ display:block; flex:none; height:72px; margin:-18px -24px 8px -32px; background-size:cover; background-position:center 40%; }
+.ks-strip.k-photo::before{ filter:blur(1px) sepia(.35) saturate(1.2); }
+.ks-file .n-xl{ display:block; }
+.ks-file.sm .n-xl{ font-size:var(--fs-h2); }
+.ks-file.sm .h3{ font-size:var(--fs-lead); line-height:1.3; }
+.ks-file p{ color:var(--s900); }
+.ks-file .go{ margin-top:auto; padding-top:14px; border-top:1px solid var(--s200); font-family:var(--mono); font-size:var(--fs-mono); letter-spacing:.12em; text-transform:uppercase; color:var(--s900); display:flex; justify-content:space-between; }
+.ks-file.lg{ gap:14px; padding:18px 32px 28px 40px; }
+.ks-file.lg .ks-strip{ height:auto; flex:1 1 auto; min-height:120px; margin:-18px -32px 12px -40px; }
+.ks-file.lg .ks-ch{ max-width:420px; margin-bottom:4px; }
+.ks-files .f0{ grid-column:1 / span 7; grid-row:1 / span 2; --tilt:-.4deg; }
+.ks-files .f1{ grid-column:8 / span 5; grid-row:1; --tilt:.6deg; }
+.ks-files .f2{ grid-column:8 / span 5; grid-row:2; --tilt:-.3deg; }
+.ks-files .f3{ grid-column:1 / span 5; grid-row:3; --tilt:.4deg; }
+.ks-files .f4{ grid-column:1 / span 5; grid-row:4; --tilt:-.5deg; }
+.ks-files .f5{ grid-column:6 / span 7; grid-row:3 / span 2; --tilt:.3deg; }
+@media (max-width:900px){
+  .ks-files .k-stage{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px 24px; padding:32px 28px 48px; }
+  .ks-files .ks-file{ grid-column:auto; grid-row:auto; }
+  .ks-files .lg{ grid-column:1 / -1; }
+}
+@media (max-width:640px){
+  .ks-files .k-stage{ grid-template-columns:1fr; padding:20px 16px 40px; gap:24px; }
+  .ks-file, .ks-file.lg{ padding:16px 18px 20px 26px; }
+  .ks-strip, .ks-file.lg .ks-strip{ margin:-16px -18px 8px -26px; }
+  .ks-files .ks-file{ --tilt:0deg; }
+}
+@media (prefers-reduced-motion:reduce){ .ks-file{ transition:none; } }

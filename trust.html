@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- seo:start -->
+<title>Procurement AI Security, Privacy, Responsible AI | Aerchain</title>
+<meta name="description" content="How SpendOS keeps each customer&#x27;s data apart, limits what any AI model sees, meters every AI call and leaves the decisions that matter with your people.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.aerchain.io/trust.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aerchain">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Procurement AI Security, Privacy, Responsible AI">
+<meta property="og:description" content="How SpendOS keeps each customer&#x27;s data apart, limits what any AI model sees, meters every AI call and leaves the decisions that matter with your people.">
+<meta property="og:url" content="https://www.aerchain.io/trust.html">
+<meta property="og:image" content="https://www.aerchain.io/assets/og/trust.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Your data stays inside. Your bill stays in sight.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Procurement AI Security, Privacy, Responsible AI">
+<meta name="twitter:description" content="How SpendOS keeps each customer&#x27;s data apart, limits what any AI model sees, meters every AI call and leaves the decisions that matter with your people.">
+<meta name="twitter:image" content="https://www.aerchain.io/assets/og/trust.jpg">
+<meta name="twitter:image:alt" content="Your data stays inside. Your bill stays in sight.">
+<link rel="preload" href="assets/fonts/bricolage-grotesque-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="assets/aiera-widget.css">
+<script src="assets/site-config.js"></script>
+<script src="assets/aiera-widget.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.aerchain.io/#organization","name":"Aerchain","url":"https://www.aerchain.io/","logo":{"@type":"ImageObject","url":"https://www.aerchain.io/assets/og/aerchain-logo.png","width":512,"height":512},"slogan":"Autonomous when it can be. Human where it should be.","foundingDate":"2019","founder":[{"@type":"Person","name":"Harsha Kadimisetty","jobTitle":"Co-founder and CEO"},{"@type":"Person","name":"Himavanth Jasti","jobTitle":"Co-founder and CTO"}],"address":{"@type":"PostalAddress","streetAddress":"Ground Floor, South Tower, Vaishnavi Tech Park, Sarjapur Main Road","addressLocality":"Bengaluru","postalCode":"560103","addressCountry":"IN"},"contactPoint":[{"@type":"ContactPoint","contactType":"sales","email":"sales@aerchain.io"},{"@type":"ContactPoint","contactType":"security","email":"security@aerchain.io"}]},{"@type":"WebSite","@id":"https://www.aerchain.io/#website","url":"https://www.aerchain.io/","name":"Aerchain","publisher":{"@id":"https://www.aerchain.io/#organization"},"inLanguage":"en-US"},{"@type":"WebPage","@id":"https://www.aerchain.io/trust.html#webpage","url":"https://www.aerchain.io/trust.html","name":"Procurement AI Security, Privacy, Responsible AI","description":"How SpendOS keeps each customer's data apart, limits what any AI model sees, meters every AI call and leaves the decisions that matter with your people.","isPartOf":{"@id":"https://www.aerchain.io/#website"},"inLanguage":"en-US","primaryImageOfPage":{"@type":"ImageObject","url":"https://www.aerchain.io/assets/og/trust.jpg","width":1200,"height":630},"breadcrumb":{"@id":"https://www.aerchain.io/trust.html#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://www.aerchain.io/trust.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.aerchain.io/"},{"@type":"ListItem","position":2,"name":"Trust","item":"https://www.aerchain.io/trust.html"}]},{"@type":"FAQPage","@id":"https://www.aerchain.io/trust.html#faq","isPartOf":{"@id":"https://www.aerchain.io/trust.html#webpage"},"mainEntity":[{"@type":"Question","name":"Is our data used to train AI models?","acceptedAnswer":{"@type":"Answer","text":"No. Your data is never used to train, fine-tune or improve any model. Only masked fragments reach an external model, on enterprise terms."}},{"@type":"Question","name":"Where is our data stored?","acceptedAnswer":{"@type":"Answer","text":"Your data, documents and backups stay in your region. The application and data tiers sit in private subnets with no route to the internet, and documents sit on storage paths keyed to your tenant."}},{"@type":"Question","name":"Who approves what an agent does?","acceptedAnswer":{"@type":"Answer","text":"You do. You set how far agents go, category by category, and you can pull autonomy back at any time. Agents use only allowed tools, as the signed-in user, and no one can raise and approve the same request."}}]}]}</script>
+<!-- seo:end -->
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/lift.css">
+<link rel="stylesheet" href="assets/kit.css">
+<link rel="stylesheet" href="assets/kit-company.css">
+<style>
+/* ---------- Hero (stone, grain) ---------- */
+.thero{ padding-top:180px; padding-bottom:72px; }
+.thero .grid{ display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:24px; align-items:center; }
+.thero .l{ grid-column:1 / span 6; display:grid; gap:32px; }
+.thero .r{ grid-column:8 / span 5; }
+.thero .acts{ display:flex; gap:24px; align-items:center; flex-wrap:wrap; }
+.thero .foot-row{ margin-top:72px; padding-top:24px; border-top:1px solid var(--s300); display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; align-items:center; }
+.thero .chips{ display:flex; gap:8px; flex-wrap:wrap; }
+.tenant{ width:100%; height:auto; overflow:visible; }
+@media (max-width:900px){ .thero .l, .thero .r{ grid-column:1 / -1; } .thero{ padding-top:140px; } }
+
+/* ---------- Fragments (steel) ---------- */
+.frag{ display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:24px; align-items:start; }
+.frag .l{ grid-column:1 / span 5; display:grid; gap:24px; }
+.frag .r{ grid-column:7 / span 6; }
+.fsteps{ border-top:1px solid rgba(255,255,255,.12); }
+.fstep{ border-bottom:1px solid rgba(255,255,255,.12); }
+.fstep button{ width:100%; display:grid; grid-template-columns:40px 1fr; gap:12px; padding:20px 0; text-align:left; align-items:baseline; }
+.fstep button .micro{ color:var(--s500); }
+.fstep button b{ font-weight:500; font-size:20px; color:var(--s500); transition:color .3s; }
+.fstep.on button b{ color:var(--s50); }
+.fstep p{ display:none; padding:0 0 20px 52px; color:var(--s400); font-size:15px; max-width:460px; }
+.fstep.on p{ display:block; }
+.never{ display:grid; gap:12px; }
+.never ul{ display:grid; grid-template-columns:1fr 1fr; gap:8px 24px; }
+.never li{ display:flex; gap:10px; align-items:baseline; color:var(--s300); font-size:14px; }
+.never li::before{ content:""; width:6px; height:6px; background:var(--s600); flex:none; transform:translateY(-2px); }
+.rec{ background:var(--st3); box-shadow:var(--raised-d); padding:20px; display:grid; gap:16px; --c:32px; }
+.rec .hd{ display:flex; justify-content:space-between; color:var(--s400); }
+.rec dl{ display:grid; grid-template-columns:120px 1fr; background:var(--st1); padding:8px 16px; }
+.rec dt, .rec dd{ padding:9px 0; border-bottom:1px solid rgba(255,255,255,.06); font-family:var(--mono); font-size:13px; }
+.rec dt{ color:var(--s500); }
+.rec dd{ color:var(--s50); transition:color .4s; }
+.rec dd .mask{ display:none; }
+.rec.m dd .mask{ display:inline-flex; gap:8px; align-items:center; color:var(--s300); }
+.rec.m dd .raw{ display:none; }
+.rec .gw{ display:flex; justify-content:space-between; color:var(--s500); border-top:1px dashed rgba(255,255,255,.2); padding-top:14px; }
+.ext{ border:1px dashed rgba(255,255,255,.2); padding:16px; display:grid; gap:8px; min-height:168px; align-content:start; }
+.ext .micro{ color:var(--s500); }
+.ext .fr{ font-family:var(--mono); font-size:13px; padding:9px 12px; background:var(--st2); color:var(--s300); opacity:0; transform:translateX(-8px); transition:opacity .4s var(--ease), transform .5s var(--ease); }
+.ext.on .fr{ opacity:1; transform:none; }
+.ext.on .fr:nth-child(3){ transition-delay:.12s; } .ext.on .fr:nth-child(4){ transition-delay:.24s; }
+.ext .none{ color:var(--s500); font-size:14px; }
+.ext.on .none{ display:none; }
+.ext .chipsx{ display:none; gap:6px; margin-top:4px; }
+.ext.on .chipsx{ display:flex; }
+@media (max-width:900px){ .frag .l, .frag .r{ grid-column:1 / -1; } .never ul{ grid-template-columns:1fr; } }
+
+/* ---------- Five layers (mid-stone) ---------- */
+.lay{ display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:24px; }
+.lay .l{ grid-column:1 / span 6; display:grid; gap:6px; align-content:start; }
+.lay .r{ grid-column:8 / span 5; display:grid; gap:32px; align-content:start; }
+.lrow{ display:grid; grid-template-columns:32px 120px 1fr 16px; gap:12px; align-items:center; padding:16px 18px; background:var(--s100); box-shadow:var(--edge); text-align:left; position:relative; overflow:hidden; transition:background .3s; }
+.lrow .micro{ color:var(--s800); }
+.lrow b{ font-weight:500; font-size:17px; }
+.lrow span.t{ font-size:14px; color:var(--s800); }
+.lrow i{ width:10px; height:10px; border:1px solid var(--s800); justify-self:end; }
+.lrow.on{ background:var(--paper); box-shadow:var(--raised); }
+.lrow.on i{ background:var(--s1500); border-color:var(--s1500); }
+.lrow.on::after{ content:""; position:absolute; left:0; top:0; bottom:0; width:2px; background:var(--s1500); }
+.ldet{ display:grid; gap:10px; }
+.ldet h3{ font-size:24px; font-weight:500; }
+.ctrl{ display:grid; border-top:1px solid var(--s400); }
+.ctrl li{ padding:14px 0; border-bottom:1px solid var(--s400); font-size:15px; display:flex; gap:12px; align-items:baseline; }
+.ctrl li::before{ content:""; width:6px; height:6px; background:var(--s1500); flex:none; transform:translateY(-2px); }
+.tstats{ margin-top:96px; }
+.tstats .n-xl small{ font-size:24px; letter-spacing:0; margin-left:4px; }
+@media (max-width:900px){ .lay .l, .lay .r{ grid-column:1 / -1; } .lrow{ grid-template-columns:28px 1fr 14px; } .lrow span.t{ grid-column:2; } .lrow i{ grid-row:1; grid-column:3; } }
+
+/* ---------- Certified (amber fin photo + glass chips) ---------- */
+.cert{ position:relative; min-height:620px; overflow:hidden; color:var(--s50); display:flex; align-items:flex-end; background:var(--s1500); }
+.cert img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.cert .scrim{ position:absolute; inset:0; background:linear-gradient(0deg, rgba(17,17,16,.88) 0%, rgba(17,17,16,.35) 55%, rgba(17,17,16,.15) 100%), linear-gradient(90deg, rgba(17,17,16,.6), rgba(17,17,16,0) 60%); }
+.cert .wrap{ width:100%; display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:24px; align-items:end; }
+.cert .l{ grid-column:1 / span 5; display:grid; gap:20px; }
+.cert .r{ grid-column:7 / span 6; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
+.cert .chip{ justify-content:space-between; flex-direction:column; align-items:flex-start; gap:18px; min-height:104px; padding:16px; }
+.cert .chip span{ font-family:var(--display); text-transform:none; letter-spacing:0; font-size:13px; font-weight:400; color:rgba(242,241,237,.72); }
+.cert .chip.need{ border-color:var(--b700); }
+@media (max-width:900px){ .cert .l, .cert .r{ grid-column:1 / -1; } .cert .r{ grid-template-columns:1fr 1fr; } }
+
+/* ---------- Tokens (graphite) ---------- */
+.tok{ display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:24px; align-items:start; }
+.tok .l{ grid-column:1 / span 7; display:grid; gap:12px; }
+.tok .r{ grid-column:9 / span 4; display:grid; gap:24px; }
+.tier{ background:var(--s1300); padding:24px; display:grid; gap:12px; box-shadow:var(--edge-d); }
+.tier .hd{ display:flex; justify-content:space-between; align-items:baseline; }
+.tier .hd b{ font-weight:500; font-size:20px; }
+.tier .hd .micro{ color:var(--s500); }
+.tier p{ color:var(--s400); font-size:15px; max-width:560px; }
+.tier .meter{ display:grid; grid-template-columns:repeat(60,1fr); gap:2px; }
+.tier .meter i{ height:12px; border:1px solid var(--s700); }
+.tier .meter i.f{ background:var(--s400); border-color:var(--s400); }
+.tier .meter i.s{ background:var(--hot); border-color:var(--hot); }
+.tier .who{ font-family:var(--mono); font-size:12px; color:var(--s500); letter-spacing:.02em; }
+.bill li{ padding:14px 0; border-bottom:1px solid rgba(255,255,255,.12); color:var(--s300); font-size:15px; }
+.bill li:first-child{ border-top:1px solid rgba(255,255,255,.12); }
+.curve{ display:grid; gap:8px; }
+.curve svg{ width:100%; height:auto; }
+.curve .ax{ display:flex; justify-content:space-between; color:var(--s500); }
+.tclose{ margin-top:96px; padding-top:32px; border-top:1px solid rgba(255,255,255,.12); }
+@media (max-width:1000px){ .tok .l, .tok .r{ grid-column:1 / -1; } }
+
+/* ---------- Autonomy ---------- */
+.auto{ display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:24px; align-items:start; }
+.auto .l{ grid-column:1 / span 7; display:grid; gap:8px; }
+.auto .r{ grid-column:9 / span 4; position:sticky; top:120px; }
+.cat{ display:grid; grid-template-columns:220px 1fr; gap:24px; align-items:center; padding:20px 0; border-bottom:1px solid var(--s300); }
+.cat:first-child{ border-top:1px solid var(--s300); }
+.cat b{ font-weight:500; font-size:18px; display:block; }
+.cat small{ font-size:13px; color:var(--s800); }
+.lv{ display:grid; grid-template-columns:repeat(4,1fr); gap:4px; }
+.lv button{ height:44px; font-size:13px; font-weight:500; background:var(--s100); color:var(--s800); position:relative; transition:background .3s var(--ease), color .3s var(--ease); }
+.lv button.fill{ background:var(--s300); color:var(--s1500); }
+.lv button[aria-pressed="true"]{ background:var(--s1500); color:var(--s50); }
+.who2{ background:var(--paper); padding:24px; display:grid; gap:16px; --c:32px; }
+.who2 .row2{ display:grid; grid-template-columns:72px 1fr; gap:12px; font-size:15px; }
+.who2 .row2 b{ font-family:var(--mono); font-weight:500; font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--s800); padding-top:3px; }
+@media (max-width:1000px){ .auto .l, .auto .r{ grid-column:1 / -1; } .auto .r{ position:static; } .cat{ grid-template-columns:1fr; gap:12px; } .lv button{ font-size:12px; } }
+
+/* ---------- Guardrails ---------- */
+.guards{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border-top:1px solid var(--s300); }
+.guard{ padding:32px 32px 40px 0; border-bottom:1px solid var(--s300); display:grid; gap:10px; align-content:start; }
+.guard:not(:nth-child(3n+1)){ padding-left:32px; border-left:1px solid var(--s300); }
+.guard h3{ font-size:20px; font-weight:500; }
+.guard p{ color:var(--s900); font-size:16px; }
+.life{ margin-top:72px; display:grid; gap:20px; }
+.life ol{ display:grid; grid-template-columns:repeat(6,1fr); gap:4px; }
+.life li{ padding:14px 12px; background:var(--s100); display:grid; gap:4px; }
+.life li .micro{ color:var(--s800); }
+.life li b{ font-weight:500; }
+.life li:nth-child(5){ background:var(--s1500); color:var(--s50); }
+.life li:nth-child(5) .micro{ color:var(--s400); }
+@media (max-width:1000px){ .guards{ grid-template-columns:1fr 1fr; } .guard, .guard:not(:nth-child(3n+1)){ padding:24px 24px 28px 0; border-left:0; } .guard:nth-child(even){ padding-left:24px; border-left:1px solid var(--s300); } .life ol{ grid-template-columns:repeat(3,1fr); } }
+@media (max-width:640px){ .guards{ grid-template-columns:1fr; } .guard:nth-child(even){ padding-left:0; border-left:0; } .life ol{ grid-template-columns:1fr 1fr; } }
+
+/* ---------- Care ---------- */
+.care{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+.care article{ background:var(--s50); padding:28px; display:grid; gap:10px; align-content:start; box-shadow:var(--edge); min-height:200px; }
+.care .micro{ color:var(--s800); }
+.care h3{ font-size:24px; font-weight:500; }
+.care p{ color:var(--s900); font-size:16px; }
+@media (max-width:900px){ .care{ grid-template-columns:1fr; } .care article{ min-height:0; } }
+
+/* ---------- Security pack ---------- */
+.pack{ display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:24px; align-items:start; }
+.pack .l{ grid-column:1 / span 5; display:grid; gap:24px; }
+.pack .r{ grid-column:7 / span 6; }
+.docs{ display:grid; grid-template-columns:1fr 1fr; border-top:1px solid rgba(255,255,255,.12); }
+.docs li{ padding:18px 0; border-bottom:1px solid rgba(255,255,255,.12); display:flex; gap:12px; align-items:center; color:var(--s300); }
+.docs li:nth-child(even){ padding-left:24px; border-left:1px solid rgba(255,255,255,.12); }
+.docs li::before{ content:""; width:14px; height:18px; border:1px solid var(--s600); flex:none; clip-path:polygon(0 0,70% 0,100% 25%,100% 100%,0 100%); }
+.doors{ display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:16px; margin-top:96px; }
+.door{ padding:24px; border:1px solid rgba(255,255,255,.14); display:grid; gap:8px; align-content:start; transition:background .3s var(--ease); }
+.door:hover{ background:rgba(255,255,255,.04); }
+.door.next{ background:var(--s50); color:var(--s1500); border-color:var(--s50); --c:24px; }
+.door.next:hover{ background:var(--s100); }
+.door .micro{ color:var(--s500); }
+.door.next .micro{ color:var(--s800); }
+.door b{ font-weight:500; font-size:24px; }
+.door span.bs{ color:var(--s400); }
+.door.next span.bs{ color:var(--s800); }
+@media (max-width:900px){ .pack .l, .pack .r{ grid-column:1 / -1; } .docs{ grid-template-columns:1fr; } .docs li:nth-child(even){ padding-left:0; border-left:0; } .doors{ grid-template-columns:1fr; } }
+</style>
+</head>
+<body data-page="trust">
+<!-- skip:start --><a class="skip" href="#main">Skip to content</a><!-- skip:end -->
+<!-- nav:start -->
+<header class="nav" data-stamped><div class="nav-in"><a class="mark" href="./" aria-label="Aerchain home"><svg viewBox="0 0 132 144" aria-hidden="true"><path fill="#F55A00" d="M93.125 72.5439L63.5273 144H0L58.7432 52.6934L93.125 72.5439ZM93.166 72.6396L131.928 95.0195V144H93.125V72.5439L93.166 72.6396ZM93.127 72.543L64.6387 44.0527L93.127 0V72.543Z"/></svg><span>Aerchain</span></a><nav class="nav-links" aria-label="Main"><a class="nl" href="spendos.html">SpendOS</a><button class="nl" type="button" data-dw="products" aria-expanded="false" aria-controls="dw-products">Products<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><button class="nl" type="button" data-dw="agents" aria-expanded="false" aria-controls="dw-agents">Agents<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><button class="nl" type="button" data-dw="industries" aria-expanded="false" aria-controls="dw-industries">Industries<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><button class="nl" type="button" data-dw="resources" aria-expanded="false" aria-controls="dw-resources">Resources<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><span class="nav-sep" aria-hidden="true"></span><a class="nl" href="trust.html" aria-current="page">Trust</a></nav><a class="btn btn-ink btn-s nav-cta" href="contact.html?topic=experience&amp;from=trust">Experience SpendOS</a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="mob">Menu</button></div></header><div class="drawer" id="dw-products" role="region" aria-label="Products"><div class="dw"><div class="dw-side"><a class="dw-all" href="products.html">See all products →</a><p class="h3 dw-t">Five products run on one Knowledge Hub.</p><p>What you can buy. Each one runs on the same Knowledge Hub and the same agents.</p><a class="dw-feat cham" href="story-reliance.html"><span class="micro">Customer story</span><b>Reliance runs sourcing on SpendOS, from SAP requisition to PO.</b><span class="go">Read more →</span></a></div><div class="dw-grid"><div class="dw-col"><span class="dw-h">The five products</span><a class="dl" href="products.html"><b>All products</b></a><a class="dl" href="buying.html"><b>Guided buying</b><small>Intake and orchestration, tail spend</small></a><a class="dl" href="sourcing.html"><b>Sourcing</b><small>Autonomous sourcing, RFx</small></a><a class="dl" href="negotiation.html"><b>Negotiation</b><small>Agent-run rounds, e-auctions</small></a><a class="dl" href="should-cost.html"><b>Should-cost</b><small>Should-cost analysis</small></a><a class="dl" href="suppliers.html"><b>Suppliers and contracts</b><small>Supplier management, CLM, invoice matching</small></a></div><div class="dw-col"><span class="dw-h">How it fits your systems</span><a class="dl" href="integrations.html"><b>Integrations</b><small>SAP, Oracle, Microsoft Dynamics and more</small></a><a class="dl" href="implementation.html"><b>Implementation</b><small>One business first, then wave by wave</small></a></div></div></div></div><div class="drawer" id="dw-agents" role="region" aria-label="Agents"><div class="dw"><div class="dw-side"><a class="dw-all" href="agents.html">See all agents →</a><p class="h3 dw-t">Meet the agents, then watch them work.</p><p>Who does the work, and five narrated walkthroughs on sample data.</p><a class="dw-feat cham" href="lab.html#negotiation"><span class="micro">Walkthrough</span><b>Watch a negotiation run, round by round.</b><span class="go">Read more →</span></a></div><div class="dw-grid"><div class="dw-col"><span class="dw-h">Meet the agents</span><a class="dl" href="agents.html"><b>The journey</b><small>One request through every agent</small></a><a class="dl" href="aiera.html"><b>Aiera</b><small>One assistant, every channel</small></a><a class="dl" href="knowledge-graph.html"><b>Knowledge Hub</b><small>The record behind every agent</small></a></div><div class="dw-col"><span class="dw-h">Watch them work</span><a class="dl" href="lab.html#request-to-po"><b>A request becomes a purchase order</b></a><a class="dl" href="lab.html#quote-comparison"><b>Quotes become one comparison</b></a><a class="dl" href="lab.html#negotiation"><b>A negotiation runs its rounds</b></a><a class="dl" href="lab.html#award"><b>An award is modeled and signed</b></a></div></div></div></div><div class="drawer" id="dw-industries" role="region" aria-label="Industries"><div class="dw"><div class="dw-side"><a class="dw-all" href="industries.html">See all industries →</a><p class="h3 dw-t">Built around how your industry buys.</p><p>Customer stories sit next to the industry they prove.</p><a class="dw-feat cham" href="industries.html#lens"><span class="micro">Industry lens</span><b>Pick your industry and size. See where your spend leaks, category by category.</b><span class="go">Read more →</span></a></div><div class="dw-grid"><div class="dw-col"><span class="dw-h">Industries that make and move</span><a class="dl" href="industry-consumer-goods.html"><b>Consumer goods</b></a><a class="dl" href="industry-manufacturing.html"><b>Industrial manufacturing</b></a><a class="dl" href="industry-automotive.html"><b>Automotive</b></a><a class="dl" href="industry-chemicals.html"><b>Chemicals</b></a><a class="dl" href="industry-pharma.html"><b>Pharma and life sciences</b></a><a class="dl" href="industry-energy.html"><b>Energy and utilities</b></a></div><div class="dw-col"><span class="dw-h">Industries that serve and sell</span><a class="dl" href="industry-retail.html"><b>Retail</b></a><a class="dl" href="industry-healthcare.html"><b>Healthcare providers</b></a><a class="dl" href="industry-technology.html"><b>Technology</b></a><a class="dl" href="industry-financial-services.html"><b>Banking and financial services</b></a><a class="dl" href="industry-infrastructure.html"><b>Conglomerates and infrastructure</b></a><a class="dl" href="industries.html"><b>All industries and the lens</b></a></div><div class="dw-col"><span class="dw-h">Stories from customers</span><a class="dl" href="story-food-beverage.html"><b>Global food and beverage group</b><small>€606M under management</small></a><a class="dl" href="story-reliance.html"><b>Reliance</b><small>Sourcing from SAP requisition to PO</small></a><a class="dl" href="story-jde-peets.html"><b>JDE Peet's</b><small>Guided buying into SAP ECC</small></a><a class="dl" href="customers.html"><b>All stories</b></a></div></div></div></div><div class="drawer" id="dw-resources" role="region" aria-label="Resources"><div class="dw"><div class="dw-side"><a class="dw-all" href="resources.html">See all resources →</a><p class="h3 dw-t">Proof and reading, in one place.</p><p>For the champion building the internal case, and the skeptic doing homework.</p><a class="dw-feat cham" href="why-spendos.html"><span class="micro">Most forwarded</span><b>The landscape, simplified: five kinds of platform, one map.</b><span class="go">Read more →</span></a></div><div class="dw-grid"><div class="dw-col"><span class="dw-h">Proof from customers</span><a class="dl" href="customers.html"><b>Customer stories</b><small>Results with how they are measured</small></a><a class="dl" href="why-spendos.html"><b>Why SpendOS</b><small>When it fits, and when it does not yet</small></a></div><div class="dw-col"><span class="dw-h">Read and watch</span><a class="dl" href="guides.html"><b>Briefings</b><small>Six short briefings</small></a><a class="dl" href="lab.html"><b>Walkthroughs</b><small>Agents at work, narrated</small></a><a class="dl" href="glossary.html"><b>The words we use</b><small>A procurement glossary</small></a></div></div></div></div><div class="mob" id="mob"><a href="./">Home</a><a href="spendos.html">SpendOS</a><a href="products.html">Products</a><a href="agents.html">Agents</a><a href="industries.html">Industries</a><a href="resources.html">Resources</a><a href="trust.html">Trust</a><a href="about.html">Company</a><a class="btn btn-signal" href="contact.html?topic=experience&amp;from=trust">Experience SpendOS</a></div>
+<!-- nav:end -->
+<main id="main">
+<style>
+/* trust page-level overrides (plan 4.2): grouped guardrails, FAQ, type tokens */
+main .fstep button b, main .tier .hd b{ font-size:var(--fs-lead); }
+main .fstep p, main .never li, main .lrow span.t, main .ctrl li, main .tier p, main .bill li, main .exi p, main .cat small, main .who2 .row2, main .guard p{ font-size:var(--fs-small); }
+main .rec dt, main .rec dd, main .ext .fr, main .tier .who, main .who2 .row2 b, main .lv button{ font-size:var(--fs-mono); }
+main .ext .none{ font-size:var(--fs-small); }
+main .lrow b, main .cat b{ font-size:var(--fs-body); }
+main .ldet b.h3{ display:block; }
+main .cert .chip span{ font-size:var(--fs-small); }
+main .care h3, main .ldet h3{ font-size:var(--fs-h3); }
+main .care p{ font-size:var(--fs-small); }
+main .care article{ min-height:0; }
+.gg{ display:grid; gap:48px; }
+.gg h3{ margin-bottom:16px; }
+main .guard{ padding-top:24px; padding-bottom:28px; }
+main .guard b{ font-weight:500; font-size:var(--fs-body); line-height:1.3; }
+main .life{ margin-top:56px; }
+main .tstats{ margin-top:72px; }
+main .care article{ padding:24px; }
+main .thero{ padding-top:152px; }
+main .thero .foot-row{ margin-top:48px; }
+main .ext{ min-height:128px; }
+@media (max-width:640px){ main .lrow span.t{ display:none; } main .lrow{ padding:12px 16px; } main .care article{ padding:20px; gap:6px; } main .guard, main .guard:not(:nth-child(3n+1)){ padding:16px 0 20px; } main .never ul{ gap:6px; } main .tier{ padding:20px; } main .bill li{ padding:10px 0; } }
+main .tstats{ margin-top:56px; }
+</style>
+
+<!-- 1 · Hero -->
+<section class="sec s-page grain thero" data-nav="light" aria-labelledby="h1">
+  <div class="wrap">
+    <div class="grid">
+      <div class="l">
+        <h1 class="d-xl" id="h1">Your data stays inside. <span class="tone2">Your bill stays in sight.</span></h1>
+        <p class="lead t2" style="max-width:520px">SpendOS keeps every customer inside one private boundary, meters every AI call, and leaves every decision that matters with your people.</p>
+        <div class="acts"><a class="btn btn-ink btn-l" href="#pack">Request the security pack <span class="ar">→</span></a><a class="link" href="#fragments">See what a model sees <span class="ar">→</span></a></div>
+      </div>
+      <div class="r rv" aria-hidden="true"><svg class="tenant" viewBox="0 0 520 360" role="img" aria-label="Records stay inside your tenant; only three masked fragments leave"><rect x="96" y="20" width="250" height="8" fill="#D0CFC7"/><rect x="96" y="32" width="250" height="8" fill="#D0CFC7"/><rect x="96" y="44" width="250" height="8" fill="#D0CFC7"/><rect x="96" y="56" width="250" height="8" fill="#D0CFC7"/><rect x="96" y="68" width="250" height="8" fill="#D0CFC7"/><rect x="96" y="80" width="250" height="8" fill="#D0CFC7"/><rect x="96" y="92" width="250" height="8" fill="#D0CFC7"/><rect x="96" y="104" width="250" height="8" fill="#D0CFC7"/><rect x="96" y="116" width="250" height="8" fill="#D0CFC7"/><rect x="96" y="128" width="250" height="8" fill="#D0CFC7"/><rect x="96" y="140" width="250" height="8" fill="#D0CFC7"/><rect x="96" y="152" width="250" height="8" fill="#D0CFC7"/><rect x="96" y="164" width="250" height="8" fill="#D0CFC7"/><rect x="96" y="176" width="250" height="8" fill="#D0CFC7"/><rect x="96" y="188" width="250" height="8" fill="#D0CFC7"/><rect x="96" y="200" width="250" height="8" fill="#D0CFC7"/><rect x="96" y="212" width="250" height="8" fill="#D0CFC7"/><rect x="96" y="224" width="250" height="8" fill="#D0CFC7"/><rect x="96" y="236" width="250" height="8" fill="#D0CFC7"/><rect x="96" y="248" width="250" height="8" fill="#D0CFC7"/><rect x="96" y="260" width="250" height="8" fill="#D0CFC7"/><rect x="96" y="272" width="250" height="8" fill="#D0CFC7"/><rect x="96" y="284" width="250" height="8" fill="#D0CFC7"/><rect x="96" y="296" width="250" height="8" fill="#D0CFC7"/><rect x="96" y="308" width="250" height="8" fill="#D0CFC7"/><rect x="96" y="320" width="250" height="8" fill="#D0CFC7"/><text x="0" y="40" font-family="Geist Mono, monospace" font-size="16.5" letter-spacing=".4" fill="#4C4B48">SUP-1180</text><rect x="96" y="32" width="250" height="8" fill="#42413E"/><text x="0" y="88" font-family="Geist Mono, monospace" font-size="16.5" letter-spacing=".4" fill="#4C4B48">PO-20416</text><rect x="96" y="80" width="250" height="8" fill="#42413E"/><text x="0" y="136" font-family="Geist Mono, monospace" font-size="16.5" letter-spacing=".4" fill="#4C4B48">INV-2231</text><rect x="96" y="128" width="250" height="8" fill="#42413E"/><text x="0" y="184" font-family="Geist Mono, monospace" font-size="16.5" letter-spacing=".4" fill="#4C4B48">BID-7742</text><rect x="96" y="176" width="250" height="8" fill="#42413E"/><text x="0" y="232" font-family="Geist Mono, monospace" font-size="16.5" letter-spacing=".4" fill="#4C4B48">CTR-0388</text><rect x="96" y="224" width="250" height="8" fill="#42413E"/><text x="0" y="280" font-family="Geist Mono, monospace" font-size="16.5" letter-spacing=".4" fill="#4C4B48">RFQ-1983</text><rect x="96" y="272" width="250" height="8" fill="#42413E"/><rect x="360" y="14" width="2" height="320" fill="#AFADA7"/><rect x="368" y="14" width="2" height="320" fill="#AFADA7"/><rect x="376" y="14" width="2" height="320" fill="#AFADA7"/><rect x="384" y="14" width="2" height="320" fill="#AFADA7"/><rect x="392" y="14" width="2" height="320" fill="#AFADA7"/><text x="358" y="356" font-family="Geist Mono, monospace" font-size="16.5" letter-spacing=".8" fill="#4C4B48">YOUR TENANT</text><rect x="424" y="80" width="40" height="8" fill="#42413E"/><rect x="424" y="128" width="64" height="8" fill="#F55A00"/><rect x="484" y="124" width="16" height="16" fill="#F2F1ED" stroke="#F55A00" stroke-width="1.5"/><rect x="424" y="176" width="28" height="8" fill="#42413E"/><g transform="translate(412 88)"><rect width="106" height="28" fill="#FFFFFF" stroke="#F55A00"/><text x="9" y="19.5" font-family="Geist Mono, monospace" font-size="16.5" letter-spacing=".4" fill="#111110">3 MASKED</text></g></svg></div>
+    </div>
+    <div class="foot-row">
+      <div class="chips kc-chk kc-chk-h"><span class="k-st on">SOC 2 Type II</span><span class="k-st on">ISO 27001</span><span class="k-st on">GDPR</span><span class="k-st on">India DPDP</span><span class="k-st on">Annual VAPT</span><span class="k-st on">CERT-In</span></div>
+      <span class="bs t2">Independent auditors check us every year. Your data, documents and backups stay in your region.</span>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · A model only ever sees fragments -->
+<section class="sec s-steel dark bridge" data-nav="dark" id="fragments" aria-labelledby="h-frag">
+  <div class="wrap frag">
+    <div class="l">
+      <h2 class="d-l rv" id="h-frag">A model only ever sees fragments.</h2>
+      <p class="lead t2">Your full data stays inside your tenant.</p><p class="bs t2">Before anything reaches an external model, the gateway masks personal data and splits the work into small pieces.</p>
+      <div class="fsteps" id="fsteps">
+        <div class="fstep on"><button type="button" data-f="0" aria-expanded="true"><span class="micro">01</span><b>In your tenant</b></button><p>The whole record stays here. Three-way match, policy checks and open-weight models work on it without it leaving.</p></div>
+        <div class="fstep"><button type="button" data-f="1" aria-expanded="false"><span class="micro">02</span><b>Through the gateway</b></button><p>Names, contacts and bank details are masked or dropped. The task is cut into the few fragments a model needs.</p></div>
+        <div class="fstep"><button type="button" data-f="2" aria-expanded="false"><span class="micro">03</span><b>To the model</b></button><p>Only those fragments arrive, on enterprise terms. Your data is never used to train, fine-tune or improve any model.</p></div>
+      </div>
+      <div class="never"><span class="micro" style="color:var(--s500)">Never sent to any model</span><ul><li>Passwords, tokens and sessions</li><li>Approval decisions and workflow state</li><li>Bulk master data</li><li>Another customer's data, ever</li></ul></div>
+    </div>
+    <div class="r">
+      <div class="shadowed-d"><div class="rec cham" id="rec">
+        <div class="hd micro"><span>Inside your tenant</span><span>SUP-1180 · Quotation</span></div>
+        <dl>
+          <dt>Supplier</dt><dd><span class="raw">Meridian Packaging Inc.</span><span class="mask"><i class="sq-o"></i>[SUPPLIER_A]</span></dd>
+          <dt>Contact</dt><dd><span class="raw">r.miller@meridianpack.com</span><span class="mask"><i class="sq-o"></i>[CONTACT_1]</span></dd>
+          <dt>Bank</dt><dd><span class="raw">Account ···· 4471</span><span class="mask">Withheld, stays in tenant</span></dd>
+          <dt>Item</dt><dd>CRT-220 carton, 5-ply, spec v3</dd>
+          <dt>Quantity</dt><dd>15,000 units, Ohio plant</dd>
+          <dt>Unit price</dt><dd>$14.62</dd>
+          <dt>Terms</dt><dd>45 days, delivery by Jan 15</dd>
+        </dl>
+        <div class="gw micro"><span id="gwl">Gateway · nothing sent</span><span id="gwr">0 fragments</span></div>
+        <div class="ext" id="ext"><span class="micro">External model</span><span class="none">Nothing has left your tenant.</span>
+          <span class="fr">[SUPPLIER_A] quotes CRT-220, 5-ply, 15,000 units</span><span class="fr">Unit price $14.62; payment in 45 days</span><span class="fr">Score against spec v3 and the last three buys</span>
+          <div class="chipsx kc-chk"><span class="k-st on">Fragments only</span><span class="k-st on">No training</span></div></div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 · Five layers (mid-stone) -->
+<section class="sec s-mid grain kc-tr-lay" data-nav="light" aria-labelledby="h-lay">
+  <div class="wrap">
+    <div class="shead">
+      <div class="l"><h2 class="d-l rv" id="h-lay">Every customer is kept apart, five layers deep.</h2></div>
+      <div class="r" style="display:grid;gap:12px"><p class="lead t2">Every request is bound to one customer before it touches data.</p><p class="bs t2">The application filters again, the database checks a third time, and storage keys every file to you. We test this on every release.</p></div>
+    </div>
+    <div class="lay kc-lay"><div class="l"><div class="k-stage kc-l3st" data-k data-k-done="900"><div class="kc-l3" id="layrows"><button type="button" class="kc-lb" data-i="0" style="--i:0" aria-pressed="true"><span class="k-id">1</span><b>Network</b><span class="t">Private network; no internet route to your data</span></button><button type="button" class="kc-lb" data-i="1" style="--i:1" aria-pressed="false"><span class="k-id">2</span><b>Identity</b><span class="t">Every request bound to one customer first</span></button><button type="button" class="kc-lb" data-i="2" style="--i:2" aria-pressed="false"><span class="k-id">3</span><b>Application</b><span class="t">A customer filter on every single query</span></button><button type="button" class="kc-lb" data-i="3" style="--i:3" aria-pressed="false"><span class="k-id">4</span><b>Database</b><span class="t">Row-level security as an independent second guard</span></button><button type="button" class="kc-lb" data-i="4" style="--i:4" aria-pressed="false"><span class="k-id">5</span><b>Storage</b><span class="t">Files on paths keyed to you; links that expire</span></button><div class="kc-pls" aria-hidden="true"><i class="kc-pl on" style="--i:0"></i><i class="kc-pl" style="--i:1"></i><i class="kc-pl" style="--i:2"></i><i class="kc-pl" style="--i:3"></i><i class="kc-pl" style="--i:4"><i class="kc-data"></i></i><span class="kc-yd">Your data</span></div></div></div></div><div class="r"><div class="ldet" id="ldet"></div><div class="k-doc kc-acc"><div class="k-hd"><span class="k-id">Access</span><span class="k-ty">Who can do what</span></div><ul class="kc-ctl"><li><span class="k-st on"></span><span>Single sign-on with MFA, run from your directory</span></li><li><span class="k-st on"></span><span>Roles and data scope checked on the server, on every request</span></li><li><span class="k-st on"></span><span>No one can raise and approve the same request</span></li><li><span class="k-st on"></span><span>AES-256 at rest, TLS 1.2+ in transit, your own keys if you want</span></li></ul></div></div></div><div class="kc-rp" role="group" aria-label="Service commitments"><i class="kc-rv a" aria-hidden="true"></i><i class="kc-rv b" aria-hidden="true"></i><i class="kc-rv c" aria-hidden="true"></i><i class="kc-rv d" aria-hidden="true"></i><p class="kc-rp-h">Your data, documents and backups stay in your region.</p><div class="kc-rp-f"><div><span class="n-xl">99.9<small>%</small></span><b>Monthly uptime</b></div><div><span class="n-xl">15<small>min</small></span><b>Recovery point</b></div><div><span class="n-xl">7<small>years</small></span><b>Audit trail kept</b></div><div><span class="n-xl">24×7</span><b>Monitoring</b></div></div></div>
+  </div>
+</section>
+
+<!-- 5 · Every token matters (graphite) -->
+<section class="sec s-dark dark kc-tr-tok" data-nav="dark" aria-labelledby="h-tok">
+  <div class="k-beam" aria-hidden="true"></div><div class="wrap">
+    <div class="shead">
+      <div class="l"><h2 class="d-l rv" id="h-tok">Every token is metered, so your AI bill stays in sight.</h2></div>
+      <div class="r" style="display:grid;gap:12px"><p class="lead t2">We spend tokens where decisions are.</p><p class="bs t2">Most of what an agent needs comes from your Knowledge Hub, not a model. Routine work runs on low-cost open-weight models; frontier models are kept for scoring, awards and negotiation.</p></div>
+    </div>
+    <div class="tok">
+      <div class="l k-stage dark kc-tok">
+        <div class="tier"><div class="hd"><b>Your Knowledge Hub first</b><span class="micro">Before any model</span></div><div class="meter"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i></div><p>Past buys, contract prices, policies and supplier history are looked up, not regenerated.</p></div>
+        <div class="tier"><div class="hd"><b>Open-weight models</b><span class="micro">34 agents</span></div><div class="meter"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p>Reading, classifying, routing and matching run on open-weight models at a much lower cost per call.</p></div>
+        <div class="tier"><div class="hd"><b>Frontier models</b><span class="micro">26 agents</span></div><div class="meter"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="s"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p>Scoring bids, recommending an award and negotiating need the highest confidence. This is where we spend.</p></div>
+      </div>
+      <div class="r">
+        <h3 class="h2">The bill stays in your hands.</h3>
+        <ul class="bill"><li>AI usage billed at actuals; every call metered</li><li>Usage shown by user, by agent and by model</li><li>Switch AI off by category, value, supplier or site</li><li>If a model provider is down, work queues and is never dropped</li></ul>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · Autonomy -->
+<section class="sec s-page grain" data-nav="light" aria-labelledby="h-auto">
+  <div class="wrap">
+    <div class="shead">
+      <div class="l"><h2 class="d-l rv" id="h-auto">Autonomous when it can be. <span class="tone2">Human where it should be.</span></h2></div>
+      <div class="r" style="display:grid;gap:12px"><p class="lead t2">You set how far agents go, category by category.</p><p class="bs t2">Autonomy is earned on evidence, and you can pull it back at any time.</p></div>
+    </div>
+    <div class="auto kc-auto">
+      <div class="l"><div class="kc-scale" aria-hidden="true"><span>Suggest</span><span>Prepare</span><span>Act with approval</span><span>Act alone</span></div><div id="cats"></div></div>
+      <div class="r"><div class="k-doc who2 kc-who" id="who2" aria-live="polite"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 · Guardrails -->
+<section class="sec s-paper" data-nav="light" aria-labelledby="h-g">
+  <div class="wrap">
+    <div class="shead">
+      <div class="l"><h2 class="h1 rv" id="h-g">Six guardrails run on every AI call.</h2></div>
+      <div class="r" style="display:grid;gap:12px"><p class="lead t2">They run whatever the model and whatever the category.</p><p class="bs t2">Three limit what a model can see. Three limit what an agent can do.</p></div>
+    </div>
+    <div class="k-stage kc-logst" data-k data-k-done="1200"><div class="k-doc k-stack kc-log k-rise"><div class="k-hd"><span class="k-id">AI call</span><span class="k-ty">Audit log · sample</span></div><div class="kc-lg2"><div><h3 class="h3">What a model can see.</h3><ol class="kc-lgr"><li><span class="k-num">09:02:11.04</span><span class="k-st on"></span><div><b>A model only ever receives fragments.</b><p>Never a full record.</p></div></li><li><span class="k-num">09:02:11.09</span><span class="k-st on"></span><div><b>Documents are treated as data, never as instructions.</b><p>Hidden instructions in a file are ignored.</p></div></li><li><span class="k-num">09:02:11.12</span><span class="k-st on"></span><div><b>Every answer is grounded in your records.</b><p>No source, no claim. Every recommendation lists its facts.</p></div></li></ol></div><div><h3 class="h3">What an agent can do.</h3><ol class="kc-lgr"><li><span class="k-num">09:02:11.31</span><span class="k-st on"></span><div><b>Agents are denied by default.</b><p>Agents use only allowed tools, as the signed-in user.</p></div></li><li><span class="k-num">09:02:11.33</span><span class="k-st on"></span><div><b>Every output is checked before it is used.</b><p>Against its schema and your rules.</p></div></li><li class="hi"><span class="k-num">09:02:11.35</span><span class="k-st k-o k-resolve"></span><div><b>Confidence decides whether a person checks it.</b><p>Medium confidence goes to a person; low is asked again.</p></div></li></ol></div></div></div></div>
+  </div>
+</section>
+
+<!-- 8 · Our care, in writing -->
+<section class="sec s-alt" data-nav="light" aria-labelledby="h-care">
+  <div class="wrap">
+    <div class="shead">
+      <div class="l"><h2 class="h1 rv" id="h-care">Our commitments to you are in writing.</h2></div>
+      <div class="r" style="display:grid;gap:12px"><p class="lead t2">Each one sits in our contract and data processing agreement.</p><p class="bs t2">They are terms you can hold us to, not promises on a web page.</p></div>
+    </div>
+    <div class="k-stage kc-ctrst" data-k data-k-done="1300"><div class="k-doc k-doc--ctr k-stack kc-ctr k-rise k-settle"><div class="k-hd"><span class="k-id">Commitments</span><span class="k-ty">Contract and data processing agreement</span></div><ol class="kc-cls"><li><span class="k-id">1.</span><div><h3>You hear about an incident first.</h3><p>We tell you on detection, and report to CERT-In within six hours.</p></div></li><li><span class="k-id">2.</span><div><h3>Someone always answers a critical incident.</h3><p>A first response within 30 minutes, any hour of any day.</p></div></li><li><span class="k-id">3.</span><div><h3>Your data stays yours.</h3><p>Export it any time. On exit, it is returned and deleted within 30 days.</p></div></li><li><span class="k-id">4.</span><div><h3>Every subprocessor is listed.</h3><p>Each is bound by a DPA, with 30 days' notice of any change.</p></div></li><li><span class="k-id">5.</span><div><h3>Flaws are fixed on a clock.</h3><p>Critical within 72 hours; then 30, 90 and 180 days for high, medium and low.</p></div></li><li><span class="k-id">6.</span><div><h3>A named person knows your account.</h3><p>A named success manager and a service review every quarter.</p></div></li></ol><div class="kc-sigs"><div class="k-sig"><span>For Aerchain</span></div><div class="k-sig"><span>For your company</span></div></div><span class="k-spill" aria-hidden="true"></span></div></div>
+  </div>
+</section>
+
+<!-- 9 · FAQ -->
+<section class="sec s-mid grain" data-nav="light" aria-labelledby="h-faq">
+  <div class="wrap faq">
+    <div class="l"><h2 class="h1 rv" id="h-faq">Security questions IT and risk teams ask first.</h2><p class="lead t2">Each answer comes from the commitments on this page.</p><button class="link" type="button" data-ask>Ask Aiera <span class="ar">→</span></button></div>
+    <div class="r">
+      <details class="qa" open><summary><span>Is our data used to train AI models?</span><i></i></summary><div class="ans"><p>No. Your data is never used to train, fine-tune or improve any model. Only masked fragments reach an external model, on enterprise terms.</p></div></details>
+      <details class="qa"><summary><span>Where is our data stored?</span><i></i></summary><div class="ans"><p>Your data, documents and backups stay in your region. The application and data tiers sit in private subnets with no route to the internet, and documents sit on storage paths keyed to your tenant.</p></div></details>
+      <details class="qa"><summary><span>Who approves what an agent does?</span><i></i></summary><div class="ans"><p>You do. You set how far agents go, category by category, and you can pull autonomy back at any time. Agents use only allowed tools, as the signed-in user, and no one can raise and approve the same request.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- 10 · Security pack -->
+<section class="sec s-ink dark bridge" data-nav="dark" id="pack" aria-labelledby="h-pack">
+  <div class="wrap">
+    <div class="pack">
+      <div class="l">
+        <h2 class="d-l rv" id="h-pack">Request the security pack your IT and risk teams need.</h2>
+        <p class="lead t2">Everything your IT and risk teams ask for, under NDA.</p><p class="bs t2">Send your questionnaire too; we answer it within a week.</p>
+        <div><a class="btn btn-signal btn-l" href="contact.html?topic=security">Request the security pack <span class="ar">→</span></a></div>
+      </div>
+      <div class="r">
+        <div class="kc-shelf" data-k><ul class="kc-spines"><li class="pa" style="--h:300px;--w:66px"><span>SOC 2 Type II report</span></li><li class="st" style="--h:326px;--w:58px"><span>ISO 27001 certificate</span></li><li class="gr" style="--h:280px;--w:72px"><span>Penetration test summary</span></li><li class="pa" style="--h:312px;--w:60px"><span>Data processing agreement</span></li><li class="st" style="--h:292px;--w:64px"><span>Subprocessor list</span></li><li class="gr" style="--h:334px;--w:56px"><span>Continuity and DR summary</span></li><li class="pa" style="--h:276px;--w:70px"><span>CAIQ and SIG answers</span></li><li class="st" style="--h:318px;--w:62px"><span>Architecture deep dive</span></li></ul></div>
+      </div>
+    </div>
+    <p class="next-links closer-links" style="margin-top:56px"><a class="link" href="integrations.html">See how SpendOS connects to your ERP <span class="ar">→</span></a></p>
+  </div>
+</section>
+</main>
+<!-- foot:start -->
+<footer class="foot" data-nav="dark" data-stamped><div class="wrap"><div class="foot-cols"><div class="foot-brand"><svg width="28" height="31" viewBox="0 0 132 144" aria-hidden="true"><path fill="#F55A00" d="M93.125 72.5439L63.5273 144H0L58.7432 52.6934L93.125 72.5439ZM93.166 72.6396L131.928 95.0195V144H93.125V72.5439L93.166 72.6396ZM93.127 72.543L64.6387 44.0527L93.127 0V72.543Z"/></svg><p>Autonomous when it can be. Human where it should be.</p></div><div><p class="foot-h micro">Product</p><ul><li><a href="spendos.html">SpendOS</a></li><li><a href="products.html">All products</a></li><li><a href="buying.html">Guided buying</a></li><li><a href="sourcing.html">Sourcing</a></li><li><a href="negotiation.html">Negotiation</a></li><li><a href="should-cost.html">Should-cost</a></li><li><a href="suppliers.html">Suppliers and contracts</a></li><li><a href="integrations.html">Integrations</a></li><li><a href="implementation.html">Implementation</a></li></ul></div><div><p class="foot-h micro">Agents</p><ul><li><a href="agents.html">All agents</a></li><li><a href="aiera.html">Aiera</a></li><li><a href="knowledge-graph.html">Knowledge Hub</a></li><li><a href="lab.html">Walkthroughs</a></li></ul></div><div><p class="foot-h micro">Industries</p><ul><li><a href="industry-consumer-goods.html">Consumer goods</a></li><li><a href="industry-manufacturing.html">Manufacturing</a></li><li><a href="industry-automotive.html">Automotive</a></li><li><a href="industry-chemicals.html">Chemicals</a></li><li><a href="industry-pharma.html">Pharma</a></li><li><a href="industry-energy.html">Energy and utilities</a></li><li><a href="industry-retail.html">Retail</a></li><li><a href="industry-healthcare.html">Healthcare</a></li><li><a href="industry-technology.html">Technology</a></li><li><a href="industry-financial-services.html">Financial services</a></li><li><a href="industry-infrastructure.html">Infrastructure</a></li></ul></div><div><p class="foot-h micro">Resources</p><ul><li><a href="resources.html">All resources</a></li><li><a href="customers.html">Customer stories</a></li><li><a href="why-spendos.html">Why SpendOS</a></li><li><a href="guides.html">Briefings</a></li><li><a href="glossary.html">Glossary</a></li></ul></div><div><p class="foot-h micro">Company</p><ul><li><a href="trust.html">Trust</a></li><li><a href="about.html">About</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact</a></li><li><a href="contact.html?topic=experience&amp;from=trust">Experience SpendOS</a></li></ul></div></div><div class="foot-word" aria-hidden="true"><div class="fw"></div></div><div class="foot-legal"><span>© 2026 Aerchain. All rights reserved.</span></div></div></footer>
+<!-- foot:end -->
+
+<script src="assets/site.js"></script>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); }, reduce = window.AER.reduce;
+
+  /* ---- Fragments ---- */
+  var rec = $("rec"), ext = $("ext"), fs = [].slice.call(document.querySelectorAll(".fstep"));
+  function setF(n) {
+    fs.forEach(function (f, i) { f.classList.toggle("on", i === n); f.querySelector("button").setAttribute("aria-expanded", i === n); });
+    rec.classList.toggle("m", n >= 1); ext.classList.toggle("on", n === 2);
+    $("gwl").textContent = n === 0 ? "Gateway · nothing sent" : n === 1 ? "Gateway · masked and split" : "Gateway · 3 fragments sent";
+    $("gwr").textContent = n === 2 ? "3 fragments" : n === 1 ? "masking" : "0 fragments";
+  }
+  fs.forEach(function (f, i) { f.querySelector("button").onclick = function () { setF(i); auto = false; }; });
+  var auto = !reduce, fi = 0;
+  var fo = new IntersectionObserver(function (es) { if (es[0].isIntersecting && auto && !fo.t) { fo.t = setInterval(function () { if (!auto || fi >= 2) return clearInterval(fo.t); fi++; setF(fi); }, 6000); } }, { threshold: .4 });
+  fo.observe(rec);
+  /* fixed heights: measure every state once (no paint between), keep the tallest (launch fix, 2 Dec) */
+  var fl = $("fsteps");
+  function fitF() {
+    var cur = fs.reduce(function (a, f, i) { return f.classList.contains("on") ? i : a; }, 0), hl = 0, hr = 0;
+    fl.style.minHeight = ""; rec.style.minHeight = "";
+    for (var k = 0; k < 3; k++) { setF(k); hl = Math.max(hl, fl.offsetHeight); hr = Math.max(hr, rec.offsetHeight); }
+    setF(cur); fl.style.minHeight = hl + "px"; rec.style.minHeight = hr + "px";
+  }
+  fitF();
+  var fz; window.addEventListener("resize", function () { clearTimeout(fz); fz = setTimeout(fitF, 150); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitF);
+  window.addEventListener("load", fitF);
+
+  /* ---- Five layers: glass plates; the selected plate lifts (depth_company.py) ---- */
+  var LAY = [["Network", "The application and data tiers sit in private subnets with no route to the internet. Traffic enters only through the edge firewall and the load balancer."],
+    ["Identity", "Each request carries a signed identity tied to exactly one customer. Nothing downstream runs until that binding is checked."],
+    ["Application", "The application adds the customer filter to every query it builds, so one customer's screen can never list another's records."],
+    ["Database", "Even if the application filter were missed, row-level security in the database refuses rows that belong to anyone else."],
+    ["Storage", "Documents sit on storage paths keyed to your tenant, and every download link is signed and expires."]];
+  var LR = $("layrows"), lsel = 0, LB = [].slice.call(LR.querySelectorAll(".kc-lb")), LP = [].slice.call(LR.querySelectorAll(".kc-pl"));
+  LB.forEach(function (b, i) { b.onclick = function () { lsel = i; drawL(); }; });
+  function drawL() {
+    LB.forEach(function (b, i) { b.classList.toggle("on", i === lsel); b.setAttribute("aria-pressed", i === lsel); });
+    LP.forEach(function (p, i) { p.classList.toggle("on", i === lsel); });
+    $("ldet").innerHTML = '<span class="micro t2">Layer ' + (lsel + 1) + " of 5</span><b class=\"h3\">" + LAY[lsel][0] + '</b><p class="t2">' + LAY[lsel][1] + "</p>"; }
+  drawL();
+
+  /* ---- Autonomy: four rails, one marker each (depth_company.py) ---- */
+  var LV = ["Suggest", "Prepare", "Act with approval", "Act alone"];
+  var CATS = [["Capex projects", "One-off, high value", 0], ["Strategic materials", "Few suppliers, big exposure", 1], ["Packaging and logistics", "Recurring, index-linked", 2], ["MRO repeats", "Catalog and contract buys", 3]];
+  var WHO = [
+    ["Agents gather the market, past awards and supplier history, and suggest an approach.", "People run the event and decide every step."],
+    ["Agents prepare the RFQ, the shortlist and the comparison, ready to send.", "People send it, negotiate and award."],
+    ["Agents run the event, negotiate two rounds and recommend the split.", "People approve the award before anything is ordered."],
+    ["Agents order against contract and policy, end to end.", "People see every order and can pull autonomy back at any time."]];
+  var cats = $("cats"), csel = 2;
+  CATS.forEach(function (c, i) {
+    var row = document.createElement("div"); row.className = "cat kc-cat";
+    row.innerHTML = "<div><b>" + c[0] + "</b><small>" + c[1] + '</small></div><div class="kc-rail" role="radiogroup" aria-label="Autonomy for ' + c[0].toLowerCase() + '"><i class="kc-rl" aria-hidden="true"><i class="kc-rf"></i></i>' +
+      LV.map(function (l, j) { return '<button type="button" role="radio" data-j="' + j + '" style="--j:' + j + '" aria-label="' + l + '"><i class="kc-tk"></i></button>'; }).join("") + '<i class="kc-mk" aria-hidden="true"></i></div>';
+    [].forEach.call(row.querySelectorAll("button"), function (b) { b.onclick = function () { c[2] = +b.dataset.j; csel = i; paintA(); }; b.onfocus = function () { csel = i; paintW(); }; });
+    cats.appendChild(row);
+  });
+  function paintA() { [].forEach.call(cats.children, function (row, i) { row.style.setProperty("--v", CATS[i][2]); row.classList.toggle("sel", i === csel);
+    [].forEach.call(row.querySelectorAll("button"), function (b, j) { b.setAttribute("aria-checked", j === CATS[i][2]); b.tabIndex = j === CATS[i][2] ? 0 : -1; }); }); paintW(); }
+  function paintW() { var c = CATS[csel], w = WHO[c[2]];
+    $("who2").innerHTML = '<div class="k-hd"><span class="k-id">' + c[0] + '</span></div><b class="h3">' + LV[c[2]] + '</b><div class="row2"><b>Agents</b><span>' + w[0] + '</span></div><div class="row2"><b>People</b><span>' + w[1] + "</span></div>" +
+      (c[2] === 2 ? '<p class="kc-call"><span class="k-st k-o">Your call</span><span>approve or hold</span></p>' : ""); }
+  paintA();
+})();
+</script>
+<script src="assets/kit.js"></script>
+<script src="assets/motion.js"></script>
+</body>
+</html>

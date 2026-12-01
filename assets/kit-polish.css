@@ -1,0 +1,131 @@
+/* Depth polish, batch 8 (visual rebuild plan §3 "Benchmarks" and "Animesh's own pages"). Linked from home, spendos,
+   products and industries only, after each page's own styles. Materials only: warm light from the top-left, grain,
+   edge light, shadows falling down-right. No new text size: every font size here is a type token (home type gate).
+   Nothing in the Home hero changes. */
+
+:root{
+  /* grain as a background layer that carries its own alpha, so it stacks under content without blend modes */
+  --kp-grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .07 0 0 0 0 .067 0 0 0 0 .06 -.2 0 0 0 .115'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --kp-grain-l:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 .97 .2 0 0 0 -.08'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --kp-lite:radial-gradient(120% 90% at 0% 0%, rgba(255,252,246,.75), rgba(255,252,246,0) 60%);
+  --kp-lite-d:radial-gradient(110% 90% at 0% 0%, rgba(255,255,255,.06), rgba(255,255,255,0) 60%);
+  --kp-floor:linear-gradient(315deg, rgba(17,17,16,.07), rgba(17,17,16,0) 40%);
+  --kp-floor-d:linear-gradient(315deg, rgba(0,0,0,.26), rgba(0,0,0,0) 42%);
+  --kp-beam:linear-gradient(118deg, rgba(255,255,255,.065) 0, rgba(255,255,255,.02) 28%, rgba(255,255,255,0) 46%);
+  --kp-sheen-d:linear-gradient(180deg, rgba(255,255,255,.035), rgba(255,255,255,0) 55%);
+  --kp-edge-d:inset 1px 1px 0 rgba(255,255,255,.09);
+  --kp-raised:drop-shadow(1px 2px 2px rgba(17,17,16,.12)) drop-shadow(6px 18px 20px rgba(17,17,16,.14));
+  --kp-raised-dk:drop-shadow(1px 2px 2px rgba(17,17,16,.16)) drop-shadow(8px 26px 30px rgba(17,17,16,.24));
+}
+
+/* a wrapper that lets a chamfered (clip-path) panel cast its shadow */
+.kp-lift{ filter:var(--kp-raised-dk); }
+
+/* the line field on an existing stage washes out toward the light (top-left), as on the kit's warm stage */
+body[data-page="home"] .chg .stage > .field,
+body[data-page="spendos"] .sx-st > .field{
+  -webkit-mask:linear-gradient(135deg, transparent 0, rgba(0,0,0,.35) 30%, #000 58%); mask:linear-gradient(135deg, transparent 0, rgba(0,0,0,.35) 30%, #000 58%); }
+
+/* =====================================================================================================================
+   HOME (below the fold only)
+   ===================================================================================================================== */
+
+/* type gate: stray sizes mapped onto the type tokens (13 → 12 or 15, 14 → 15, 18 → lead, 36 → h2, 96 → display) */
+body[data-page="home"] .kh-src span{ font-size:var(--fs-mono); }
+body[data-page="home"] .kh-card p{ font-size:var(--fs-small); }
+body[data-page="home"] .kh-card .nx{ font-size:var(--fs-small); }
+body[data-page="home"] .tm-tabs button span{ font-size:var(--fs-mono); }
+body[data-page="home"] .iw-from a span, body[data-page="home"] .iw-roles span{ font-size:var(--fs-mono); }
+body[data-page="home"] .iw-step button{ font-size:var(--fs-lead); }
+body[data-page="home"] .tm-q blockquote{ font-size:var(--fs-h2); }
+body[data-page="home"] .tm-m .n{ font-size:var(--fs-display); }
+body[data-page="home"] .tm-m .n small{ font-size:var(--fs-h2); }
+
+/* three changes: the stage gets the kit's light, floor shade and grain */
+body[data-page="home"] .chg .stage{ background:var(--kp-floor), var(--kp-lite), var(--kp-grain), var(--s100); }
+
+/* process map: the chart panel gets a beam from the top-left, grain and edge light */
+body[data-page="home"] .pm-chart{ background:var(--kp-beam), var(--kp-floor-d), var(--kp-grain-l), var(--s1400);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.06), var(--kp-edge-d); }
+
+/* Knowledge Hub: a lit, grained dark panel that casts a shadow on the stone; feed cards with edge light;
+   the newest card settles forward */
+body[data-page="home"] #kh{ background:var(--kp-lite-d), var(--kp-floor-d), var(--kp-grain-l), var(--s1500); box-shadow:var(--kp-edge-d); }
+body[data-page="home"] .kh-card{ background:var(--kp-sheen-d), var(--s1300);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.06), var(--kp-edge-d), 3px 12px 22px rgba(0,0,0,.32);
+  transition:translate .8s var(--ease), box-shadow .8s var(--ease), background-color .8s var(--ease); }
+body[data-page="home"] .kh-card.new{ animation:khin .6s var(--ease) both, kpSettle .8s .6s var(--ease) both; background-color:var(--s1200);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.08), inset 1px 1px 0 rgba(255,255,255,.13), 10px 30px 44px rgba(0,0,0,.5), 2px 6px 12px rgba(0,0,0,.3); }
+@keyframes kpSettle{ from{ translate:0 0; } to{ translate:0 -5px; } }
+
+/* agents: six steps on one thread that runs on to the card where a person decides (kit-polish.js draws it) */
+body[data-page="home"] .kp-ag{ position:relative; border-top:0; }
+body[data-page="home"] .kp-ag li, body[data-page="home"] .kp-ag li:not(:nth-child(3n+1)), body[data-page="home"] .kp-ag li:nth-child(even){ border:0; }
+body[data-page="home"] .kp-ag li a{ position:relative; z-index:1; }
+.kp-th{ position:absolute; left:0; top:0; width:100%; height:100%; overflow:visible; pointer-events:none; z-index:0; }
+.kp-th path{ fill:none; stroke:rgba(255,255,255,.3); stroke-width:1.5; }
+.kp-th rect{ fill:var(--s1400); stroke:var(--s400); stroke-width:1; transition:fill .4s var(--ease), stroke .4s var(--ease), opacity .4s var(--ease); }
+.kp-th rect.end{ fill:var(--s50); stroke:var(--s50); }
+html.kp-js .kp-th:not(.on) rect{ opacity:0; }
+.kp-th.on path{ transition:stroke-dashoffset 1.6s ease-in-out .1s; }
+.kp-th.on rect{ transition-delay:calc(.1s + var(--d, 0s)); }
+.kp-th.still path, .kp-th.still rect{ transition:none !important; }
+.kp-agw{ position:relative; }
+@media (min-width:1200px){
+  body[data-page="home"] .kp-ag{ grid-template-columns:repeat(6,minmax(0,1fr)); column-gap:24px; padding-top:8px; }
+  body[data-page="home"] .kp-ag a, body[data-page="home"] .kp-ag li:nth-child(3n+1) a{ grid-template-columns:1fr; gap:44px; align-items:start; align-content:start; padding:0; }
+  body[data-page="home"] .asks{ margin-top:88px; }
+}
+@media (max-width:1199px){
+  body[data-page="home"] .kp-ag{ grid-template-columns:1fr; }
+  body[data-page="home"] .kp-ag a, body[data-page="home"] .kp-ag li:nth-child(3n+1) a, body[data-page="home"] .kp-ag li:nth-child(even) a{ grid-template-columns:56px 1fr; gap:24px; padding:14px 0; }
+}
+@media (max-width:640px){
+  body[data-page="home"] .kp-ag a, body[data-page="home"] .kp-ag li:nth-child(3n+1) a, body[data-page="home"] .kp-ag li:nth-child(even) a{ grid-template-columns:44px 1fr; gap:16px; padding:12px 0; }
+}
+
+/* customers: the result plate gets light, grain and edge light, and casts a shadow */
+body[data-page="home"] .kp-tmw{ display:grid; }
+body[data-page="home"] .kp-tmw > .tm-m{ height:100%; background:var(--kp-lite-d), var(--kp-floor-d), var(--kp-grain-l), var(--s1500); box-shadow:var(--kp-edge-d); }
+body[data-page="home"] .tm-m .field{ -webkit-mask:linear-gradient(135deg, transparent 0, rgba(0,0,0,.4) 30%, #000 60%); mask:linear-gradient(135deg, transparent 0, rgba(0,0,0,.4) 30%, #000 60%); }
+
+/* industries widget: the two dark panels stand off the section with edge light and a shadow; the light card gets paper */
+body[data-page="home"] .iw-c{ background:var(--kp-sheen-d), var(--kp-grain-l), var(--s1300);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.06), var(--kp-edge-d), 6px 24px 40px rgba(0,0,0,.42), 1px 3px 6px rgba(0,0,0,.3); }
+body[data-page="home"] .iw-go{ background:var(--kp-lite), var(--kp-grain), linear-gradient(180deg,#FFFFFF,#F4F3EF); box-shadow:inset 1px 1px 0 rgba(255,255,255,.8); }
+
+@media (prefers-reduced-motion:reduce){
+  body[data-page="home"] .kh-card.new{ animation:none; translate:0 -5px; }
+  .kp-th path, .kp-th rect{ transition:none !important; }
+}
+
+/* =====================================================================================================================
+   SPENDOS (stages, paper and the numbers on dark; scenes, motion and copy unchanged)
+   ===================================================================================================================== */
+body[data-page="spendos"] .sx-st{ background:var(--kp-floor), var(--kp-lite), var(--kp-grain), var(--s100); }
+body[data-page="spendos"] .pc, body[data-page="spendos"] .cr-card, body[data-page="spendos"] .mg-rec, body[data-page="spendos"] .mg-toast, body[data-page="spendos"] .oc-chip:not(.on){
+  background-image:linear-gradient(180deg, #FFFFFF, #FBFAF7); }
+body[data-page="spendos"] .sec.s-dark.bridge{ background:var(--kp-beam), var(--kp-grain-l), var(--ink-glow, none), var(--s1400); }
+
+/* =====================================================================================================================
+   PRODUCTS and INDUSTRIES (Animesh's designs: warmth, grain and edge light on existing surfaces only)
+   ===================================================================================================================== */
+/* stone sections: warm light from the top-left under the existing grain */
+body[data-page="products"] .sec.s-page, body[data-page="products"] .sec.s-mid, body[data-page="products"] .sec.s-alt,
+body[data-page="industries"] .sec.s-page, body[data-page="industries"] .sec.s-mid, body[data-page="industries"] .sec.s-alt{
+  background-image:radial-gradient(80% 60% at 0% 0%, rgba(255,252,246,.5), rgba(255,252,246,0) 62%), linear-gradient(315deg, rgba(17,17,16,.035), rgba(17,17,16,0) 45%); }
+/* closing doors: edge light, and they cast a shadow on the stone */
+body[data-page="products"] .doors, body[data-page="industries"] .doors{ filter:var(--kp-raised); }
+body[data-page="products"] .door.side, body[data-page="industries"] .door.side{ background:var(--kp-lite), var(--kp-grain), var(--s50); box-shadow:inset 1px 1px 0 rgba(255,255,255,.75); }
+body[data-page="products"] .door.next, body[data-page="industries"] .door.next{ background:var(--kp-lite-d), var(--kp-grain-l), var(--s1500); box-shadow:var(--kp-edge-d); }
+/* products: the recovery plate and the Knowledge Hub bar get light and grain; the hero panel and chips get grain */
+body[data-page="products"] .pay-l{ background:var(--kp-lite-d), var(--kp-floor-d), var(--kp-grain-l), var(--s1500); box-shadow:var(--kp-edge-d); }
+body[data-page="products"] .kh{ background:var(--kp-lite-d), var(--kp-grain-l), var(--s1500); box-shadow:var(--kp-edge-d); }
+body[data-page="products"] .cy{ background:var(--kp-lite), var(--kp-grain), #ECEAE3; }
+/* industries: the AI-investment chart and the story cards get paper grain and light */
+body[data-page="industries"] .aic{ background:var(--kp-lite), var(--kp-grain), var(--s50); }
+body[data-page="industries"] .pk{ background:var(--kp-lite), var(--kp-grain), var(--s50); }
+
+/* launch (2 Dec), industries hub: the ledger footer keeps room for two lines, so a long "Explore …" link that wraps
+   does not change the height of the first section while the ledger runs through the industries */
+#lv .lv-ft{ min-height:78px; align-content:flex-start; }

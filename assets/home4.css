@@ -1,0 +1,53 @@
+/* Home, 1 Dec 2026, round 2: less text, a clearer second fold, keyword tags, icon industry picker. Loaded after home3.css. */
+
+/* Hero: the SpendOS tile and the subline are gone. Thesis on the left, the one action on the right. */
+.hero .hero-copy{ grid-template-columns:minmax(0,1fr); }
+.hero .hx-act{ justify-items:end; align-self:end; }
+@media (max-width:900px){ .hero .hx-act{ justify-items:start; } }
+@media (max-width:700px){ .hero .htag{ max-width:calc(100vw - 40px); } }
+
+/* Second fold: SpendOS lane, day 1 opened up, replay */
+.pm-lane-l.sp{ fill:var(--s50); font-weight:600; font-size:17px; }
+.pm-note.end{ fill:var(--s50); font-weight:500; }
+.pm-note.st{ fill:var(--s300); font-size:14px; }
+.pm-note.st.ag{ fill:var(--s50); font-size:15px; font-weight:600; }
+.pm-replay{ position:absolute; top:16px; right:16px; width:36px; height:36px; display:grid; place-items:center; border-radius:999px; color:var(--s400); box-shadow:inset 0 0 0 1px rgba(255,255,255,.18); transition:color .25s var(--ease), box-shadow .25s var(--ease), transform .5s var(--ease); z-index:2; }
+.pm-replay svg{ width:18px; height:18px; }
+.pm-replay:hover, .pm-replay:focus-visible{ color:var(--s50); box-shadow:inset 0 0 0 1px rgba(255,255,255,.5); }
+.pm-replay:active{ transform:rotate(-120deg); }
+@media (max-width:700px){ .pm-replay{ top:10px; right:10px; width:32px; height:32px; } }
+
+/* Three changes: Freedom, Judgment, Foresight */
+.chg-i button{ grid-template-columns:12px minmax(0,1fr) auto; }
+.chg-i .kw{ font:500 12px/1 var(--mono); letter-spacing:.1em; text-transform:uppercase; color:var(--s800); padding:6px 8px; box-shadow:inset 0 0 0 1px var(--s300); align-self:center; transition:color .3s var(--ease), background .3s var(--ease), box-shadow .3s var(--ease); }
+.chg-i.on .kw{ background:var(--s1500); color:var(--s50); box-shadow:none; }
+
+/* Mock decision cards on Home: options shown as a static line, not buttons */
+.dec .opts{ font:500 12px/1.4 var(--mono); letter-spacing:.08em; text-transform:uppercase; color:var(--s400); }
+.dec .opts b{ color:var(--s50); font-weight:500; }
+
+/* Industry picker: icons that open into their name on hover, focus or selection */
+.iw-inds{ gap:10px; max-width:none; }
+.iw-inds button{ padding:0; gap:0; width:auto; min-width:48px; height:48px; justify-content:flex-start; color:var(--s300); }
+.iw-inds button svg{ width:22px; height:22px; margin:0 13px; }
+.iw-inds button .nm{ display:inline-block; max-width:0; overflow:hidden; white-space:nowrap; opacity:0; transition:max-width .4s var(--ease), opacity .3s var(--ease), padding .4s var(--ease); }
+.iw-inds button:hover .nm, .iw-inds button:focus-visible .nm, .iw-inds button[aria-checked=true] .nm{ max-width:220px; opacity:1; padding-right:18px; }
+.iw-inds button svg{ transition:margin .4s var(--ease); }
+.iw-inds button:hover svg, .iw-inds button:focus-visible svg, .iw-inds button[aria-checked=true] svg{ margin-right:10px; }
+@media (max-width:700px){ .iw-inds{ flex-wrap:wrap; overflow:visible; margin:0; padding:0; gap:8px; } .iw-inds button{ height:44px; min-width:44px; } .iw-inds button svg{ margin:0 11px; } }
+@media (hover:none){ .iw-inds button:hover .nm{ max-width:0; opacity:0; padding-right:0; } .iw-inds button:hover svg{ margin-right:11px; } .iw-inds button[aria-checked=true] .nm{ max-width:220px; opacity:1; padding-right:16px; } .iw-inds button[aria-checked=true] svg{ margin-right:8px; } }
+
+/* Industry page preview: show the whole thumbnail, no crop */
+.iw-go .img{ aspect-ratio:2/1; }
+/* tablets: picture on top at 2:1, text below, so the preview is never cropped */
+@media (max-width:1100px) and (min-width:701px){ .iw-grid .iw-go{ grid-template-columns:minmax(0,1fr); } .iw-go .img{ aspect-ratio:2/1; } }
+@media (max-width:700px){ .iw-go .img{ aspect-ratio:2/1; } }
+
+/* Proof strip: figures, not links */
+.tm-strip > div{ cursor:default; }
+.pm-chart{ padding-top:60px; }
+@media (max-width:900px){ .pm-chart{ padding-top:48px; } }
+
+/* iPad and tablets (1 Dec): the hero signal tag sizes to its text, so it can be kept inside the screen */
+.hero .htag{ width:max-content; max-width:calc(100% - 32px); }
+.hero .htag em{ white-space:normal; }

@@ -1,0 +1,78 @@
+# Aerchain
+
+> Aerchain SpendOS is an AI-native procurement platform for direct and indirect spend, in which AI agents run the source-to-pay routine on one Knowledge Hub. It is built for large enterprises and their procurement, finance and IT teams. The thesis is: Autonomous when it can be. Human where it should be.
+
+## Platform
+
+- [AI Procurement Software for All Enterprise Spend](https://www.aerchain.io/): Aerchain SpendOS is AI procurement software for direct and indirect spend. Agents run the source-to-pay routine and your team makes the calls that matter.
+- [SpendOS: The Agentic Procurement Platform](https://www.aerchain.io/spendos.html): SpendOS is an agentic procurement platform that sits above your ERP. It keeps the context behind every purchase and acts on it, with people on the big calls.
+- [Procurement Software Compared: Suites and Agents](https://www.aerchain.io/why-spendos.html): A plain comparison of procurement software: enterprise suites, point tools, intake and orchestration layers and agentic platforms, and when each one fits.
+- [Procurement Glossary: Source-to-Pay Terms Defined](https://www.aerchain.io/glossary.html): A plain-language procurement glossary: source-to-pay, procure-to-pay, RFx, e-auction, tail spend, should-cost, guided buying, agentic procurement and more.
+
+## Products
+
+- [Source-to-Pay Software Run by AI Agents](https://www.aerchain.io/products.html): SpendOS covers source-to-pay: guided buying, e-sourcing, negotiation, should-cost, contracts and invoice matching, with AI agents working on one knowledge base.
+- [Guided Buying and Intake Orchestration Software](https://www.aerchain.io/buying.html): Guided buying with intake and orchestration built in. People ask in plain words, agents route each line to a catalog or contract, and exceptions reach a buyer.
+- [Autonomous Sourcing and E-Sourcing RFx Software](https://www.aerchain.io/sourcing.html): Autonomous sourcing for every RFQ, RFP and tender. Agents draft the RFx, find suppliers, compare bids and model award scenarios; your buyers sign the award.
+- [Autonomous Negotiation and E-Auction Software](https://www.aerchain.io/negotiation.html): Autonomous negotiation and e-auction software for procurement. Agents run rounds inside the limits you set, check bidding patterns and hand over at your line.
+- [Should-Cost Analysis Software for Procurement](https://www.aerchain.io/should-cost.html): Should-cost analysis for every quote. SpendOS builds the cost model from your price history and market indices, so buyers negotiate the margin, not the guess.
+- [Supplier Management, CLM and Invoice Matching](https://www.aerchain.io/suppliers.html): Supplier management software with contract lifecycle management and invoice matching on one record, from onboarding and risk to renewal. Your ERP still pays.
+- [Procurement ERP Integration for SAP and Oracle](https://www.aerchain.io/integrations.html): SpendOS integrates with SAP, Oracle and Microsoft Dynamics and works alongside the suite you already run. Your ERP stays the system of record for every order.
+- [Procurement Software Implementation, Gate by Gate](https://www.aerchain.io/implementation.html): How a SpendOS implementation runs: four gates, named owners on both sides, one business first and then wave by wave, with people trained in their own work.
+
+## Agents
+
+- [AI Agents for Procurement: 60 Agents, One Team](https://www.aerchain.io/agents.html): Meet the AI agents for procurement inside SpendOS. Sixty agents cover request to payment, and each one stops where your policy says a person should decide.
+- [Procurement Intake Agents for Purchase Requests](https://www.aerchain.io/agent-intake.html): Procurement intake agents turn plain words, files and emails into structured lines, check them against policy and route each one to the right buying channel.
+- [AI Sourcing Agents for RFx and Supplier Discovery](https://www.aerchain.io/agent-sourcing.html): AI sourcing agents draft the RFx, find and invite suppliers, chase replies and read every quote, so the cost picture is ready before anyone negotiates.
+- [Bid Analysis Software for Like-for-Like Scoring](https://www.aerchain.io/agent-bid-analysis.html): Bid analysis agents check compliance, normalize bids in any language and score them on technical and commercial terms, with the reason for every score shown.
+- [AI Negotiation Agents for Supplier Negotiation](https://www.aerchain.io/agent-negotiation.html): AI negotiation agents set the target, pick the playbook and run rounds by email or chat inside the limits you set. Above your line, a buyer takes over.
+- [E-Auction Software with AI Agents and Bid Checks](https://www.aerchain.io/agent-e-auction.html): E-auction agents set up lots, rules and extensions, run the reverse auction with rank-only visibility and flag unusual bidding patterns for your committee.
+- [Award Scenario Optimization for Sourcing Events](https://www.aerchain.io/agent-award.html): Award agents apply your constraints, build and verify split-award scenarios with an exact solver and draft the award note. A person signs, with the working.
+- [Aiera: Procurement AI Assistant for Every Channel](https://www.aerchain.io/aiera.html): Aiera is the procurement AI assistant in SpendOS. Ask in plain words by web, mobile, Teams, Slack, email or voice, and agents do the work behind the answer.
+- [Procurement Knowledge Hub and Spend Analytics](https://www.aerchain.io/knowledge-graph.html): The SpendOS Knowledge Hub connects suppliers, items, prices, contracts and decisions, so spend analytics and every agent read from the same checked record.
+- [Agentic Procurement Walkthroughs: SpendOS at Work](https://www.aerchain.io/lab.html): Narrated walkthroughs of SpendOS on sample data: a request becomes a purchase order, quotes are compared, a negotiation runs its rounds and an award is signed.
+
+## Industries
+
+- [Procurement Software by Industry for All Spend](https://www.aerchain.io/industries.html): See how direct and indirect procurement differs across eleven industries, where spend tends to leak in each, and how SpendOS agents and your people close it.
+- [Automotive Procurement Software for All Spend](https://www.aerchain.io/industry-automotive.html): AI procurement software for automotive spend: metals, chips, parts and plants. See where direct and indirect spend leaks, and how agents and people close it.
+- [Chemicals Procurement Software for All Your Spend](https://www.aerchain.io/industry-chemicals.html): AI procurement software for chemicals spend: feedstocks, catalysts, plant services and freight. See where spend leaks, and how agents and people close it.
+- [Consumer Goods (CPG) Procurement Software](https://www.aerchain.io/industry-consumer-goods.html): AI procurement software for consumer goods spend: commodities, packaging, co-packers and marketing. See where spend leaks, and how agents and people close it.
+- [Energy and Utilities Procurement Software](https://www.aerchain.io/industry-energy.html): AI procurement software for energy and utilities spend: fuel, equipment, projects and field services. See where spend leaks, and how agents and people close it.
+- [Financial Services Procurement Software](https://www.aerchain.io/industry-financial-services.html): AI procurement software for banking and financial services: technology, services, outsourcing and facilities. See where spend leaks and how it is closed.
+- [Healthcare Procurement Software for Providers](https://www.aerchain.io/industry-healthcare.html): AI procurement software for healthcare providers: consumables, drugs, equipment and facilities. See where spend leaks, and how agents and people close it.
+- [Infrastructure and Capex Procurement Software](https://www.aerchain.io/industry-infrastructure.html): AI procurement software for conglomerates and infrastructure: steel, equipment, EPC packages and O&M. See where spend leaks, and how agents and people close it.
+- [Manufacturing Procurement Software for All Spend](https://www.aerchain.io/industry-manufacturing.html): AI procurement software for industrial manufacturing: materials, components, spares and capex. See where spend leaks, and how agents and people close it.
+- [Pharma and Life Sciences Procurement Software](https://www.aerchain.io/industry-pharma.html): AI procurement software for pharma and life sciences: APIs, packaging, labs and clinical services. See where spend leaks, and how agents and people close it.
+- [Retail Procurement Software: GNFR and Logistics](https://www.aerchain.io/industry-retail.html): AI procurement software for retail spend: goods for resale, logistics, stores and fit-outs. See where spend leaks, and how agents and your people close it.
+- [Technology Procurement Software for IT and Cloud](https://www.aerchain.io/industry-technology.html): AI procurement software for technology companies: cloud, software, hardware and contractors. See where spend leaks, and how agents and your people close it.
+- [Consumer Goods Sourcing: One Pack, 11 Decisions](https://www.aerchain.io/cg-pack.html): Take one pack of biscuits apart to see eleven buying decisions across strategic sourcing, tactical sourcing and indirect buying, and how SpendOS helps on each.
+
+## Trust
+
+- [Procurement AI Security, Privacy, Responsible AI](https://www.aerchain.io/trust.html): How SpendOS keeps each customer's data apart, limits what any AI model sees, meters every AI call and leaves the decisions that matter with your people.
+
+## Proof
+
+- [Procurement Case Studies and Customer Stories](https://www.aerchain.io/customers.html): Procurement case studies from enterprises running spend on SpendOS, covering sourcing, guided buying, e-auctions and invoices, each with how it is measured.
+- [Sourcing Case Study: A Food and Beverage Group](https://www.aerchain.io/story-food-beverage.html): How a global food and beverage group brought €606M of spend across 76 plants under management on SpendOS in six months, with each figure and its baseline.
+- [E-Sourcing Case Study: Reliance Runs on SpendOS](https://www.aerchain.io/story-reliance.html): How Reliance runs sourcing on SpendOS from SAP requisition to purchase order, with more than 15,600 sourcing events on one flow and SAP as the record.
+- [Invoice Matching Case Study: AB InBev on SpendOS](https://www.aerchain.io/story-ab-inbev.html): How AB InBev processes invoices on SpendOS in minutes instead of days, with each invoice matched to its order, receipt and contract terms before payment.
+- [Guided Buying Case Study: JDE Peet's on SpendOS](https://www.aerchain.io/story-jde-peets.html): How JDE Peet's runs guided buying on SpendOS into SAP ECC, so requesters ask in their own words and each order lands in the ERP with its checks intact.
+- [E-Auction Case Study: Manjushree Runs on SpendOS](https://www.aerchain.io/story-manjushree.html): How Manjushree runs sourcing events and e-auctions on SpendOS with 87% supplier participation and 4.5% hard cash savings, measured against an agreed baseline.
+- [Procure-to-Pay Case Study: Cars24 Runs on SpendOS](https://www.aerchain.io/story-cars24.html): How Cars24 moved procure-to-pay onto SpendOS and reached 99% adoption, with requests, approvals and orders running in one flow that people actually use.
+- [Procurement Resources: Briefings and Glossary](https://www.aerchain.io/resources.html): Procurement resources from Aerchain: customer stories, briefings for the CPO, CFO and CIO, narrated walkthroughs, a plain-word glossary and the 1% Community.
+- [Procurement AI Briefings and Whitepapers](https://www.aerchain.io/guides.html): Six short briefings on agentic procurement, each written for one reader on the buying committee: the CPO, the CFO, the CIO, security, category leads and IT.
+
+## Company
+
+- [About Aerchain, the Company That Builds SpendOS](https://www.aerchain.io/about.html): Aerchain builds SpendOS, the AI-native procurement platform. Meet the founders, the investors and the beliefs every release has to keep, and see where we work.
+- [Careers at Aerchain: Build Agentic Procurement](https://www.aerchain.io/careers.html): Careers at Aerchain. Join the engineering, product, delivery and go-to-market teams building AI agents that run procurement for some of the largest enterprises.
+- [See SpendOS on Your Own Spend: Request a Session](https://www.aerchain.io/contact.html): Ask for a working session and see SpendOS run on your own spend, categories and market. Every route on this page reaches a named team with a stated reply time.
+
+## Standing facts
+
+- Your ERP stays the system of record; SpendOS proposes and the ERP validates, numbers and pays.
+- People sign every award and make every commitment above the limits a customer sets.
+- Foresight and formula or index-linked contract pricing are rolling out to customers; they are not generally available.
