@@ -322,3 +322,11 @@
 .closer .closer-top .cr{ grid-column:8 / span 5; display:grid; gap:20px; justify-items:start; }
 .next-links{ display:flex; flex-wrap:wrap; gap:12px 28px; margin:8px 0 0; max-width:none; }
 @media (max-width:900px){ .closer .closer-top .cl, .closer .closer-top .cr{ grid-column:1 / -1; } }
+
+/* ---- text cuts (2 Dec): leak rows lose their status label and unit; one arrow per row */
+.bm-row{ grid-template-rows:auto auto; }
+.bm-row .ln{ grid-row:2; }
+.bm-row .v{ grid-row:1; }
+.bm-row .go{ grid-row:2; font-size:var(--fs-body); }
+/* the pop-up footer keeps only Previous / Next */
+.lk-ft{ justify-content:flex-end; }

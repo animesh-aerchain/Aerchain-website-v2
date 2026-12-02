@@ -187,7 +187,7 @@ html.k-js [data-k]:not(.k-done) .ks-br b.gr{ transform:scaleX(0); }
 .ks-st .k-node.on > b{ color:var(--s1500); }
 html.k-js .ks-ba:not(.k-done) .ks-st .k-node.on::before{ background:var(--k-nbg); border-color:var(--s900); }
 /* the three places the lines differ: a dashed drop from the stage to each note below */
-.ks-col{ position:absolute; top:7%; bottom:-40px; left:calc(27% + 69% * var(--c) / 3); width:1px; z-index:1; pointer-events:none;
+.ks-col{ position:absolute; top:7%; bottom:-40px; left:calc(27% + 69% * var(--c) / var(--cn, 3)); width:1px; z-index:1; pointer-events:none;
   background:repeating-linear-gradient(180deg, var(--s500) 0 3px, transparent 3px 7px); }
 .ks-caps{ position:relative; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); margin:40px 4% 0 27%; }
 .ks-caps > div{ display:grid; gap:8px; align-content:start; padding:16px 24px 0 0; border-top:1px solid var(--s300); }
@@ -196,6 +196,8 @@ html.k-js .ks-ba:not(.k-done) .ks-st .k-node.on::before{ background:var(--k-nbg)
 .ks-caps .k-st.k-o::before{ background:var(--blaze); }
 html.k-js .ks-ba:not(.k-done) .ks-caps .k-st.k-resolve::before{ background:var(--s300); border-color:var(--s500); }
 .ks-caps p{ color:var(--s900); }
+/* text cuts (2 Dec): two captions where the Foresight card was cut */
+.ks-caps2{ grid-template-columns:repeat(2,minmax(0,1fr)); }
 @media (max-width:1100px){ .ks-b4{ width:calc(25% - 36px); } }
 @media (max-width:900px){
   .ks-ba .k-stage{ --k-h:auto; display:grid; gap:14px; }
@@ -245,4 +247,6 @@ html.k-js .ks-ba:not(.k-done) .ks-caps .k-st.k-resolve::before{ background:var(-
   .ks-strip, .ks-file.lg .ks-strip{ margin:-16px -18px 8px -26px; }
   .ks-files .ks-file{ --tilt:0deg; }
 }
+/* text cuts (2 Dec): the card link keeps only its arrow, set at the right */
+.ks-file .go > span:only-child{ margin-left:auto; }
 @media (prefers-reduced-motion:reduce){ .ks-file{ transition:none; } }

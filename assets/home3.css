@@ -201,3 +201,16 @@
 #kh .kh-card{ min-height:var(--kh-min,0); grid-template-rows:auto 1fr auto; }
 /* launch (2 Dec): after a tab is picked the rotation stops; the picked tab shows a full bar */
 .tm.picked .tm-tabs button[aria-selected=true]::before{ animation:none; transform:scaleX(1); }
+
+/* text cuts (2 Dec): two Knowledge Hub facts, no sub-lines; the calculator formula sits behind a click; role rows have no sub-line */
+.kh-facts{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+.iw-roles em{ grid-row:auto; }
+.iw-how{ color:var(--s500); font-size:var(--fs-small); max-width:90ch; margin-top:-8px; }
+.iw-how summary{ display:inline-flex; align-items:center; gap:8px; cursor:pointer; list-style:none; color:var(--s400); }
+.iw-how summary::-webkit-details-marker{ display:none; }
+.iw-how summary::after{ content:"+"; font-family:var(--mono); }
+.iw-how[open] summary::after{ content:"−"; }
+.iw-how summary:hover{ color:var(--s50); }
+.iw-how summary:focus-visible{ outline:2px solid currentColor; outline-offset:3px; }
+.iw-how p{ margin-top:8px; }
+@media (max-width:1100px){ .kh-facts{ grid-template-columns:1fr; } }

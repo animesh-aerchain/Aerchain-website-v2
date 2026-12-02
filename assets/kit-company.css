@@ -488,3 +488,8 @@ html.k-js .kc-shelf2[data-k]:not(.k-on) .kc-cover{ opacity:0; translate:0 16px; 
 /* launch fix B12 (2 Dec), trust "A model only ever sees fragments": the page script sets #fsteps and #rec to the height of their
    tallest state; any spare height goes to the dashed "External model" box, where the fragments arrive */
 #rec{ grid-template-rows:auto auto auto minmax(0,1fr); }
+
+/* text cuts (2 Dec) */
+.kc-cert{ margin-top:48px; max-width:640px; }
+@media (min-width:641px){ #roles .row > .micro{ grid-column:3; } }
+.kc-rp-f:first-child, .kc-rv + .kc-rv + .kc-rv + .kc-rv + .kc-rp-f{ margin-top:0; padding-top:0; border-top:0; }

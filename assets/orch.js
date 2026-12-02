@@ -104,8 +104,10 @@
   function resHTML(b) {
     var R = ROUTES.filter(function (r) { return r[0] === b[2]; })[0], people = b[2] === 'people';
     return '<div class="top"><span><i></i>Route · ' + R[1] + '</span><span>' + money(b[1]) + '</span></div>' +
+      /* text cuts (2 Dec): the "what happens" line is hidden where the lane above already says it (spendos2.css); phones hide the lane line, so they keep this one */
       '<h4>' + esc(b[0]) + '</h4><p class="ev">' + esc(b[3]) + '</p>' +
-      '<p class="opts">' + (people ? 'Above the ' + money(LIMIT) + ' agent limit · <b>your team decides</b>' : 'Inside the ' + money(LIMIT) + ' agent limit · <b>done by agents</b>') + '</p>';
+      /* plain-English fixes (2 Dec): one plain sentence that says what the limit is and what happens, not an "X · Y" label */
+      '<p class="opts">' + (people ? 'This buy is above the ' + money(LIMIT) + ' limit set for agents in this example, so <b>your team decides.</b>' : 'This buy is inside the ' + money(LIMIT) + ' limit set for agents in this example, so <b>agents finish it.</b>') + '</p>';
   }
   /* launch (2 Dec): the result card keeps the height of the tallest result at this width, so #orch never changes height; the request bar above it does the same */
   function fitRes() {

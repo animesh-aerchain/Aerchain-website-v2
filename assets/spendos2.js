@@ -117,7 +117,7 @@
       ['Connect', 'SpendOS reads your ERP, contracts, budgets and supplier records.', 'Reading'],
       ['Understand', 'It works out what the request needs and what your rules allow.', 'Understood'],
       ['Act', 'Agents source, compare and negotiate inside your limits.', 'Quotes in'],
-      ['Decide', 'Anything above your limit reaches a person, with the working shown.', 'Needs you'],
+      ['Decide', 'Anything above your limit reaches a person, with the reasoning shown.', 'You decide'],   /* plain-English fixes (2 Dec): no "the working", no "Needs you" (a longer status wrapped the record header at phone width) */
       ['Record', 'The decision is written back, so the next request starts from it.', 'Ordered']
     ];
     var M = [

@@ -104,10 +104,11 @@
     k: '<svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="2.6"/><path d="M5 6v6c0 1.4 3.1 2.6 7 2.6s7-1.2 7-2.6V6M5 12v6c0 1.4 3.1 2.6 7 2.6s7-1.2 7-2.6v-6"/></svg>'
   };
   var CELLS = [
-    { k: 'cq', t: 'First results', d: 'in your own process, closed with data you already have.' },
-    { k: 'mq', t: 'Market moves caught', d: 'where markets move first, caught before they cost you.' },
-    { k: 'cs', t: 'After a set-up step', d: 'that need a data source or a policy agreed first.' },
-    { k: 'ms', t: 'Risks hedged', d: 'from market swings your team decides, every option modeled.' }
+    /* plain-English fixes (2 Dec): each step note is a full sentence; d(n, more) keeps the verb right for one leak */
+    { k: 'cq', t: 'First results', d: function (n) { return 'SpendOS can help close ' + n + ' leak' + (n === 1 ? '' : 's') + ' inside your own process.'; } },
+    { k: 'mq', t: 'Market moves caught', d: function (n) { return 'SpendOS can help catch ' + n + ' leak' + (n === 1 ? '' : 's') + ' when a market price moves.'; } },
+    { k: 'cs', t: 'After a set-up step', d: function (n, more) { return n + (more ? ' more' : '') + (n === 1 ? ' leak needs' : ' leaks need') + ' a data source or a policy agreed first.'; } },
+    { k: 'ms', t: 'Risks hedged', d: function (n) { return n + (n === 1 ? ' leak comes from market swings, and your team decides it.' : ' leaks come from market swings, and your team decides each one.'); } }
   ];
   document.querySelectorAll('[data-beam]').forEach(function (host) {
     var L = window.LENS, X = window.LEAKX || {}; if (!L) return;
@@ -161,7 +162,7 @@
       if (filt) cats.forEach(function (c) { cnt[c.name] = md.byCat[c.name].rows.filter(function (r) { return cellOf(r.id) === filt; }).length; });
       nodesBox.innerHTML = cats.map(function (c, i) {
         var d = md.byCat[c.name], pc = (xs[i] / W * 100).toFixed(3), on = i === active;
-        return '<button type="button" class="bm-node' + (on ? ' on' : '') + (filt && !cnt[c.name] ? ' dim' : '') + '" style="left:' + pc + '%" data-i="' + i + '" aria-expanded="' + (open === i) + '" aria-controls="bm-fan"><span class="nm">' + esc(short[c.name]) + '</span><span class="lk">' + M(d.leak) + '</span><span class="sp">lost a year, of ' + M(d.spend) + '</span>' + (filt ? '<span class="ct">' + cnt[c.name] + ' of ' + d.rows.length + ' leaks</span>' : '') + '</button>';
+        return '<button type="button" class="bm-node' + (on ? ' on' : '') + (filt && !cnt[c.name] ? ' dim' : '') + '" style="left:' + pc + '%" data-i="' + i + '" aria-expanded="' + (open === i) + '" aria-controls="bm-fan"><span class="nm">' + esc(short[c.name]) + '</span><span class="lk">' + M(d.leak) + '</span><span class="sp">of ' + M(d.spend) + ' spent</span>' + (filt ? '<span class="ct">' + cnt[c.name] + ' of ' + d.rows.length + ' leaks</span>' : '') + '</button>';
       }).join('');
       renderFan(md); renderWhere(md);
     }
@@ -171,7 +172,7 @@
       var c = cats[open], d = md.byCat[c.name], mx = d.rows[0].today;
       fan.innerHTML = '<div class="bm-rows">' + d.rows.map(function (r, j) {
         var w = (12 + 88 * r.today / mx).toFixed(1), dim = filt && cellOf(r.id) !== filt;
-        return '<button type="button" class="bm-row' + (dim ? ' dim' : '') + '" data-j="' + j + '" style="transition-delay:' + (j * 60) + 'ms"><span class="t">' + esc(Y[r.id].label) + '</span><span class="m">' + (ctrl(r.id) ? 'Inside your process' : 'Markets or suppliers') + ' · ' + (quick(r.id) ? 'SpendOS closes most of it today' : 'Needs set-up or a decision') + '</span><span class="ln"><i style="width:' + w + '%"></i></span><span class="v">' + M(r.today) + '<small>a year</small></span><span class="go" aria-hidden="true">How it closes →</span></button>';
+        return '<button type="button" class="bm-row' + (dim ? ' dim' : '') + '" data-j="' + j + '" style="transition-delay:' + (j * 60) + 'ms"><span class="t">' + esc(Y[r.id].label) + '</span><span class="ln"><i style="width:' + w + '%"></i></span><span class="v">' + M(r.today) + '</span><span class="go" aria-hidden="true">→</span></button>';
       }).join('') + '</div>';
       requestAnimationFrame(function () { requestAnimationFrame(function () { fan.querySelectorAll('.bm-row').forEach(function (b) { b.classList.add('in'); }); connect(); }); });
     }
@@ -181,12 +182,12 @@
       md.ids.forEach(function (id) { var a = agg[cellOf(id)]; a.n++; a.today += md.all[id].today; a.back += md.all[id].today - md.all[id].after; });
       var lost = 0, won = 0; CELLS.forEach(function (c) { lost += agg[c.k].today; won += agg[c.k].back; });
       var cum = 0, st = 0;
-      where.innerHTML = '<div class="bw-h"><h3>SpendOS gets you early results, then keeps adding to them.</h3><p>Results start inside your own process. Select a step to see its leaks on the line.</p></div>' +
+      where.innerHTML = '<div class="bw-h"><h3>SpendOS gets you early results, then keeps adding to them.</h3></div>' +
         '<div class="bw-p" role="group" aria-label="Results, step by step">' + CELLS.map(function (c) {
           var a = agg[c.k]; if (!a.n) return ''; st++; var base = cum; cum += a.back;
-          return '<button type="button" class="bw-s' + (st === 1 ? ' first' : '') + '" data-c="' + c.k + '" aria-pressed="' + (filt === c.k) + '"><span class="bw-n">Step ' + st + '</span><b>' + c.t + '</b>' +
+          return '<button type="button" class="bw-s' + (st === 1 ? ' first' : '') + '" data-c="' + c.k + '" aria-pressed="' + (filt === c.k) + '"><b>' + c.t + '</b>' +
             '<span class="bw-bar" aria-hidden="true"><i class="was" style="height:' + (base / won * 100) + '%"></i><i class="add" style="height:' + (a.back / won * 100) + '%;bottom:' + (base / won * 100) + '%"></i></span>' +
-            '<span class="bw-v">+' + M(a.back) + '<small> a year</small></span><span class="bw-d">' + a.n + ' leak' + (a.n === 1 ? '' : 's') + ' ' + c.d + '</span></button>';
+            '<span class="bw-v">+' + M(a.back) + '</span><span class="bw-d">' + c.d(a.n, st > 1) + '</span></button>';
         }).join('') + '</div>' +
         '<p class="bw-t">Together, SpendOS can help win back about <b>' + M(won) + '</b> a year of the <b>' + M(lost) + '</b> lost. Directional planning model, not a savings promise.</p>';
     }
@@ -256,16 +257,23 @@
         '</div>' +
         '<div class="lk-how"><div class="lk-flow">' +
           '<div class="kh"><b>' + ICO.k + 'Knowledge Hub</b><em>What it already knows</em><ul>' + x[3].map(function (k) { return '<li>' + esc(k) + '</li>'; }).join('') + '</ul></div>' +
-          '<div class="lk-s fr"><b>' + ICO.f + 'Freedom</b><em>What agents do</em><p>' + esc(cp.does) + '</p><p class="ag">' + String(cp.agents || '').split(' · ').filter(Boolean).map(function (a) { return '<i>' + esc(a) + '</i>'; }).join('') + '</p></div>' +
+          '<div class="lk-s fr"><b>' + ICO.f + 'Freedom</b><em>What agents do</em><p>' + esc(cp.does) + '</p></div>' +
           '<div class="lk-s jd"><b>' + ICO.j + 'Judgment</b><em>What you decide, with each option modeled</em><p class="q">' + esc(x[0]) + '</p><div class="op" role="radiogroup" aria-label="Options">' + opts + '</div><p class="cons">' + esc((x[1][0] || ['', ''])[1]) + '</p><p class="ck"><span>Checked for you</span>' + x[2].map(function (c) { return '<i>' + esc(c) + '</i>'; }).join('') + '</p></div>' +
           '<div class="lk-s fo"><b>' + ICO.o + 'Foresight</b><em>What it will watch next. Foresight is rolling out to customers.</em><p>' + esc(x[4]) + '</p></div>' +
         '</div><div class="lk-loop" aria-hidden="true"><span>Every decision and its outcome go back into the Knowledge Hub, so the next one starts better informed.</span></div></div>' +
-        '<div class="lk-ft"><span>Directional planning model from sector benchmarks, not your data.</span><span class="lk-nav"><button type="button" data-n="-1">← Previous leak</button><button type="button" data-n="1">Next leak →</button></span></div></div>';
+        '<div class="lk-ft"><span class="lk-nav"><button type="button" data-n="-1">← Previous leak</button><button type="button" data-n="1">Next leak →</button></span></div></div>';
       P._x = x;
       P.hidden = false; lastFocus = lastFocus || document.activeElement;
       requestAnimationFrame(function () { P.classList.add('on'); P.querySelector('.lk-x').focus({ preventScroll: true }); });
       P._j = j; P._n = d.rows.length;
     }
+    /* text cuts (2 Dec): the lens pop-up links each leak to its own pop-up here */
+    window.LeakPop = function (catName, id) {
+      var i = cats.map(function (c) { return c.name; }).indexOf(catName); if (i < 0) return;
+      active = i; open = i; draw();
+      var j = model().byCat[catName].rows.map(function (r) { return r.id; }).indexOf(id); if (j >= 0) pop(j);
+    };
+    window.LeakPop.has = function (catName, id) { var md = model().byCat[catName]; return !!md && md.rows.some(function (r) { return r.id === id; }); };
     function close() { P.classList.remove('on'); setTimeout(function () { P.hidden = true; }, 280); if (lastFocus) lastFocus.focus({ preventScroll: true }); lastFocus = null; }
     P.addEventListener('click', function (e) {
       if (e.target === P || e.target.closest('.lk-x')) return close();

@@ -18,37 +18,37 @@
   var STORY = {
     flour: { s: 'Your flour comes from mills on annual contracts, priced off the wheat index, with cover bought months ahead. The index moves every week. The contract price is set once and rarely looked at again.',
       pain: 'So when wheat falls, you keep paying last season’s flour price.',
-      f: [['Signal', 'The wheat index falls through the month'], ['Market price agent', 'Compares the index with what each mill charges you'], ['Contract analyst', 'Reads the price clause: a review is allowed'], ['Needs you · Category manager', 'Reopen the flour price with two mills?']] },
+      f: [['', 'The wheat index falls through the month'], ['Market price agent', 'Compares the index with what each mill charges you'], ['Contract analyst', 'Reads the price clause: a review is allowed'], ['Your category manager decides', 'Reopen the flour price with two mills?']] },
     oil: { s: 'Palm oil is bought in lots on a market that moves every day, with forward cover. Most teams buy on a fixed rhythm, the same week every month.',
       pain: 'So you pay for the week you always buy, not the week the price was right.',
-      f: [['Signal', 'Palm oil drops below your target price'], ['Market price agent', 'Checks your cover: five weeks left'], ['Prepared', 'The next lot, priced at today’s market'], ['Needs you · Buyer', 'Fix the next lot now?']] },
+      f: [['', 'Palm oil drops below your target price'], ['Market price agent', 'Checks your cover: five weeks left'], ['Prepared', 'The next lot, priced at today’s market'], ['Your buyer decides', 'Fix the next lot now?']] },
     sugar: { s: 'Sugar comes from refiners on benchmark-priced contracts with volume tiers. The tiers are agreed at signing. After that, volumes sit in a spreadsheet, if anywhere.',
       pain: 'So rebates you have already earned stay with the refiner.',
-      f: [['Signal', 'This year’s orders pass the second volume tier'], ['Contract analyst', 'Reads the rebate tier from the contract'], ['Obligation watcher', 'Matches it to volumes from orders and receipts'], ['Needs you · Finance', 'The claim is ready. Confirm and send?']] },
+      f: [['', 'This year’s orders pass the second volume tier'], ['Contract analyst', 'Reads the rebate tier from the contract'], ['Obligation watcher', 'Matches it to volumes from orders and receipts'], ['Your finance team decides', 'The claim is ready. Confirm and send?']] },
     cocoa: { s: 'Cocoa and milk solids come from specialist suppliers, each approved for food safety and origin. Certificates expire on their own dates. Orders keep flowing out of habit.',
       pain: 'So material can arrive from a supplier whose approval has lapsed.',
-      f: [['Signal', 'A supplier’s food-safety certificate expires'], ['Risk watcher', 'Finds open and planned orders with that supplier'], ['Performance agent', 'Holds new orders and pulls the audit history'], ['Needs you · Quality', 'Reinstate the supplier, or move the volume?']] },
+      f: [['', 'A supplier’s food-safety certificate expires'], ['Risk watcher', 'Finds open and planned orders with that supplier'], ['Performance agent', 'Holds new orders and pulls the audit history'], ['Your quality team decides', 'Reinstate the supplier, or move the volume?']] },
     bake: { s: 'Co-packers bake and pack for you on multi-year agreements, paid a fee for every tonne. When the agreement comes up for renewal, last term’s fee is the starting point.',
       pain: 'So the fee rolls over and nobody asks what it should cost.',
-      f: [['Signal', 'A co-packer agreement comes up for renewal'], ['Should-cost agent', 'Models the fee from flour, energy, labor and line speed'], ['Compared', 'Should-cost against the fee per tonne you pay'], ['Needs you · Category lead', 'Negotiate, with the model in hand']] },
+      f: [['', 'A co-packer agreement comes up for renewal'], ['Should-cost agent', 'Models the fee from flour, energy, labor and line speed'], ['Compared', 'Should-cost against the fee per tonne you pay'], ['Your category lead decides', 'Negotiate, with the model in hand']] },
     tray: { s: 'Trays are bought by spec through RFQs. Each pack size and each site tends to get its own, slightly different spec, sourced on its own.',
       pain: 'So the volume is split, and no supplier gives you its best price.',
-      f: [['Signal', 'Twelve tray specs across four sites'], ['Spend analyst', 'Finds specs that differ by less than a millimetre'], ['Proposed', 'A standard set of three, with the volume pooled'], ['Needs you · R&D and packaging', 'Agree which specs to standardize']] },
+      f: [['', 'Twelve tray specs across four sites'], ['Spend analyst', 'Finds specs that differ by less than a millimeter'], ['Proposed', 'A standard set of three, with the volume pooled'], ['Your R&D and packaging teams decide', 'Agree which specs to standardize']] },
     film: { s: 'Printed film is sourced by spec from converters and re-run whenever the artwork changes. Brand plans the artwork. Supply holds the stock. They rarely look at the same calendar.',
       pain: 'So every redesign leaves old film on the shelf, to be written off.',
-      f: [['Signal', 'New artwork is approved for a pack'], ['Risk watcher', 'Finds old film in stock and on order'], ['Proposed', 'A cut-over date that uses the old film up'], ['Needs you · Brand and supply', 'Agree the cut-over date']] },
+      f: [['', 'New artwork is approved for a pack'], ['Risk watcher', 'Finds old film in stock and on order'], ['Proposed', 'A cut-over date that uses the old film up'], ['Your brand and supply teams decide', 'Agree the cut-over date']] },
     carton: { s: 'Shipper cartons are bought region by region from box makers, priced off the cost of board. Each plant negotiates its own price.',
       pain: 'So the same carton costs something different in every plant.',
-      f: [['Signal', 'Board prices move'], ['Market price agent', 'Puts every site’s carton price on one record'], ['Spend analyst', 'Finds the same carton at different prices'], ['Needs you · Category lead', 'Choose one price for all sites']] },
+      f: [['', 'Board prices move'], ['Market price agent', 'Puts every site’s carton price on one record'], ['Spend analyst', 'Finds the same carton at different prices'], ['Your category lead decides', 'Choose one price for all sites']] },
     plant: { s: 'Plant spares, services and utilities arrive as thousands of small orders. When a line stops, nobody waits for a contract.',
       pain: 'So urgent spares are bought at list price, outside contracts.',
-      f: [['Request', '“Bearing for line 3, needed today”'], ['Intake agent', 'Matches it to the catalog item'], ['Router', 'Calls it off the rate contract'], ['Done · inside your limits', 'Ordered at the contract price. No buyer needed.', 1]] },
+      f: [['', '“Bearing for line 3, needed today”'], ['Intake agent', 'Matches it to the catalog item'], ['Router', 'Calls it off the rate contract'], ['', 'Ordered at the contract price. No buyer needed.', 1]] },
     pos: { s: 'Shelf displays are ordered by each brand and regional team, in small lots. Every region finds its own printer.',
       pain: 'So the same display is bought many times over, at local prices.',
-      f: [['Request', 'Five regions order displays for one launch'], ['Consolidator', 'Pools them into one demand'], ['Called off', 'Against the group contract'], ['Done · inside contract', 'One order, one price. No buyer needed.', 1]] },
+      f: [['', 'Five regions order displays for one launch'], ['Consolidator', 'Pools them into one demand'], ['Called off', 'Against the group contract'], ['', 'One order, one price. No buyer needed.', 1]] },
     truck: { s: 'Freight runs on contracted lanes with carriers, topped up with spot trucks in peak season. Spot loads get booked by phone, in a hurry.',
       pain: 'So in peak season, spot rates end up setting your freight price.',
-      f: [['Request', 'A load needs a truck tomorrow'], ['Sourcing agents', 'Offer it to your contracted lanes first'], ['Spot bid', 'A minutes-long bid among approved carriers'], ['Done · under your limit', 'Booked. No buyer needed.', 1]] }
+      f: [['', 'A load needs a truck tomorrow'], ['Sourcing agents', 'Offer it to your contracted lanes first'], ['Spot bid', 'A minutes-long bid among approved carriers'], ['', 'Booked. No buyer needed.', 1]] }
   };
   var PARTS = [
     { id: 'flour', lane: 's', share: 18, name: 'Wheat flour', label: 'Wheat flour',
@@ -59,7 +59,7 @@
     { id: 'oil', lane: 's', share: 12, name: 'Palm oil', label: 'Palm oil',
       bought: 'Bought in lots on a fast-moving market, with forward cover.',
       leak: 'Buys timed by habit, not by the market, so you pay for the wrong week.',
-      help: 'Watches the commodity markets and your cover, and prepares the buy when the signal moves.',
+      help: 'An agent watches commodity prices and how much you have already bought ahead, and prepares the buy when prices move.',
       agents: ['Market price agent'], who: 'The buyer decides when to fix, on evidence.' },
     { id: 'sugar', lane: 's', share: 8, name: 'Sugar', label: 'Sugar',
       bought: 'Contracts with refiners, priced on a published benchmark, with volume tiers.',
@@ -367,8 +367,7 @@
       var balloon = function (x) { return '<circle class="balloon" cx="' + x + '" cy="' + cy + '" r="' + r + '"/><text class="num" style="font-size:' + P(11.5) + 'px" x="' + x + '" y="' + (cy + +P(4)) + '" text-anchor="middle">' + (i + 1) + '</text>'; };
       var nameW = p.label.length * 7.6 + 30;
       var body = phone ? balloon(t.cx) : '<g transform="translate(' + (-P(nameW / 2 - 10.5)) + ' 0)">' + balloon(t.cx) + '</g>' +
-        '<text class="n" style="font-size:' + P(14.5) + 'px" x="' + (t.cx + +P(12)) + '" y="' + (cy + +P(5)) + '" text-anchor="middle">' + esc(p.label) + '</text>' +
-        '<text class="v" style="font-size:' + P(12) + 'px" x="' + t.cx + '" y="' + (t.below ? cy + +P(27) : cy - +P(19)) + '" text-anchor="middle">' + L.short + ' · ' + p.share + '% of cost</text>';
+        '<text class="n" style="font-size:' + P(14.5) + 'px" x="' + (t.cx + +P(12)) + '" y="' + (cy + +P(5)) + '" text-anchor="middle">' + esc(p.label) + '</text>';
       return '<g class="label' + (q.lit ? ' on' : '') + '" data-part="' + p.id + '" data-lane="' + p.lane + '"><line x1="' + t.cx + '" y1="' + t.edge + '" x2="' + t.cx + '" y2="' + t.end + '" stroke="' + (q.lit ? '#F55A00' : '#AFADA7') + '" stroke-width="1" vector-effect="non-scaling-stroke"/>' + body + '</g>';
     }).join('');
     svg.innerHTML = '<defs><radialGradient id="pk-drop"><stop offset="0" stop-color="#2C2A27" stop-opacity=".28"/><stop offset=".55" stop-color="#2C2A27" stop-opacity=".1"/><stop offset="1" stop-color="#2C2A27" stop-opacity="0"/></radialGradient></defs>' +
@@ -432,10 +431,10 @@
       '<div class="pk-head"><span class="pk-n">' + n + '</span><b class="pk-name">' + esc(p.name) + '</b><span class="pk-tag t-' + p.lane + '">' + L.name + '</span></div>' +
       '<div class="pk-share"><div class="pk-sb" role="img" aria-label="' + p.share + '% of what one pack costs"><i style="width:' + p.share * 4 + '%"></i></div><span><b>' + p.share + '%</b> of what one pack costs</span></div>' +
       '<div class="pk-story"><div class="pk-tale"><p>' + esc(st.s) + '</p><p class="pk-pain">' + esc(st.pain) + '</p></div>' +
-      '<div class="pk-solve"><div class="pk-flow" data-step="0" role="img" aria-label="How SpendOS handles it: ' + esc(st.f.map(function (x) { return x[0] + ', ' + x[1]; }).join('; ')) + '">' +
+      '<div class="pk-solve"><div class="pk-flow" data-step="0" role="img" aria-label="How SpendOS handles it: ' + esc(st.f.map(function (x) { return (x[0] ? x[0] + ', ' : '') + x[1]; }).join('; ')) + '">' +
         '<span class="pk-rail" aria-hidden="true"><i></i></span>' +
-        st.f.map(function (x, i) { var last = i === st.f.length - 1; return '<div class="pk-fs' + (last ? ' last' + (x[2] ? ' done' : '') : '') + '" style="--i:' + i + '"><span class="nd"></span><span class="tg">' + esc(x[0]) + '</span><span class="tx">' + esc(x[1]) + '</span></div>'; }).join('') +
-      '</div><p class="pk-sol">' + esc(p.help) + '</p><p class="pk-ag">' + p.agents.map(function (a) { return '<span>' + esc(a) + '</span>'; }).join('') + '</p></div></div>';
+        st.f.map(function (x, i) { var last = i === st.f.length - 1; return '<div class="pk-fs' + (last ? ' last' + (x[2] ? ' done' : '') : '') + '" style="--i:' + i + '"><span class="nd"></span>' + (x[0] ? '<span class="tg">' + esc(x[0]) + '</span>' : '') + '<span class="tx">' + esc(x[1]) + '</span></div>'; }).join('') +
+      '</div></div></div>';
     play();
   }
 

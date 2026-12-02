@@ -8,7 +8,8 @@
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
 
   var SC = [
-    { rec: { id: 'PO-20431', t: 'Laptops for the Pune team', rows: [['Quantity', '40 standard laptops'], ['From stock', '10, Bengaluru store'], ['To order', '30 on the catalog contract']], st: ['Draft', 'Sent to supplier'] },
+    /* text cuts (2 Dec): the laptop order card shows only its number and title; the chat beside it gives the quantities */
+    { rec: { id: 'PO-20431', t: 'Laptops for the Pune team', rows: [], st: ['Draft', 'Sent to supplier'] },
       msgs: [['u', 'I need 40 laptops for the new Pune team.'], ['typ'], ['a', 'Checked and ready. Here is what I found.'],
         ['chk', 'Policy', 'Standard model, inside your limit'], ['chk', 'Budget', '$61K left in the IT budget this quarter'], ['chk', 'Stock', '10 spare in the Bengaluru store'], ['chk', 'Contract', '30 at $1,080 each on the catalog contract'],
         ['a', 'Move 10 from stock and order 30?'], ['u', 'Yes, go ahead.']],

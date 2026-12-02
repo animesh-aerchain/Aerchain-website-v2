@@ -584,3 +584,14 @@ html.k-js [data-k]:not(.k-on) .ka-gn.on, html.k-js [data-k]:not(.k-on) .ka-gn.ho
   .ka-pol .k-rw{ gap:12px; }
 }
 .k-steps .k-h{ display:block; font-size:var(--fs-body); line-height:1.35; font-weight:500; text-wrap:balance; }
+
+/* ---- text cuts (2 Dec): lab walkthroughs show one step sentence at a time (text-cut audit 3, lab item 1).
+   With JavaScript the frames share one cell, sized by the longest, and only the current one shows;
+   Back, Next and Play bring the others. Without JavaScript, or under reduced motion (.wk-static), all show as a list. */
+.wk-js.ka-wk .wk-frames{ grid-template-columns:minmax(0,1fr); }
+.wk-js.ka-wk .wk-frames > li{ grid-area:1 / 1; grid-template-columns:minmax(0,1fr); visibility:hidden; }
+.wk-js.ka-wk .wk-frames > li.is-on{ visibility:visible; }
+.wk-js.ka-wk .wk-frames p{ max-width:64ch; }
+.wk-js.ka-wk .wk-frames > li::before{ display:none; }   /* "Step n of N" in the controls says the position */
+/* text cuts (2 Dec): the loop scenes on agents.html and aiera.html lost the line under each step title; the stage is shorter to match */
+@media (min-width:901px){ .ka-ride .k-stage{ --k-h:340px; } .ka-loop .k-stage{ --k-h:380px; } }

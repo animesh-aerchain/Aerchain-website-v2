@@ -169,3 +169,14 @@
 .ln-pane > .h2{ max-width:none; font-size:var(--fs-h3); }
 .ln-next{ padding:16px 32px; justify-content:flex-start; }
 .lc{ padding:14px 0; }
+
+/* ---- text cuts (2 Dec): one header row names the two figures; each leak links to its own pop-up */
+.ln-r figcaption.ln-colh{ display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1.2fr) 64px 92px 20px; gap:16px; align-items:end; flex-direction:unset; padding-bottom:12px; }
+.ln-colh .sp, .ln-colh .lv{ text-align:right; }
+.lc-go{ padding-top:10px; }
+.lc-go .link{ font-size:var(--fs-small); }
+@media (max-width:640px){
+  .ln-r figcaption.ln-colh{ grid-template-columns:minmax(0,1fr) 96px 16px; gap:4px 10px; }
+  .ln-colh .bar, .ln-colh .sp{ display:none; }
+  .lc-go{ padding-top:0; }
+}

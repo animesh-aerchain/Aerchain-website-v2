@@ -46,7 +46,7 @@ var AERNAV = (function () {
              ["Industries that serve and sell", [["Retail", ""], ["Healthcare providers", ""], ["Technology", ""], ["Banking and financial services", ""], ["Conglomerates and infrastructure", ""], ["All industries and the lens", ""]]],
              ["Stories from customers", [["Global food and beverage group", "€606M under management"], ["Reliance", "Sourcing from SAP requisition to PO"], ["JDE Peet's", "Guided buying into SAP ECC"], ["All stories", ""]]]] },
     resources: { title: "Proof and reading, in one place.", text: "For the champion building the internal case, and the skeptic doing homework.",
-      feat: ["Most forwarded", "The landscape, simplified: five kinds of platform, one map."],
+      feat: ["Most forwarded", "Five kinds of platform compared, and where SpendOS fits."],
       cols: [["Proof from customers", [["Customer stories", "Results with how they are measured"], ["Why SpendOS", "When it fits, and when it does not yet"]]],
              ["Read and watch", [["Briefings", "Six short briefings"], ["Walkthroughs", "Agents at work, narrated"], ["The words we use", "A procurement glossary"]]]] }
   };

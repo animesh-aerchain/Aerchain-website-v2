@@ -321,3 +321,6 @@ main .shero .l{ grid-column:1 / span 9; gap:36px; }
 
 /* launch (2 Dec): the order cards keep a fixed height (spendos2.js fitCards), so their rows sit at the top */
 #sxCarry .cr-card{ align-content:start; }
+
+/* text cuts (2 Dec): above phone width the lane already says what happens, so the result card does not repeat it */
+@media (min-width:701px){ .oc-res .ev{ display:none; } }

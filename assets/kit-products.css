@@ -485,3 +485,6 @@ html.k-js .k-gates.deep [data-k]:not(.k-on) .k-gate{ opacity:0; }
    which hid these labels; undo all of it here */
 .k-steps .k-sh{ position:static; inset:auto; z-index:auto; rotate:none; translate:none; background:none; box-shadow:none; clip-path:none; }
 .k-steps .k-sh{ display:block; font-size:var(--fs-body); line-height:1.35; font-weight:500; color:var(--s1500);}
+
+/* text cuts (2 Dec): agent rows lost their description, so the name takes the full row instead of a narrow first column */
+.agents-in .rows .row:not(:has(> p)){ grid-template-columns:1fr; }

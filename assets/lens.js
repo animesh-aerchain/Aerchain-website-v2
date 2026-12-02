@@ -30,6 +30,8 @@
   function people(c, ind, B) { var r = B * V.posPerBillion * c.pos / 100 * V.hoursPerPo[c.group] / V.hoursPerFte; return CH[c.group].map(function (e) { var n = r * e.share; return { team: e.team, role: e.role.replace('{quality}', ind.qualityRole), share: e.share, cost: e.cost, agentsTake: e.agentsTake, today: n, after: n * e.remains }; }); }
   function lcw(t) { return t.split(' ').map(function (w) { return /^[A-Z]{2,}/.test(w) ? w : w.toLowerCase(); }).join(' '); }
   function lc(t) { return /^[A-Z][A-Z]/.test(t) ? t : t.charAt(0).toLowerCase() + t.slice(1); }
+  /* list items in a sentence: lower-case the first letter unless the first word holds another capital (ECUs, SaaS, HCP) */
+  function lcm(t) { var w = t.split(' ')[0]; return /[A-Z]/.test(w.slice(1)) ? t : t.charAt(0).toLowerCase() + t.slice(1); }
   function sum(a, k) { return a.reduce(function (s, x) { return s + x[k]; }, 0); }
   function calc(c, ind, B, w) { var p = people(c, ind, B), l = leaks(c, ind, B); return { spend: B * c.spend / 100, people: sum(p, w ? 'after' : 'today'), leak: sum(l, w ? 'after' : 'today'), eff: V.efficiency[c.group][w], cycle: ind.outcomes.cycleDays[w] * V.cycleFactor[c.group] }; }
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -49,16 +51,16 @@
         (lock ? '' : '<p class="ln-sum"></p>') +
         '<div class="ln-tog" role="group" aria-label="Compare"><button type="button" data-w="0">Today</button><button type="button" data-w="1">With SpendOS</button></div>' +
         '<div class="ln-stats">' +
-          '<div><span class="micro">Addressable spend</span><b class="ln-sp"></b><span class="bs">Same either way</span></div>' +
-          '<div class="lk"><span class="micro">Leaking a year</span><b class="ln-lk"></b><span class="bs ln-lkn">Today</span></div>' +
-          '<div><span class="micro">People’s time</span><b class="ln-pp"></b><span class="bs">On procurement, FTE</span></div>' +
+          '<div><span class="micro">Addressable spend</span><b class="ln-sp"></b></div>' +
+          '<div class="lk"><span class="micro">Leaking a year</span><b class="ln-lk"></b></div>' +
+          '<div><span class="micro">Team headcount</span><b class="ln-pp"></b><span class="bs">People doing procurement work, in full-time roles</span></div>' +
         '</div>' +
         '<p class="ln-how">Each figure is revenue × the sector’s third-party spend share × a benchmark leak rate by spend type.</p>' +
       '</div>' +
       '<figure class="ln-r cham">' +
-        '<figcaption><span class="bs ln-cap"></span></figcaption>' +
+        '<figcaption class="ln-colh"><span></span><span class="bar"></span><span class="bs sp">Spend</span><span class="bs lv">Leaks a year</span><span></span></figcaption>' +
         '<ul class="ln-rows"></ul>' +
-        '<p class="ln-hint bs">Select a category to see where it leaks, who works on it and where the time goes.</p>' +
+        '<p class="ln-hint bs">Select a category to see where it leaks and who works on it.</p>' +
       '</figure>';
     var $ = function (s) { return root.querySelector(s); };
     function ind() { return IND.filter(function (i) { return i.id === st.ind; })[0]; }
@@ -71,19 +73,17 @@
       $('.ln-rev [data-d="-1"]').disabled = st.rev === 0; $('.ln-rev [data-d="1"]').disabled = st.rev === STEPS.length - 1;
       $('.ln-noun').textContent = I.noun; if ($('.ln-iname')) $('.ln-iname').textContent = I.name;
       if ($('.ln-sum')) $('.ln-sum').textContent = I.summary;
-      $('.ln-cap').textContent = 'Spend and annual leakage by category · ' + I.name + ', $' + R + 'B revenue';
       var rows = I.categories.map(function (c) { return { c: c, t: calc(c, I, B, 0), a: calc(c, I, B, 1) }; });
       var tot = rows.reduce(function (s, r) { var k = w ? r.a : r.t; return { leak: s.leak + k.leak, people: s.people + k.people }; }, { leak: 0, people: 0 });
       root.dispatchEvent(new CustomEvent('lens:change', { bubbles: true, detail: { ind: st.ind, rev: R, B: B, w: w } }));
       tween($('.ln-sp'), B, M); tween($('.ln-lk'), tot.leak, M); tween($('.ln-pp'), tot.people, function (v) { return '' + Math.round(v); });
-      $('.ln-lkn').textContent = w ? 'With SpendOS' : 'Today';
       var mx = Math.max.apply(null, I.categories.map(function (c) { return c.spend; }));
       var ul = $('.ln-rows');
       if (first || ul.dataset.ind !== st.ind) {
         ul.dataset.ind = st.ind;
         ul.innerHTML = rows.map(function (r, i) {
           return '<li><button type="button" class="ln-row" aria-haspopup="dialog" data-i="' + i + '">' +
-            '<span class="nm"><b>' + esc(r.c.name) + '</b><span class="micro">' + r.c.group + '</span></span>' +
+            '<span class="nm"><b>' + esc(r.c.name) + '</b></span>' +
             '<span class="bar"><i style="width:' + (r.c.spend / mx * 100) + '%;transition-delay:' + i * 50 + 'ms"></i></span>' +
             '<span class="sp data"></span>' +
             '<span class="lv"><b></b><span class="micro"></span></span>' +
@@ -94,7 +94,7 @@
         var r = rows[i];
         tween(b.querySelector('.sp'), r.t.spend, M);
         tween(b.querySelector('.lv b'), (w ? r.a : r.t).leak, M);
-        b.querySelector('.lv .micro').innerHTML = w ? '<s>' + M(r.t.leak) + '</s>' : 'leaks / yr';
+        b.querySelector('.lv .micro').innerHTML = w ? '<s>' + M(r.t.leak) + '</s>' : '';
       });
     }
     root.addEventListener('click', function (e) {
@@ -159,9 +159,9 @@
           return '<div class="lc" style="animation-delay:' + i * 60 + 'ms"><div class="lc-a"><p class="lc-h"><b class="amt">' + M(k.today) + '</b><span class="lb">' + esc(k.label) + '</span></p><p class="lc-w">' + esc(k.what) + '</p></div><div class="lc-m">' +
             '<div class="lc-bar" role="img" aria-label="' + M(back) + ' of ' + M(k.today) + ' can be won back with SpendOS"><i style="width:' + Math.round(back / k.today * 100) + '%"></i></div>' +
             '<p class="lc-leg"><span><b>' + M(back) + '</b> SpendOS can help win back</span></p></div>' +
-            (CAP[k.id] ? '<div class="so"><p>SpendOS ' + esc(lc(CAP[k.id].does)) + '</p></div>' : '') + '</div>';
+            (window.LeakPop && window.LeakPop.has(c.name, k.id) ? '<div class="lc-go"><button type="button" class="link" data-leak="' + esc(k.id) + '">How SpendOS can help <span class="ar">→</span></button></div>' : '') + '</div>';
         }).join('') + '</div>' +
-        '<p class="ln-cnote">Each figure is a year, for a ' + esc(I.noun) + ' with $' + Math.round(B / I.spendShare) + 'B revenue. Directional planning model from sector benchmarks, not your data.' + (c.micro && c.micro.length ? ' Covers ' + c.micro.map(esc).join(', ') + '.' : '') + '</p>';
+        (c.micro && c.micro.length ? '<p class="ln-cnote">This category covers ' + esc(c.micro.map(lcm).slice(0, -1).join(', ') + (c.micro.length > 1 ? ' and ' : '') + lcm(c.micro[c.micro.length - 1])) + '.</p>' : '');
     } else if (n === 1) {
       var p = people(c, I, B), t = sum(p, 'today'), a = sum(p, 'after');
       var ct = p.reduce(function (s, x) { return s + x.today * x.cost; }, 0), ca = p.reduce(function (s, x) { return s + x.after * x.cost; }, 0);
@@ -184,6 +184,7 @@
         '<p class="ln-key bs"><span><i class="t"></i>Today, days</span><span><i class="w"></i>With SpendOS</span></p>';
     }
     var pane = dlg.querySelector('.ln-pane'); pane.innerHTML = h; pane.scrollTop = 0;
+    pane.onclick = function (e) { var b = e.target.closest('[data-leak]'); if (!b) return; var cn = dlg._c.name; close(); window.LeakPop(cn, b.dataset.leak); };
   }
 
   function init() { document.querySelectorAll('[data-lens]').forEach(Lens); }

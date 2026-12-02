@@ -309,12 +309,13 @@
       tween(IW.querySelector('.iw-time'), m.freed, function (v) { return '' + Math.round(v); });
       IW.querySelector('.iw-td').innerHTML = 'people’s time freed for strategic work, in full-time equivalents, of <b>' + Math.round(m.pt) + '</b> working on procurement today.';
       IW.querySelector('.iw-tbar i').style.width = Math.round(m.freed / m.pt * 100) + '%';
-      IW.querySelector('.iw-roles').innerHTML = m.roles.map(function (r) { return '<div><b>' + esc(r.role) + '</b><span>Agents take ' + esc(/^[A-Z][a-z]/.test(r.take) ? r.take.charAt(0).toLowerCase() + r.take.slice(1) : r.take) + '</span><em>' + Math.round(r.freed) + ' FTE</em></div>'; }).join('');
+      /* text cuts (2 Dec): the "Agents take ..." line under each role is gone; role and FTE stay */
+      IW.querySelector('.iw-roles').innerHTML = m.roles.map(function (r) { return '<div><b>' + esc(r.role) + '</b><em>' + Math.round(r.freed) + ' FTE</em></div>'; }).join('');
       var go = IW.querySelector('.iw-go'); go.href = pg;
       var img = go.querySelector('img'), src = 'assets/thumbs/home-' + PAGE[I.id] + '.jpg'; if (img.getAttribute('src') !== src) img.setAttribute('src', src);
       img.alt = 'The ' + nm.toLowerCase() + ' page on this site';
       go.querySelector('h3').textContent = 'See how SpendOS works in ' + nm.toLowerCase() + '.';
-      go.querySelector('ul').innerHTML = ['Where money leaks across ' + m.n + ' categories', 'This year’s pressures, with sources'].map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('');
+      /* text cuts (2 Dec): the card's two bullets are gone (the <ul> left the page in build/depth_polish.py) */
       go.querySelector('.btn').innerHTML = 'Explore ' + esc(nm.toLowerCase()) + ' <span class="ar">→</span>';
     }
     inds.addEventListener('click', function (e) { var b = e.target.closest('[data-id]'); if (b) { st.ind = b.dataset.id; draw(); } });

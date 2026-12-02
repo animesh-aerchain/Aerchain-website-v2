@@ -12,13 +12,11 @@ Experience SpendOS →
 $67B in enterprise spend runs on SpendOS
 ## Procurement has a new way of working, from strategic spend to tail spend.
 A routine request takes 18 days and 10 hand-offs today. On SpendOS it is ordered on day one.
-Both lines are the same request on the same calendar.
 Today a request moves between the requester, the buyer, two approvers, finance and suppliers: 10 hand-offs and 18 days, including 5 days waiting on a second approver. With SpendOS the same request is read, matched to the contract, checked against policy and budget, confirmed with the supplier and ordered on day 1, with no hand-offs.
 18 days 1 day from request to purchase order 10 0 hand-offs between people 5 1 people involved, and only above your limit
 An illustrative routine buy.
 ## SpendOS changes three things for your team.
 One policy decides where agents act alone and where a person decides.
-Freedom from routine work, better judgment on the big calls, and foresight on what comes next.
 ### Routine buying runs itself. Freedom
 Reorders, contract call-offs, quotes for small buys and invoice checks. Agents do them end to end, within the limits you set.
 ### Big decisions reach you ready to make. Judgment
@@ -29,15 +27,14 @@ The Knowledge Hub links every supplier, item, contract, price and market index y
 Market and renewal alerts are part of Foresight, rolling out to customers now.
 What it reads
 Your ERP SAP, Oracle, Microsoft Dynamics
-Contracts and rate cards Prices, indices, renewal dates
-Orders, receipts and invoices Every line, every site
-Supplier records Certificates, risk, performance
-Market indices Metals, energy, resins, freight
-Requests from people Email, chat and voice
+Contracts and rate cards
+Orders, receipts and invoices
+Supplier records
+Market indices
+Requests from people
 What it tells you, with sample data
-One Knowledge Hub Every entity you buy against, linked once and kept current. 60 agents Each runs one step of source to pay, inside your policy. Your ERP stays the system of record SpendOS reads from it and writes orders back to it.
+60 agents each run one step of source to pay. Your ERP stays the system of record.
 ## An agent runs each step of the sourcing cycle.
-Six agents take a request from intake to award, each inside the limits you set.
 Meet the agents →
 ### Intake agents capture the request.
 ### Sourcing agents run the RFx.
@@ -45,15 +42,13 @@ Meet the agents →
 ### Negotiation agents run the rounds.
 ### E-auction agents run the auction.
 ### Award agents model the split.
-### When one needs a person, it stops and asks.
-It brings the problem, the evidence and the options. Your team makes the call.
+### When an agent needs a person, it stops and asks.
 Invoice above contract · INV-2231 Acme Facilities
 #### Billed 8% over the contract price.
 Contract RC-114 caps increases at 3% · last 3 invoices on price
-Your call · approve or dispute
+You decide: approve or dispute.
 ## Procurement leaders say what changed, and their finance teams measured it.
-Customers in consumer goods, manufacturing and retail run procurement on SpendOS today.
-Every figure is counted the way the customer’s finance team agreed. All customer stories →
+All customer stories →
 €606M of spend on SpendOS at one global food and beverage group, in six months +35% more sourcing events per buyer at the same group €18M additional savings on tail spend, against a baseline finance agreed 1 in 5 of APAC’s top 50 enterprises run procurement on SpendOS
 ### Built by people who ran procurement.
 We ran millions of sourcing events before Aerchain.
@@ -62,17 +57,16 @@ The partner behind 2,000+ procurement transformations.
 ### Security is built for enterprise review.
 SOC 2 Type II, ISO 27001, GDPR and India DPDP. How we keep your data →
 ## Every industry buys differently, so see what SpendOS can give back to yours.
-Pick your industry and size to see the money SpendOS can help win back each year and the people time it frees.
-Then open your industry page to see where it comes from.
+Pick your industry and your company’s size.
 For a − +
 Won back Lost today
 Freed Today
 ### See how SpendOS works in automotive.
 Explore →
-Each figure is revenue × sector spend share × benchmark leak rates by spend type. A directional estimate from sector benchmarks, not your data and not a promise.
+A directional estimate from sector benchmarks, not your data and not a promise.
+How this is calculated
+Each figure is revenue × sector spend share × benchmark leak rates by spend type.
 ## Questions procurement leaders ask us first.
-Short answers to what we hear in a first meeting.
-For anything else, ask Aiera.
 What is Aerchain?
 Aerchain makes SpendOS, the operating system for every dollar your enterprise spends. Most procurement software waits for you to act. SpendOS runs the operational work on its own, brings what your enterprise knows to every decision, and comes to you when a decision needs a person.
 What problem does Aerchain solve?
@@ -98,45 +92,35 @@ Experience SpendOS →
 SpendOS carries both, so every buy starts from what your business already knows.
 Today ERP Sourcing Contracts Approval Why Supplier B Tier 2 price Needed by Friday PO-30412 $84,200 Valves for Plant 3 Why Supplier B Tier 2 price Needed by Friday Only the data arrived With SpendOS ERP Sourcing Contracts Approval PO-30412 $84,200 Valves for Plant 3 3 quotes compared Tier 2 price applied Why: lowest and fastest Ready to decide
 ## One request goes through five steps, and only the big call comes to you.
-Agents do the work. Your team makes the calls that matter.
 ## Every decision your team makes teaches SpendOS, so fewer requests need you.
 A rejection, an edit or a preference becomes a rule agents follow next time.
 ### A new kind of request reaches your team.
-Agents have not seen it before, so they ask.
 ### Your answer is saved in the Knowledge Hub.
 The Knowledge Hub is the memory every SpendOS agent shares. Its owner approves each new rule.
-### Next time, agents finish it on their own.
-The same kind of request no longer needs you.
+### Next time, agents finish that kind of request on their own.
 ## SpendOS gives your team freedom, judgment and foresight.
-Three ways of working, on one platform and one Knowledge Hub.
-Freedom
 ### Routine spend runs itself, inside your policy.
-Agents buy what your rules allow. Buyers see only what breaks them.
 Requests come in through Teams, email or the app.
 Each one goes to a catalog, a contract or a quick quote.
 The purchase order lands in your ERP in minutes.
 See Guided buying →
-Judgment
 ### Agents prepare the big decisions. Your buyers make them.
-On strategic spend, the groundwork is done before anyone is asked.
 Bids scored against the criteria you weighted.
 Should-cost beside every quote.
 A negotiation plan with a target and a walk-away price.
 See Should-cost →
-Foresight
 ### Agents look ahead and bring you the plan.
-Contracts, prices and suppliers are watched every day.
 Index moves checked against contract formulas.
 Renewals flagged before notice windows close.
 Each opportunity sized before you act.
 Foresight is rolling out to customers now.
 ## SpendOS already runs procurement at enterprise scale.
-Numbers from enterprises running on it today. Customer results are anonymized.
+Customer results are anonymized.
 $67B of spend runs on the platform 150,000 suppliers transact on it 30 countries have live customers
 65 % of RFQs negotiated by agents at a global brewer 30 min to process an invoice, down from about 10 days $15 M saved in three weeks on a $150M reverse auction
 ## The Adaptive Orchestrator sends every buy down the right route, in every industry.
-It turns your policy into routing. Pick your industry and a category to see where each buy goes.
-New request Agent limit in this example: $10K See how Guided buying and the Adaptive Orchestrator work →
+Pick your industry and a category to see where each buy goes.
+New request See how Guided buying and the Adaptive Orchestrator work →
 ## Run procurement on one system that remembers why.
 See SpendOS with your contracts, your categories and your market.
 Experience SpendOS →
@@ -148,13 +132,12 @@ The requests, suppliers and prices in the examples on this page are illustrative
 URL: https://www.aerchain.io/products.html
 
 # Every step from source to pay, done better. In less time, with less work.
-SpendOS brings what your company knows about suppliers, prices, contracts and policies to each step. 60 AI agents do the legwork; your team makes the calls, with the full picture in front of them.
+SpendOS brings what your company knows about suppliers, prices, contracts and policies to each step.
 See the products → What SpendOS is →
 60 AI agents doing the legwork 1 Knowledge Hub behind every step 3 ways of working
-One price, followed from source to pay Example
+One price, followed from source to pay
 ## Agents run the routine, prepare the big calls and find the next saving.
 Every product works in one of three ways: Freedom, Judgment or Foresight. Start with the one closest to where you lose the most.
-All of them draw on the same Knowledge Hub, so the second product starts with everything the first one learned.
 Backed by the Knowledge Hub
 What your company knows, in one place every agent reads before it acts.
 Specifications
@@ -165,7 +148,7 @@ Evaluation criteria
 Transaction templates
 Request, quote and invoice rows are illustrative examples. Customer figures come from live deployments; named references are available in conversation.
 ## Routine buys run themselves. Big calls wait for you.
-Your policy sends every request down its own path. Gloves on a rate contract become a purchase order on their own. A substation tender reaches your team with the work already done.
+Your policy sends every request down its own path.
 You decide where each path starts and stops, for every spend tier.
 Policy check Path chosen
 ### Always on, on every path
@@ -181,9 +164,9 @@ Legal risk flagged at contract and regulatory boundaries
 Your award conditions enforced as set
 Live sync with spend, budgets and other negotiations
 ## Your biggest deals, led by your people. Prepared by agents.
-Strategic spend is a product of its own. A substation tender, a five-year packaging contract, a new plant: deals like these arrive with every bid leveled, the should-cost built and the award options modeled.
-Needs you choose the award scenario
-TND-0207 · Example Over $10M tier
+SpendOS has a separate product for strategic spend.
+You choose the award scenario.
+TND-0207 Over $10M tier
 Substation EPC tender
 Bids leveled 14 of 14
 Should-cost gap, lowest bid 6.8%
@@ -208,13 +191,10 @@ of $249M lost across 22 leaks, at $10B revenue.
 Directional, not a savings promise. Your own spend sets the real number.
 A year Experience SpendOS → Read the food and beverage group’s story →
 ### Meet the agents that do the work.
-Who does the work inside each product, and when they hand over to you.
 Go →
 ### Read how customers measured the result.
-Results, and how they were measured.
 Go →
 ### See how your data is held.
-How your data is held and who can see it.
 Go →
 
 ## Guided Buying and Intake Orchestration Software
@@ -222,13 +202,11 @@ Go →
 URL: https://www.aerchain.io/buying.html
 
 # Guided buying where people ask in their own words and agents place the order.
-Ask for it. Agents buy it. Only the exceptions reach a buyer.
 Experience SpendOS → Watch a request become a purchase order →
 PO 4500211 Purchase order Laptop, 14-inch 40 $840 Total $33,600
 “40 laptops for Chicago by January 15.”
 Office admin, in Teams
 ## Requests arrive in every shape, and most of them are tail spend.
-Email, chat, a spreadsheet, a call. Buyers retype each one and route it from memory.
 From
 Marketing
 Subject
@@ -238,13 +216,11 @@ requests.xlsx Chairs 12 Toner 6 Monitors 3
 “Toner, six boxes.”
 Facilities
 ### Requests come in as free text.
-“Laptops for the new team” leaves someone to ask how many, which model and by when.
 ### Contracts exist, but people miss them.
-The requester cannot find the catalog and buys off contract.
 ### Buyers spend the day on small orders.
 75–88% of orders are routine, yet they queue with the strategic buys.
 ## Intake and orchestration take one request from a sentence to a PO.
-A sample request on SpendOS. The times are from the demo tenant.
+This request and its times are sample data.
 “40 laptops for Chicago by January 15.”
 In Teams
 Read
@@ -255,21 +231,15 @@ Owner approves
 PO 4500211 Purchase order Laptop, 14-inch 40 $840 Total $33,600
 09:02
 ### The intake agent turns a sentence into a structured line.
-40 laptops, 14-inch, 16 GB. The cost center comes from the requester.
 09:02
 ### The matcher finds the rate contract that covers it.
-RC-114 with Supplier A, at $840 a unit.
 09:03
 ### The policy agent checks policy and budget.
-Inside budget, but above the $30K touchless limit.
 09:03
-### The category owner approves in one tap.
-The card shows the contract, price history and budget left.
+### The order is above the $30K touchless limit, so the category owner approves it in one tap.
 09:05
 ### The order agent writes the PO to your ERP.
-SAP runs its own checks and returns PO 4500211.
 ## Only the exceptions reach a buyer, inside limits you set.
-You set the touchless limit and the channels for each category. Everything inside them runs without a person.
 ### Five agents share the buying work.
 Intake agent
 Turns words, files and emails into structured lines.
@@ -293,17 +263,14 @@ Active over invited requesters at day 90, across our customer base.
 from request to PO on contract
 Median for catalog and rate-contract lines. Illustrative.
 ## Your ERP stays the system of record for every order.
-SpendOS proposes. Your ERP validates, numbers and pays.
 Teams, Slack, email Punch-out catalogs SpendOS Proposes Draft order $33,600 PO 4500211 Your ERP Validates, numbers, pays
 SAP S/4HANA and ECC Requisitions, POs and receipts, with SAP checks kept
 Oracle and Microsoft Dynamics Standard adapters, same method
 Teams, Slack and email Requests and approvals where people work
 Punch-out catalogs Supplier sites inside guided buying
 ### Your approval limits stay yours.
-Every rule an agent follows is one you set, and every step is logged.
 Read how your data is held →
 ## Questions buyers ask about guided buying.
-Anything else, Aiera answers in words and links the right page.
 What is guided buying?
 People ask for what they need in their own words. Agents match each line to a catalog, a contract or a quick quote, and only the exceptions reach a buyer.
 Does the requester need training?
@@ -313,7 +280,7 @@ The order value up to which an on-contract, in-budget line becomes a PO with no 
 Does it replace our catalog or our ERP?
 No. It reads your catalogs, contracts and frameworks and writes the PO to the ERP you already run.
 ## See guided buying run on your own spend.
-A session on your own spend, categories and market. About 45 minutes.
+A live session on your own spend takes about 45 minutes.
 Experience SpendOS →
 See how agents run a sourcing event → Read the JDE Peet’s story →
 
@@ -322,7 +289,6 @@ See how agents run a sourcing event → Read the JDE Peet’s story →
 URL: https://www.aerchain.io/sourcing.html
 
 # Autonomous sourcing runs every RFx from request to award, and your buyers sign it.
-The right suppliers at the right price. Agents prepare each step; buyers set the strategy.
 Experience SpendOS → Watch three quotes become one comparison →
 From
 Supplier B
@@ -330,7 +296,6 @@ $5,172 a box of 12
 supplier-c.xlsx Gear set 120 419.00
 Supplier A Quote $412 Per unit, 120 units
 ## Every RFx starts from a blank page and the same few suppliers.
-Buyers rebuild the same RFx and compare quotes in three formats by hand.
 RFQ-2987 Copy of last event
 Invite list Supplier A Supplier B Supplier C
 $412 Per unit
@@ -338,13 +303,10 @@ From
 Supplier B
 $5,172 a box of 12
 ### Events take weeks to set up.
-Specs, lots and questionnaires are copied from the last event and fixed by hand.
 ### The same few suppliers are invited.
-Nobody has time to qualify new ones, so the price rarely moves.
 ### Bids are compared by hand.
-PDF, Excel and email quotes, in different units, read line by line.
 ## One pooled RFQ runs from the request to a signed award.
-A pooled spares event on the demo tenant. A person sets the rules and signs.
+This example combines spare-parts requests into one RFQ. It uses sample data.
 Supplier A PDF $412 / unit
 supplier-c.xlsx Unit 419.00
 From
@@ -357,30 +319,17 @@ Supplier B $431
 Award note RFQ-3312 A 60% C 40% Buyer signs
 01
 ### The RFx author drafts the RFQ from the request.
-Lots, specs and terms come from the graph. The buyer edits two lines.
 02
 ### The supplier finder invites eight suppliers.
-Three are new, matched on category, location, performance and risk.
 03
 ### The quote reader puts six bids on one basis.
-One grid, one currency, one unit, with exclusions flagged.
 04
 ### A person approves the award split.
-Supplier A 60%, Supplier C 40%, with the should-cost on one card.
 05
 ### The award agent drafts the note, and POs follow.
-Contracts and POs go to your ERP after signature.
 ## Agents run each e-sourcing event, and your buyers sign the award.
-On strategic events your buyers lead. They set the strategy and the rules, agents prepare every step, and the commercial decision stays with your people.
 ### Four agent teams share the sourcing work.
-Sourcing agents
-Draft the RFx, find suppliers and read quotes.
-Bid analysis agents
-Check compliance and score bids like for like.
-Negotiation agents
-Run rounds inside your limits.
-Award agents
-Model split scenarios and draft the award note.
+Sourcing agents Bid analysis agents Negotiation agents Award agents
 ## Sourcing customers count more events per buyer, better prepared.
 What sourcing customers measure, and how.
 +35 %
@@ -390,17 +339,14 @@ Events per buyer at month six over the month before go-live. A global food and b
 sourcing events run on SpendOS
 Completed events from SAP requisition to PO, at Reliance.
 ## Sourcing writes back to your ERP, which stays the record.
-Requisitions come in from your ERP. Awards and POs go back with its checks intact.
 Supplier bids Market indices SpendOS Runs the event Signed award A 60 · C 40 PO 4500318 Your ERP Requisitions in, POs out
 SAP requisitions in Events start from the PR and its cost center
 Supplier masters Vendor codes and risk bands from your records
 Market indices Metals, energy, resin, board and freight
 Award to PO POs created in your ERP after signature
 ### Each supplier sees only its own bid.
-Suppliers work in separate spaces. Agents never share one bid with another.
 Read how your data is held →
 ## Questions buyers ask about autonomous sourcing.
-Anything else, Aiera answers in words and links the right page.
 What is autonomous sourcing?
 Agents draft the RFx, find and invite suppliers, read every bid and model the award. Your buyers set the strategy and sign the award.
 Can we keep our own RFx templates?
@@ -410,7 +356,7 @@ From your supplier base, past events across your group, and market sources you a
 Who signs the award?
 Always a person. Agents model the scenarios and write the note; the award is signed by the owner your policy names.
 ## See autonomous sourcing run on your own spend.
-A session on your own spend, categories and market. About 45 minutes.
+A live session on your own spend takes about 45 minutes.
 Experience SpendOS →
 See how agents negotiate → Read the Reliance story →
 
@@ -419,23 +365,20 @@ See how agents negotiate → Read the Reliance story →
 URL: https://www.aerchain.io/negotiation.html
 
 # Agents negotiate every round inside your limits, and hand over at the line you set.
-Every round is prepared, and every limit stays yours.
 Experience SpendOS → Watch a negotiation run, round by round →
 Supplier A Quote Packaging film, 120 t per kg $1.98 $1.86 Agreed
 ## Most tail spend is never negotiated, so prices are taken as quoted.
-There are not enough buyers for the long tail, and targets are set by feel.
 Q-5521 Quote $84.00
 “Last time we paid $2.04.”
 Buyer’s note
 auction-lots.xlsx Lot Bidder Bid 1 2 3
 ### The tail is accepted as quoted.
-Thousands of RFQs are too small for a buyer’s time. 3–8% leaks on the tail.
+Taking small quotes as they come loses 3–8% of tail spend.
 ### Targets are set by feel.
-Last price paid is the anchor, even when the index has moved.
 ### Auctions are run by hand.
-Lots and rules are set up manually, and nobody reads the bidding patterns.
 ## One film negotiation runs four rounds, and a buyer closes it.
 The agent knows the target and the walk-away. The supplier does not.
+The prices in this example are sample data.
 Walk-away · $1.88
 Target · $1.82
 Supplier B
@@ -449,32 +392,23 @@ Discovery
 Benchmark
 Best and final
 You close
-R1
+Start
 ### The target setter sets the target before anyone talks.
-Should-cost, the resin index and the last three buys set $1.82/kg.
-R1
+Round one
 ### The discovery round opens the conversation.
-A quotes $1.98, B quotes $2.04.
-R2
+Round two
 ### The benchmark round compares the quote with the market.
-Each supplier sees the index move. A moves to $1.91, B to $1.93.
-R4
+Best and final
 ### The best and final offer lands above target.
-The agent hands over. You call Supplier A and close at $1.86.
-R4
+Close
 ### The outcome is written back to the record.
-The next film buy starts from this price, these terms and the reasons.
 ## The agent negotiates, and you hold the line.
-You set the target, the walk-away and what the agent may agree. Anything outside comes to a person.
 ### Four kinds of agent prepare and run each negotiation.
 Target setter
-Sets target and walk-away from should-cost and the market.
 Playbook strategist
-Chooses the levers for this supplier and category.
+Picks the negotiation approach for this supplier and category.
 Negotiator
-Runs the rounds by email or chat, inside your limits.
 E-auction agents
-Set up lots and rules, and watch for collusive patterns.
 ## Every result is measured against a baseline your finance team agreed.
 Three results, each with how it is counted.
 65 %
@@ -487,17 +421,14 @@ Final price against opening bids, same lots and volumes. An industrial conglomer
 hard cash savings
 Against last price paid on the same items. Manjushree, published on aerchain.io.
 ## E-auction rooms run reverse auctions, and results go to your ERP.
-Suppliers reply the way they already do. Agreed prices become contract and PO terms.
 Email and chat Should-cost models SpendOS Runs the rounds Agreed price $1.86 / kg Contract 4600127 Your ERP Contract and PO terms
 Email and chat Suppliers negotiate without a new portal
 Should-cost models Built from your BOM and chosen indices
 E-auction rooms Reverse auctions with rank-only visibility
 ERP write-back Agreed prices become contract and PO terms
 ### Suppliers always know they deal with an agent.
-Every message says so. The agent never claims to be a person.
 Read how your data is held →
 ## Questions buyers ask about agent-run negotiation and e-auctions .
-Anything else, Aiera answers in words and links the right page.
 Who sets the target and walk-away?
 The Target setter proposes them from should-cost, index moves, last buys and alternate quotes. A buyer approves them before the first round.
 When does the agent hand over?
@@ -505,7 +436,7 @@ When a supplier’s best and final offer is above target, when a supplier asks f
 Can a supplier tell it is an agent?
 Yes. Every message is signed by the agent and names the buyer who owns the negotiation.
 ## See agent-run negotiation on your own spend.
-A session on your own spend, categories and market. About 45 minutes.
+A live session on your own spend takes about 45 minutes.
 Experience SpendOS →
 See what the price should be → Read the Manjushree story →
 
@@ -518,42 +449,28 @@ Know the price before the quote, so only the margin is left to negotiate.
 Experience SpendOS → See one quote checked against cost →
 QT-8841 Carton Quote $1.58 Should cost $1.42
 ## Prices move, and most contracts do not move with them.
-Commodity prices change monthly, but contracts are fixed for a year and quotes are judged against last price paid.
 INV-7710 Last year Cartons 40,000 $1.61 Kraft board index Contract price flat carton-model-v7.xlsx Board 1.12 Freight Margin ?
-### Last price paid becomes the anchor.
-If last year’s price was high, this year’s quote looks fair.
+### Quotes are judged against the last price paid.
 ### Index moves are not passed on.
-Resin, steel and board fall, but the contract price stays flat.
 ### Cost models live in spreadsheets.
 Under 10% of spend is modeled, and the models go stale.
 ## The example is a corrugated carton, checked against its cost.
-A carton quote on the demo tenant, broken down into what it should cost.
+The carton quote in this example is sample data.
 Material, kraft board $1.06 Conversion $0.19 Freight $0.09 Margin $0.08 Should cost $1.42 Quote $1.58 11% over
 0 s
 ### The should-cost agent reads the bill of materials.
-Board grade, flutes, print and size come from the spec.
 2 s
 ### The market indices are applied to the model.
-Kraft board is down 3.1% since the last buy.
 3 s
-### The should-cost is built, with its working.
-Material, conversion, freight and margin make $1.42 a unit.
+### The should-cost is built, with its reasoning.
 3 s
 ### A quote 11% above cost is flagged for you.
-Send the target to the Negotiator, or ask the supplier why.
 1 day
 ### The supplier sees the breakdown, never your model.
-The price is agreed at $1.45. Index-linked contract pricing is rolling out to customers.
 ## Agents keep a cost model current for every category.
-Models stay current from your specs and the indices you choose, not only for the few categories experts have time for.
 ### Three agents build and use the cost model.
-Should-cost agent
-Builds the cost breakdown from the spec and BOM.
-Market price agent
-Reads the commodity and freight indices you approve.
-Target setter
-Turns the should-cost into a negotiation target.
-## You pay for the supplier’s margin, not for a guess.
+Should-cost agent Market price agent Target setter
+## You see what a price is made of, so you negotiate only the margin.
 How should-cost results are counted.
 11 %
 average gap found on flagged quotes
@@ -561,21 +478,15 @@ Quote over should-cost, on quotes flagged above the review line. Illustrative.
 100 %
 of quotes checked, not a sample
 Every quote in modeled categories gets a price check.
-1 index
-chosen by you, per category
-Writing the index into contract prices is rolling out to customers.
 ## Your specs go in, and your agreed prices come out.
-Models read your specs and BOMs. Agreed prices go back as contract terms.
 BOMs and specs Commodity indices SpendOS Builds the model Agreed price $1.45 a unit Contract 4600219 Your ERP Holds contract prices
 BOMs and specs From PLM, ERP or uploaded documents
 Commodity indices Metals, polymers, board, energy and freight
 Index-linked contracts Price formulas, rolling out to customers
 Whitepaper The method, written up for finance
 ### Your cost models stay yours.
-They are never used for another customer or to train shared models.
 Read how your data is held →
 ## Questions buyers ask about should-cost analysis.
-Anything else, Aiera answers in words and links the right page.
 What is should-cost analysis?
 It works out what an item should cost from its material, conversion, freight and a fair margin, so every quote can be checked line by line.
 Which categories can be modeled?
@@ -585,7 +496,7 @@ The ones you choose and license. Common ones cover metals, polymers, board, ener
 Does the supplier see our model?
 No. Suppliers see the index move and the gap, never your full model.
 ## See should-cost analysis run on your own quotes.
-A session on your own spend, categories and market. About 45 minutes.
+A live session on your own spend takes about 45 minutes.
 Experience SpendOS →
 See how suppliers and contracts are kept → Read the should-cost briefing →
 
@@ -598,7 +509,6 @@ Every supplier known and every term kept, from first contact to renewal. Your ER
 Experience SpendOS → Watch the walkthroughs →
 V-204417 Supplier A Corrugated packaging
 ## A supplier is checked once, and then it is forgotten.
-Onboarding is slow, certificates expire unseen and invoices are rarely checked against the contract.
 From
 Finance
 Subject
@@ -606,13 +516,10 @@ Fwd: Fwd: Vendor form
 Certificate ISO 9001 Expired Mar 3
 INV-5521 Invoice Unit price $1.62 Contract $1.58 PO Receipt Contract
 ### Onboarding a supplier takes weeks.
-Forms and approvals pass between procurement, finance and compliance by email.
 ### Certificates expire and nobody notices.
-Quality documents are filed and forgotten until an audit.
 ### Invoices drift from the contract.
-Prices and rebates are not checked on arrival, so rebates go unbilled.
 ## Supplier onboarding and risk checks run from invite to renewal.
-The example is a packaging supplier on the demo tenant.
+The packaging supplier in this example is sample data.
 Registration Tax Bank Registry
 Certificate
 ISO 9001
@@ -622,32 +529,18 @@ Invoices PO Receipt Contract
 Supplier A V-204417
 01
 ### The supplier fills in one form, once.
-It registers from an email link. Documents are read on upload.
 02
 ### The risk watcher runs the checks your policy sets.
-Duplicate, tax, bank, registry and sanctions checks: low risk.
 03
 ### The vendor code is created in your ERP.
-V-204417 is written back, with no portal training.
 04
-### A quality certificate expires in 21 days.
-Renewal is requested. Orders continue unless you block them.
+### SpendOS asks the supplier to renew a certificate that expires in 21 days.
 05
 ### Every invoice is matched to its PO, receipt and contract.
-Price and rebate terms are checked. Your ERP pays.
 ## Suppliers get an assistant, so your team is not the help desk.
-Status, documents and payments are answered without a call. Expiries and obligations reach a person before they bite.
+Suppliers’ questions about status, documents and payments are answered without a call.
 ### Five agents keep the record, from onboarding to invoice.
-Onboarding agent
-Registers suppliers and reads their documents.
-Risk watcher
-Re-checks sanctions, financial and expiry signals.
-Supplier support agent
-Answers invoice, payment and certificate questions.
-Contract reader and Obligation watcher
-Tracks clauses, renewals and obligations.
-Invoice reader and matcher
-Three-way matches invoices and flags duplicates.
+Onboarding agent Risk watcher Supplier support agent Contract reader and Obligation watcher Invoice reader and matcher
 ## Invoice matching with a three-way match is counted in minutes.
 How supplier and contract results are counted.
 30 min
@@ -657,17 +550,14 @@ Median time from invoice arrival to approval for payment. A global brewer.
 cycle time reduction on invoices
 AB InBev, published on aerchain.io.
 ## Contract lifecycle management keeps every term on one record.
-Supplier masters and payments stay in your ERP. SpendOS keeps the terms, the evidence and the status.
 Registries and sanctions Contracts SpendOS Keeps the record Vendor form Supplier A V-204417 Your ERP Vendor master, payments
 Vendor master Codes created and updated in your ERP
 Contracts Clauses, renewals and obligations tracked
 Registries, tax and sanctions Checked at onboarding and on change
 ERP payments Status shown to suppliers, paid by your ERP
 ### Supplier data stays in your tenant.
-Each supplier sees only its own records.
 Read how your data is held →
 ## Questions buyers ask about supplier management and contracts.
-Anything else, Aiera answers in words and links the right page.
 What is a three-way match?
 Each invoice is checked against its purchase order and goods receipt before payment. SpendOS also checks it against the contract’s price and rebate terms.
 How are duplicate vendors caught?
@@ -677,7 +567,7 @@ The supplier is asked to renew weeks before. If it lapses, your policy decides w
 Can suppliers check payment status themselves?
 Yes. They ask the supplier assistant by email or chat. It reads the status from your ERP.
 ## See supplier management run on your own suppliers.
-A session on your own spend, categories and market. About 45 minutes.
+A live session on your own spend takes about 45 minutes.
 Experience SpendOS →
 See how SpendOS connects to your ERP → Read the AB InBev story →
 
@@ -686,11 +576,9 @@ See how SpendOS connects to your ERP → Read the AB InBev story →
 URL: https://www.aerchain.io/integrations.html
 
 # SpendOS works alongside your ERP, and your ERP stays the system of record.
-One layer above everything you run. SpendOS proposes; your ERP validates, numbers and pays.
 Experience SpendOS → Talk to an architect →
 SpendOS Proposes Requisition PR 10023817 PO 4500211 Your ERP Validates, numbers, pays
 ## SpendOS is one layer above the systems you already run.
-It reads from and writes to them, and never asks you to replace them.
 Supplier data
 Tax
 Data platforms
@@ -727,13 +615,12 @@ Payment status
 It edits the mapping and runs a dry run. A person approves the change for testing.
 Dry run 50 test orders
 Send the cost center on PO lines.
-Dry run on 50 test orders: 47 pass
-3 held: cost center missing on the requisition
-Applies to the SAP test system only
-Rule: mapping changes go to test first and need IT approval.
-Your call · approve for test or edit the rule
+47 of the 50 test orders pass.
+3 are held because the cost center is missing on the requisition.
+The change applies to the SAP test system only.
+You decide: approve for test or edit the rule .
 ## An integration goes in step by step, and IT signs off each one.
-A fixed method, the same for every ERP.
+We use the same fixed method for every ERP.
 Step 1
 Access
 Service accounts, network and test system access.
@@ -744,7 +631,7 @@ Step 3
 Orders to invoices
 End-to-end flows in test, with your SAP checks.
 Step 4
-UAT and failure drills
+User testing and failure drills
 Your team tests; we break things on purpose.
 Sign-off
 Production, per business
@@ -752,9 +639,7 @@ IT signs off, and production is switched on one business at a time.
 ## Keep what works in your suite, and add the layer that does the work.
 Many customers keep their suite for contracts, orders and invoices, and run intake and sourcing on SpendOS.
 Your suite Contracts Orders Invoices Analytics SpendOS Intake · Sourcing
-Raised: runs on SpendOS. Flat: stays in your suite.
 ## Questions IT teams ask about connecting SpendOS to an ERP.
-Anything else, Aiera answers in words and links the right page.
 Does SpendOS replace our ERP?
 No. Your ERP stays the system of record. SpendOS proposes requisitions, orders and invoices, and your ERP validates, numbers and pays them.
 Which ERPs do you work with?
@@ -762,7 +647,7 @@ SAP S/4HANA, ECC and Business One; Oracle; Microsoft Dynamics; and others throug
 Can the agent change production on its own?
 No. Mapping changes go to a test system first, and production changes need IT approval.
 ## See how SpendOS would connect to your stack.
-Walk through your stack with an architect on the call.
+Walk through your stack with one of our architects.
 Experience SpendOS →
 See how a rollout runs → Read how your data is held →
 
@@ -771,7 +656,7 @@ See how a rollout runs → Read how your data is held →
 URL: https://www.aerchain.io/implementation.html
 
 # A gated rollout takes one business live first, then expands wave by wave.
-A program with gates, not a big bang. Your team signs each gate before the next phase starts.
+Your team signs off each gate before the next phase starts.
 Experience SpendOS → Talk to delivery →
 Rollout sign-off First business
 Gate 1 Assess
@@ -809,10 +694,10 @@ Works with our integration consultant on adapters and testing.
 Champions
 Work with our change manager on adoption, every day.
 ## People learn SpendOS in their own work, not in a classroom.
-Requesters need no classroom. Buyers get role sessions, and champions get a head start.
+Buyers get training sessions built for their role.
 95 %+
 user adoption within 90 days
-Active over invited users at day 90, across our customer base.
+We measure this across all our customers.
 99 %
 adoption at Cars24
 Published on aerchain.io.
@@ -833,9 +718,6 @@ Access, a test system and sign-off.
 Finance
 Agrees the baselines savings are counted against, at Gate 1.
 ## Questions leaders ask about implementing SpendOS.
-Anything else, Aiera answers in words and links the right page.
-What are the four gates?
-Assess, design, build and prove, and scale. Each has exit criteria you agree before it starts.
 How much of our time does it take?
 It peaks in design: a few workshops per category owner and half a day a week from the head of procurement. It drops once the first business is live.
 How is adoption measured?
@@ -843,17 +725,16 @@ Active users over invited users at day 90, and the share of orders raised throug
 ## Start with one business, then go wave by wave.
 Walk through a plan for your first business with the delivery lead.
 Experience SpendOS →
-Ask for a working session → Read the Cars24 story →
+Read the Cars24 story →
 
 ## Procurement Software Compared: Suites and Agents
 
 URL: https://www.aerchain.io/why-spendos.html
 
 # Here is how procurement suites, point tools, intake layers and agentic platforms compare.
-The landscape, simplified: five kinds of platform, and when SpendOS fits.
+This page compares five kinds of platform and says when SpendOS fits.
 Experience SpendOS → Read the four questions worth asking →
 ## Each kind of platform covers a different part of the work.
-Strong, partial or absent, by stage of the work.
 This is our reading of the market. Your own evaluation may differ.
 Procurement software compared by stage, from request to invoice
 Platform
@@ -882,23 +763,18 @@ Ask to see an agent finish a task, not suggest one.
 ## Ask every vendor these four questions.
 Four questions show quickly whether a platform does the work or only shows it.
 Was it built for agents, or was AI added on?
-Do agents do the work, or do people still click through screens?
 Does it run the whole spend, or one step?
-Request to payment, or one stage with handoffs?
-Does the work come to your people?
-Or do your people have to go looking for it?
+Does the work come to your people, or do they have to go looking for it?
 Does it keep pace with AI?
 Can it swap models as they improve, without a new implementation?
 ## SpendOS is the right choice in two cases, and not yet in a third.
-Here is when it fits, and when a simpler tool will do for now.
 ### It fits when you want work done, not screens.
 Agents do routine buying and prepare strategic events across the whole spend.
 ### It fits when you run a large, mixed spend.
-Many businesses, plants or countries run on one policy and one graph.
+Many businesses, plants or countries run on one policy and one Knowledge Hub.
 ### It is not yet the choice for one narrow tool.
 If you only need e-invoicing or a single catalog, a point tool may be enough for now.
 ## Questions buyers ask when they compare procurement platforms.
-Anything else, Aiera answers in words and links the right page.
 How is SpendOS different from a suite?
 A suite gives people screens to do the work. SpendOS has agents do the work and brings people the decisions.
 What is an AI-native procurement platform?
@@ -921,7 +797,7 @@ Every step from request to payment has agents built for it, each switched on cat
 Experience SpendOS → Watch the agents work →
 Intake Sourcing Bid analysis Negotiation E-auction Award
 ## You never have to pick an agent yourself.
-Ask Aiera in plain words on the phone, the web, Teams or inside another AI assistant. Aiera calls the agents. Suppliers reply by email or chat and the agents take it from there.
+Ask Aiera in plain words, and Aiera calls the right agents.
 Meet Aiera →
 “We need 40,000 cartons for the plant by January 15.”
 In Teams
@@ -933,7 +809,7 @@ Negotiation
 E-auction
 Award
 ## All 60 agents are shown in the order they work.
-Filter by what they may do. The orange square is the one that stops most often to ask a person: the Negotiator, at best and final.
+The orange square is the one that stops most often to ask a person: the Negotiator, at best and final.
 All 60 Acts within policy · 36 Prepares, you decide · 19 Watches and advises · 5
 Request Intake agent Clarifier Enrichment Matcher Reranker Policy agent Rules judge Router Consolidator Budget agent Source RFx author Section writers Supplier finder Supplier chaser Quote reader Document reader Market price agent Should-cost agent Evaluate Compliance reviewer Profiler Questionnaire Terms extractor Bid normalizer Technical rec. Commercial rec. Negotiate Target setter Playbook Drafter Negotiator Summarizer Award Constraints Scenarios Verifier Recommender Decision gate Contract Contract reader Clause reviewer Contract analyst Obligation watcher Order and pay Order agent Delivery tracker Receipt agent Invoice matcher Fraud guard Payment planner Suppliers Onboarding agent Risk watcher Supplier support Performance agent Always on Aiera Spend analyst Insight agent Instruction compiler Voice and language Graph builder Entity resolver Classifier Quality guard Learner Search indexer
 ## Every agent follows the same four steps.
@@ -943,10 +819,10 @@ Policy Touchless limit $30K
 PO 4500211 Laptops 40 $840
 “Matched RC-114; inside the limit.”
 Written back
-Read the graph first Past buys, contracts, policy and prices, before acting.
-Check policy and permissions Your rules and the person's limits.
-Act in small, logged steps Each step reversible, each one on the record.
-Write back what and why The outcome and reasons join the graph.
+Read the Knowledge Hub first
+Check policy and permissions
+Act in small, logged steps
+Log what it did and why
 ## You set how far the agents may go.
 You choose the level for each category, and you can pull it back in one click.
 Define
@@ -954,27 +830,24 @@ Rules and limits written down.
 Test
 Run on past data, scored.
 Shadow
-Runs beside people, no effect.
+The agent runs beside people and changes nothing.
 Assist
-Prepares; a person acts.
+The agent prepares, and a person acts.
 Act
 Acts inside limits; people see all.
 Monitor
 Accuracy watched; rollback in one click.
-You can move it back a step at any time.
 ## Frontier models are used only where they earn their cost.
-Each agent runs on the smallest engine that does its job well.
-34 fast agents on open-weight models Reading, routing, matching 17 balanced frontier agents Drafting and scoring 9 deep frontier agents Negotiation and recommendations 1 exact solver Award splits, never guessed
+Each agent runs on the smallest AI model that does its job well.
+34 fast agents on open-weight models Reading, routing, matching 17 balanced frontier agents Drafting and scoring 9 deep frontier agents Negotiation and recommendations 1 exact calculator It works out award splits, so no split is a guess.
 ## Questions buyers ask about AI agents in procurement.
-Anything else, Aiera answers in words and links the right page.
 What does an agent do without asking?
 Only what your policy lets it do in that category, at the autonomy level you set. Everything else is prepared for a person.
 Can we switch an agent off?
 Yes, per category, in one click. Work goes back to people with everything the agent prepared.
 Are the agents trained on our data?
-No shared model is trained on your data. Your graph learns from your decisions, inside your tenant.
+No shared model is trained on your data. Your Knowledge Hub learns from your decisions, inside your tenant.
 ## Run procurement with agents on your own spend.
-See the agents run on your categories, with your limits.
 Experience SpendOS →
 Meet the intake agents → Watch the agents work →
 
@@ -989,7 +862,6 @@ REQ-41207 Request 2 Bearings, 6205 1 Seal kit 1 Flexible coupling Site Ohio plan
 “Bearings, a seal kit and that coupling for line 3. This week, please.”
 By voice, on mobile
 ## Ten agents share the intake stage, and each does one small job.
-Each agent is small enough to be tested, trusted and switched on category by category.
 Intake agent
 Reads requests in any channel and pulls out lines, quantities, sites and dates.
 Acts within policy
@@ -997,7 +869,7 @@ Clarifier
 Asks the one missing question, in the requester's own channel.
 Acts within policy
 Enrichment agent
-Adds cost center, category and spec from the graph.
+Adds cost center, category and spec from the Knowledge Hub.
 Acts within policy
 Matcher
 Finds the catalog item, contract or framework that fits.
@@ -1021,7 +893,7 @@ Budget agent
 Checks budget left before anything is ordered.
 Acts within policy
 ## One sentence about gearbox parts becomes structured lines and orders.
-A maintenance engineer asks for parts for line 3. Two lines go straight to PO; one is pooled across plants.
+A maintenance engineer asks for parts for line 3.
 “Bearings, a seal kit and a coupling for line 3. This week.”
 By voice
 2 Bearings
@@ -1030,47 +902,31 @@ By voice
 PO 4500233 Purchase order Bearings, 6205 2 $46 Seal kit 1 $118 Rate contract RC-221
 Buyer: pool it, or buy now?
 RFQ-3312 Pooled Coupling 3 plants
+Illustration, with sample data.
 07:41 · Intake agent
 ### One sentence becomes three order lines.
-Two bearings, a seal kit and a flexible coupling, for line 3, needed this week.
 07:41 · Matcher
 ### Two lines match a rate contract.
-Bearings and seal kit match rate contract RC-221. Straight to PO.
 07:42 · Consolidator
 ### The coupling is pooled across plants.
-Two other plants need the same coupling this month. One order instead of three.
 07:42 · You
 ### The buyer confirms the pooled order.
-One question: wait four days for the pooled price, or buy now at spot?
 07:50 · Router
 ### The orders are placed in your ERP.
-Two POs now, one pooled RFQ to sourcing. The engineer sees all three in the chat.
 ## This is where the agents stop and ask a person.
-Intake runs on its own inside your touchless limit. It asks a person when a line is above the limit, off policy, or when pooling would delay a need.
+Intake asks a person when a line is above your touchless limit, off policy, or when pooling would delay a need.
 How autonomy is earned →
 Pool the coupling, or buy now?
 Pooled with two plants: 18% lower unit price
 Pooled delivery in 6 days; spot delivery in 2
 Line 3 has a spare for 9 days
 Rule: pooling that delays a need by more than 3 days asks the buyer.
-Your call · pool it or buy now
+You decide: pool it or buy now .
 ## Every step is built so that you can check it.
-What it runs on, how sure it must be, and what it never does.
-Audit slip Intake
-Fast open-weight models do the reading and routing.
-Reading, matching and routing run on low-cost models inside your tenant. Frontier models are not needed here.
-A low-confidence match always goes to a person.
-If a match or a field is uncertain, the Clarifier asks, or a buyer sees it. Nothing is guessed.
-An intake agent never orders off policy.
-An intake agent cannot create a supplier, change a price or approve its own exception.
-Every step logged
-## Most requests are handled without anyone touching them.
-What intake is measured on.
-23
-languages, by voice or text
-Languages Aiera and the intake agent understand today.
+Audit slip Intake Fast, low-cost AI models do the reading and routing. A low-confidence match always goes to a person. An intake agent never orders off policy. Every step logged
+## Intake agents take requests in 23 languages, by voice or text.
+23 languages, by voice or text
 ## Questions buyers ask about intake agents.
-Anything else, Aiera answers in words and links the right page.
 What if the request is vague?
 The Clarifier asks the one question that matters, in the same channel. It never sends a form.
 Can it read a quote or a spreadsheet?
@@ -1078,7 +934,6 @@ Yes. Files, photos and emails are read like text, and each line is matched.
 Who sets the touchless limit?
 You, per category. It can be changed at any time and every change is logged.
 ## See the agents on your own spend.
-A working session where these agents run on your categories, with your rules.
 Experience SpendOS →
 Meet the sourcing agents → See the guided buying product →
 
@@ -1091,7 +946,6 @@ Every quote is read and the cost picture is built before anyone negotiates.
 Experience SpendOS → See the whole journey →
 RFQ-3312 Request for quotation Flexible couplings, 3 plants Should-cost $137 a unit Replies 7 of 8
 ## Eight agents share the sourcing stage, and each does one small job.
-Each agent is small enough to be tested, trusted and switched on category by category.
 RFx author
 Drafts the RFx from the request and your templates.
 Prepares, you decide
@@ -1117,49 +971,35 @@ Should-cost agent
 Builds what the item should cost.
 Prepares, you decide
 ## One pooled RFQ is drafted, sent and chased.
-The coupling from the intake example becomes an RFQ for three plants.
+A request for couplings becomes one RFQ for three plants.
 RFQ-3312 RFQ Flexible couplings, 3 plants Buyer releases Supplier A $141 Supplier B $146 Supplier C $139 Supplier D $152 Supplier E $144 Supplier F $138 Supplier G $149 Supplier H No reply
+Illustration, with sample data.
 Day 1 · 09:00 · RFx author
 ### The RFQ is drafted from the request.
-Spec, lots and the commercial template from your library. Two clauses updated from the last event.
 Day 1 · 09:20 · You
 ### The buyer reviews and releases it.
-One edit to the delivery terms. Released to eight suppliers.
 Day 1 · 09:21 · Supplier finder
 ### Three new suppliers are invited.
-Found on spec and region, with clean risk checks.
 Day 3 · Supplier chaser
 ### Two late replies are chased.
-Reminders in each supplier's language. Seven of eight reply.
 Day 5 · Quote reader
 ### All seven quotes are read and compared.
-Turned into one grid for bid analysis, with exclusions and validity flagged.
 ## This is where the agents stop and ask a person.
-Sourcing agents prepare everything; a buyer releases the event. New suppliers are invited only after onboarding checks pass.
+Sourcing agents prepare everything, and a buyer releases the event.
 How autonomy is earned →
 Release the RFQ to eight suppliers.
 Three are new to you; all passed risk checks
 Should-cost $137 a unit
 Last paid $157
 Rule: a buyer releases every RFQ above $12K.
-Your call · release or edit first
+You decide: release it or edit it first .
 ## Every step is built so that you can check it.
-What it runs on, how sure it must be, and what it never does.
-Audit slip Sourcing
-Balanced frontier models do the drafting.
-Drafting and reading complex quotes use balanced frontier models; routine chasing runs on open-weight models.
-Every extracted price is traced to its page.
-Each number in the grid links to the page of the quote it came from.
-The agents never show one bid to another supplier.
-Suppliers work in separate spaces. Agents never reveal a competitor's price.
-Every step logged
+Audit slip Sourcing Mid-size AI models do the drafting. Every extracted price is traced to its page. The agents never show one bid to another supplier. Every step logged
 ## Sourcing agents are measured on preparation time and supplier response.
-What sourcing agents are measured on.
 15,600 +
 sourcing events at Reliance
 Reliance, published on aerchain.io.
 ## Questions buyers ask about sourcing agents.
-Anything else, Aiera answers in words and links the right page.
 Can we use our own templates?
 Yes. The RFx author starts from your templates and clauses.
 How are new suppliers checked?
@@ -1167,7 +1007,6 @@ Through the same onboarding and risk checks as any supplier, before they can bid
 Does it read scanned quotes?
 Yes. Scans, PDFs, spreadsheets and emails are read, and every figure is traced to its source.
 ## See the agents on your own spend.
-A working session where these agents run on your categories, with your rules.
 Experience SpendOS →
 Meet the bid analysis agents → See the sourcing product →
 
@@ -1180,7 +1019,6 @@ Compliance is checked and bids in any language are put on one basis before anyth
 Experience SpendOS → See the whole journey →
 Bidder C Page 87 14.2 On-site testing is excluded. Bid $375K With testing $425K
 ## Seven agents share the bid analysis stage, and each does one small job.
-Each agent is small enough to be tested, trusted and switched on category by category.
 Compliance reviewer
 Checks each bid against the mandatory terms.
 Acts within policy
@@ -1211,58 +1049,38 @@ B $405K
 C $425K Testing excluded, page 87
 D $431K
 E $446K
+Illustration, with sample data.
 Hour 0 · Terms extractor
 ### All five bids are read line by line.
-Terms, prices and deviations pulled from 412 pages of PDFs, spreadsheets and emails.
 Hour 1 · Bid normalizer
 ### All five bids are put on one basis.
-EUR converted at the bid date. Freight and installation added where excluded.
 Hour 1 · Compliance reviewer
 ### One exclusion is found in the small print.
-Bidder C excludes on-site testing, worth about $50K. Its price looks lowest until this is added.
 Hour 2 · You
 ### The evaluation committee reviews the scores.
-The grid shows each score with its reason and the page it came from.
 Day 2 · Commercial recommender
 ### Two suppliers make the shortlist.
-A and B go to negotiation. C is asked to re-quote with testing included.
 ## This is where the agents stop and ask a person.
-Scores are recommendations. The evaluation committee sees every score with its reason and decides the shortlist.
 How autonomy is earned →
 Lowest bid excludes testing.
 Bidder C quoted $375K, excluding on-site testing
 With testing added: $425K, now third
 Exclusion on page 87, clause 14.2
 Rule: any exclusion above 5% of bid value goes to the committee.
-Your call · ask to re-quote or disqualify
+You decide: ask to re-quote or disqualify .
 ## Every step is built so that you can check it.
-What it runs on, how sure it must be, and what it never does.
-Audit slip Bid analysis
-Frontier models are used only for scoring.
-Scoring and recommendations use frontier models; reading and extraction use cheaper ones.
-Every score comes with its reason.
-Each score links to the answer and page it came from, so a person can check it.
-The agents never disqualify a bid on their own.
-A bid is only excluded by a person on the committee.
-Every step logged
+Audit slip Bid analysis The most capable AI models are used only for scoring. Every score comes with its reason. The agents never disqualify a bid on their own. Every step logged
 ## Every bid is compared like for like.
-What bid analysis is measured on.
 412 pages
 read in about an hour
-The sample package above. Illustrative.
-100 %
-of figures traced to source
-Every value in the grid links to its page.
+This count comes from the sample tender above.
+100 % of figures traced to source
 ## Questions buyers ask about bid analysis agents.
-Anything else, Aiera answers in words and links the right page.
 Does it work in other languages?
 Yes. Bids in 23 languages are read and normalized.
 Can we change the weights?
 Yes, per event. The rubric is yours and is logged with the event.
-Who decides the shortlist?
-Your evaluation committee. Agents recommend, with reasons.
 ## See the agents on your own spend.
-A working session where these agents run on your categories, with your rules.
 Experience SpendOS →
 Meet the negotiation agents → See the sourcing product →
 
@@ -1271,11 +1089,10 @@ Meet the negotiation agents → See the sourcing product →
 URL: https://www.aerchain.io/agent-negotiation.html
 
 # Negotiation agents prepare and run every round inside the limits you set.
-They set the target, pick the playbook and negotiate by email or chat. Above your line, a buyer takes over.
+The agents set the target, pick the playbook and negotiate by email or chat.
 Experience SpendOS → See the whole journey →
 NEG-74 Limits, set before round one Packaging film, 120 t Walk-away $1.88 Target $1.82 Supplier A · $1.89
 ## Five agents share the negotiation stage, and each does one small job.
-Each agent is small enough to be tested, trusted and switched on category by category.
 Target setter
 Sets target and walk-away from should-cost and market.
 Prepares, you decide
@@ -1306,42 +1123,29 @@ Discovery
 Benchmark
 Best and final
 Buyer closes
-R1 · Target setter
+Illustration, with sample data.
+Start · Target setter
 ### The target is set from should-cost.
-Resin index, conversion cost and last three buys. Buyer approved the playbook.
-R1 · Negotiator
+Round one · Negotiator
 ### The discovery round opens the conversation.
-Opening offers: A $1.98, B $2.04.
-R2 · Negotiator
+Round two · Negotiator
 ### The benchmark round compares the quote with the market.
-Index move shown. A $1.91, B $1.93.
-R4 · You
-### The best and final offer comes in above target.
-A at $1.89. The agent hands over with the working; the buyer closes at $1.86.
-R4 · Round summarizer
+Best and final · You
+### The best and final offer comes in above target, so the agent hands over to a buyer.
+Close · Round summarizer
 ### The outcome is written back to the record.
-The next film negotiation starts from here.
 ## This is where the agents stop and ask a person.
-The agent may close inside the target you approved. Above the target, or when a supplier asks for a person, it stops and hands over.
+The agent hands over to a buyer when the price is above the target, or when a supplier asks for a person.
 How autonomy is earned →
 Best and final is above target.
 Supplier A $1.89 / kg, B $1.92
 Target $1.82, walk-away $1.88
 Resin index down 2.4% this month
 Rule: the agent may close inside target. Above it, a buyer decides.
-Your call · take over or accept $1.89
+You decide: take over or accept $1.89 .
 ## Every step is built so that you can check it.
-What it runs on, how sure it must be, and what it never does.
-Audit slip Negotiation
-Deep frontier models handle the negotiation itself.
-Negotiation is one of the few tasks that uses the deepest models, because a wrong word costs money.
-Target and walk-away are hard limits.
-Target and walk-away are set before round one and cannot be moved by the agent.
-The agent never pretends to be a person.
-Every message says it is an agent and names the buyer who owns it.
-Every step logged
+Audit slip Negotiation The most capable AI models handle the negotiation itself. Target and walk-away are hard limits. The agent never pretends to be a person. Every step logged
 ## Most RFQs now get a negotiation.
-What negotiation agents are measured on.
 65 %
 of RFQs negotiated by agents
 A global brewer, over all RFQs in the period.
@@ -1349,7 +1153,6 @@ A global brewer, over all RFQs in the period.
 hard cash savings
 Manjushree, against last price paid.
 ## Questions buyers ask about negotiation agents.
-Anything else, Aiera answers in words and links the right page.
 Who sets the target?
 The Target setter proposes it; a buyer approves it before round one.
 When does it hand over?
@@ -1357,7 +1160,6 @@ When the best and final is above target, when terms fall outside the playbook, o
 Can I watch it negotiate?
 Yes. The negotiation walkthrough shows each round and the point where the agent hands over.
 ## See the agents on your own spend.
-A working session where these agents run on your categories, with your rules.
 Experience SpendOS →
 Meet the e-auction agents → See the negotiation product →
 
@@ -1370,7 +1172,6 @@ Lots, rules and extensions are set up for you. Bidders see their rank; you see t
 Experience SpendOS → See the whole journey →
 AUC-2208 · Lot 1 Steel plate Bids 9
 ## Five agents share the e-auction stage, and each does one small job.
-Each agent is small enough to be tested, trusted and switched on category by category.
 Auction designer
 Sets lots, start prices, decrements and extensions.
 Prepares, you decide
@@ -1389,42 +1190,29 @@ Prepares, you decide
 ## One $150M auction runs across six lots.
 An industrial conglomerate runs a multi-lot reverse auction.
 Lot 1 Lot 2 Lot 3 Lot 4 Two bidders in lockstep · held Lot 5 Lot 6 0:00 1:00 2:00 2:40 2h 40m 14 extensions
+Illustration, with sample data.
 Week 1 · Auction designer
 ### Lots and rules are set from should-cost.
-Six lots, start prices from should-cost, rank-only visibility.
 Week 2 · Bidder onboarding
 ### Eleven bidders are briefed and ready.
-Mock auction run with each. Two asked for help and got it by chat.
 Week 3 · Auction monitor
 ### The auction runs with 14 extensions.
-Bidding runs 2 hours 40 minutes across six lots.
 Week 3 · Collusion check
 ### One bidding pattern is flagged for review.
-Two bidders moved in lockstep on lot 4.
 Week 3 · You
 ### The committee reviews lot 4.
-Lots 1–3, 5 and 6 go to award. Lot 4 is reviewed before any award.
 ## This is where the agents stop and ask a person.
-The auction runs on its own once a person opens it. Any collusion flag holds that lot until the committee has looked.
+The auction runs on its own once a person opens it.
 How autonomy is earned →
 Two bidders moved in lockstep.
 Lot 4: 9 bids each, always within 0.1%
 Same decrement, within 4 seconds, 7 times
 No other lot shows the pattern
 Rule: a collusion flag holds the lot for committee review.
-Your call · review lot 4 or re-run lot
+You decide: review lot 4 or re-run the lot .
 ## Every step is built so that you can check it.
-What it runs on, how sure it must be, and what it never does.
-Audit slip E-auction
-Rules and statistics run the auction, not language models.
-Auction mechanics are rules and math, not language models. Pattern checks use statistics.
-The agents raise flags, and people reach verdicts.
-A flag shows the pattern and the evidence. People decide what it means.
-Bidders see their own rank, not each other's prices.
-Bidders see their rank only, unless you choose otherwise.
-Every step logged
+Audit slip E-auction Rules and statistics run the auction, not language models. The agents raise flags, and people reach verdicts. Bidders see their own rank, not each other's prices. Every step logged
 ## A $150M auction closed $15M below its opening bids.
-What e-auction agents are measured on.
 $15 M
 saved on a $150M auction
 Final against opening bids on the same lots and volumes.
@@ -1432,7 +1220,6 @@ Final against opening bids on the same lots and volumes.
 vendor participation
 Manjushree, published on aerchain.io.
 ## Questions buyers ask about e-auction agents.
-Anything else, Aiera answers in words and links the right page.
 What visibility do bidders get?
 Rank only by default. You can choose price visibility per lot.
 What happens on a collusion flag?
@@ -1440,7 +1227,6 @@ The lot is held for the committee. Other lots continue.
 Do suppliers need training?
 A short mock auction, run by the agent. No portal training.
 ## See the agents on your own spend.
-A working session where these agents run on your categories, with your rules.
 Experience SpendOS →
 Meet the award agents → See the negotiation product →
 
@@ -1449,11 +1235,10 @@ Meet the award agents → See the negotiation product →
 URL: https://www.aerchain.io/agent-award.html
 
 # Award agents model the best split, and a person signs the award.
-Your rules are applied, every scenario is checked twice and the award note is drafted with the working.
+Your rules are applied, every scenario is checked twice and the award note is drafted with the reasoning.
 Experience SpendOS → See the whole journey →
 AWD-0412 Award note Flexible couplings, 3 plants A 60% C 40% Landed cost Lowest within every rule Category owner signs
 ## Five agents share the award stage, and each does one small job.
-Each agent is small enough to be tested, trusted and switched on category by category.
 Constraint checker
 Applies capacity, risk and policy limits.
 Acts within policy
@@ -1470,60 +1255,40 @@ Decision gate
 Sends the award to the person your policy names.
 Acts within policy
 ## One split award is modeled, checked and signed.
-The coupling RFQ ends in a two-supplier split.
+An RFQ for couplings ends in a split between two suppliers.
 A 100% Over the 70% cap Breaks a rule A 70 · C 30 $150,700 Rechecked A 60 · C 40 $148,200 Rechecked A 50 · B 50 $153,900 Rechecked AWD-0412 Award note A 60% C 40% Category owner signs PO · A PO · C
+Illustration, with sample data.
 Hour 0 · Constraint checker
 ### The agents apply your award rules first.
-Max 70% to one supplier; each plant within 200 miles of a supplier.
 Hour 0 · Scenario builder
 ### Four award scenarios are built and costed.
-Exact solver, not a language model. The best is A 60%, C 40%.
 Hour 0 · Scenario verifier
 ### A second agent checks every scenario independently.
-Each scenario re-computed from the bids. All four agree.
 Hour 1 · You
 ### The category owner signs the award.
-The card shows the split, the alternatives and why this one wins.
 Hour 1 · Decision gate
 ### Purchase orders follow the signature.
-Award letters drafted; POs written to the ERP.
 ## This is where the agents stop and ask a person.
-Award agents never sign. Every award goes to the person your policy names, with the scenarios and the reasons attached.
 How autonomy is earned →
 Split 60 / 40 between A and C.
 Lowest landed cost that meets every rule
 6.8% below last paid
 Next best scenario costs $2,500 more
 Rule: awards above $60K are signed by the category owner.
-Your call · sign award or see scenarios
+You decide: sign the award or see the scenarios .
 ## Every step is built so that you can check it.
-What it runs on, how sure it must be, and what it never does.
-Audit slip Award
-An exact solver works out the split.
-Splits are computed by an optimization solver, then verified. Language models only write the note.
-Two independent checks run before anyone signs.
-The verifier recomputes every scenario from the bids before anyone sees it.
-The agents never sign an award.
-A person signs. The decision and its reasons are kept for audit.
-Every step logged
-## Every award comes with its working.
-What award agents are measured on.
-100 %
-of awards with the working attached
-Awards with scenarios and reasons on record.
+Audit slip Award An exact solver works out the split. Two independent checks run before anyone signs. The agents never sign an award. Every step logged
+## Every award comes with its reasoning.
+100 % of awards with the reasoning attached
 4
 scenarios on a typical split award
-Illustrative.
+This count comes from the sample award above.
 ## Questions buyers ask about award agents.
-Anything else, Aiera answers in words and links the right page.
-Who signs the award?
-Always a person, named by your policy.
 Why a solver and not a language model?
 Because an award split must be exact. Language models write the note; math decides the split.
 Can we see the alternatives?
 Yes. Every scenario is kept with its cost and the rules it meets.
 ## See the agents on your own spend.
-A working session where these agents run on your categories, with your rules.
 Experience SpendOS →
 Read how SpendOS keeps people in charge → See the sourcing product →
 
@@ -1532,7 +1297,7 @@ Read how SpendOS keeps people in charge → See the sourcing product →
 URL: https://www.aerchain.io/aiera.html
 
 # Aiera is the procurement assistant you ask in plain words, on any channel.
-One assistant for every step of spend: web, mobile, email, voice, Teams and Slack.
+One assistant covers every step of buying.
 Experience SpendOS → Ask Aiera now →
 Mobile
 To
@@ -1544,13 +1309,12 @@ REQ-40311 Request 20 laptops, Chicago office Vendor RC-114 Budget Inside IT You 
 ## You ask in plain words, and the agents act.
 Aiera plans the work, the agents do it, and only the calls your policy reserves come back to you.
 REQ-40311
-You ask In your own words, wherever you work.
-Aiera plans It works out what the request needs.
-Agents act Each reads the graph first and writes back after.
-You decide Only the calls your policy reserves come to you.
-It remembers Your decision and reasons go into the graph.
+You ask
+Aiera plans
+Agents act
+You decide
+It remembers
 ## You get the same result on every channel.
-Web, mobile, email, voice and the AI assistants your company uses.
 Web SpendOS
 Mobile iOS and Android
 Email Reply to approve
@@ -1560,24 +1324,21 @@ Slack Chat and approvals
 AI assistants Copilot and others
 Documents Drop a file
 ## Aiera prepares the work, and you decide.
-You set how far it may go on its own, category by category. Past buys, contracts, indices and quotes are prepared alone; the award is yours.
+Aiera gathers past buys, contracts, indices and quotes on its own, and you decide the award.
 Award ready for approval.
 Supplier A 65%, Supplier C 35%
 Under the fair price from should-cost
 Two rounds negotiated by agents
 Rule: awards are approved by the category owner.
-Your call · approve or ask why
+You decide: approve or ask why .
 ## Aiera works by voice or text in 23 languages, including right-to-left.
-English, हिन्दी, العربية, Deutsch, Français, Español, Português, 中文 and 15 more. The record is the same in every language.
-23 languages By voice or text 1 record Same fields in every language 0 forms For the requester to fill in
+English, हिन्दी, العربية, Deutsch, Français, Español, Português, 中文 and 15 more.
+23 languages By voice or text 1 record The record is the same in every language. 0 forms For the requester to fill in
 ## Questions people ask about Aiera.
-Anything else, Aiera answers in words and links the right page.
 What can Aiera do without asking?
 What your policy allows at the autonomy level you set for that category. Everything else, it prepares for you.
 Can I approve from email?
 Yes. Approvals work from email, Teams, Slack and mobile, with the evidence on the card.
-Which languages does Aiera speak?
-23 today, by voice or text, including right-to-left Arabic.
 ## Ask Aiera a question and see what it does.
 The Ask Aiera bar on this site is a preview of the same assistant, limited to questions about SpendOS.
 Ask Aiera →
@@ -1591,8 +1352,8 @@ URL: https://www.aerchain.io/knowledge-graph.html
 Every agent reads it before acting and writes back what it did and why.
 Experience SpendOS → Read the paper →
 Supplier Contract Price Item Order Policy Decision
-## The graph grows with the work, not with a data project.
-Each request, quote, order and invoice adds things and links. No big-bang data cleanse is needed first.
+## The Knowledge Hub grows with the work, not with a data project.
+Each request, quote, order and invoice adds to the Knowledge Hub, so you do not need to clean your data first.
 Supplier A Coupling RC-221 Ohio plant Request REQ-41207 Quote Q-5521 Order PO 4500233 Invoice INV-7710 Decision Pooled
 ## Tell SpendOS once, and every agent remembers.
 Accept, edit, reject with a reason or override. Corrections become knowledge, and the next answer starts from there.
@@ -1610,17 +1371,8 @@ Buyer edit, today
 Owner approves
 Every agent reads it
 Intake Sourcing Negotiation Award and 56 more
-Day one
-First time right
-Agents start from your history and policy.
-Month three
-Fewer edits
-Corrections from buyers have become rules.
-Month twelve
-Owner lets it run
-Categories move up the autonomy ladder.
-## Every record is checked before it joins the graph.
-Identity, completeness, consistency and confidence. What fails goes to a person, not into the graph.
+## Every record is checked before it joins the Knowledge Hub.
+A record that fails a check goes to a person, not into the Knowledge Hub.
 Identity
 Is this the same supplier, item or site as one we know?
 Entity resolver
@@ -1631,29 +1383,28 @@ Consistency
 Does it agree with the contract and the order?
 Quality guard
 Confidence
-Below the line, a person checks it.
+When confidence is low, a person checks the record.
 Classifier
 ## The Knowledge Hub is a working memory, not a data lake.
-A lake stores rows. A graph answers questions. Who supplies this carton, and at what price? The graph knows: Supplier A, at $14.20, on a rate contract to March 31.
+A data lake stores rows. The Knowledge Hub answers questions, such as who supplies this carton and at what price.
 Question CRT-220 Who supplies this carton? Item Carton CRT-220 Supplier Supplier A Contract Rate contract, to March 31 Price $14.20 Last order 4500182
-## Spend analytics come from the same graph the agents use.
+## Spend analytics come from the same Knowledge Hub the agents use.
 Spend is classified as it happens, so analysts and agents read the same checked numbers.
-Each order and invoice is classified and tied to its supplier and contract as it joins the graph. Foresight, which scans the graph for renegotiation and consolidation opportunities, is rolling out to customers.
+Foresight, which scans the Knowledge Hub for renegotiation and consolidation opportunities, is rolling out to customers.
 One month of buys, by category Sample month
 MRO 420 buys
 Logistics 260 buys
 Packaging 180 buys
 IT 150 buys
-Marketing 90 buys 46 of 90 went to people
-Illustration, with sample data. The same sample month runs in the policy walkthrough.
+Marketing 90 buys 46 of the 90 marketing buys needed a person.
+Illustration, with sample data.
 ## Questions data and IT teams ask about the Knowledge Hub.
-Anything else, Aiera answers in words and links the right page.
 Do we need to clean our data first?
-No. The graph is built from the work, and every record is checked as it joins. We do not make a data cleanse a precondition.
+No. The Knowledge Hub is built from the work, and every record is checked as it joins. We do not make a data cleanse a precondition.
 Is our data used to train AI models?
-No shared model is trained on your data. Your graph is yours and stays in your tenant.
+No shared model is trained on your data. Your Knowledge Hub is yours and stays in your tenant.
 Does it replace our ERP or data lake?
-No. Your ERP stays the record. The graph connects what the agents need to act.
+No. Your ERP stays the record. The Knowledge Hub connects what the agents need to act.
 ## Every agent reads from the same Knowledge Hub.
 See your own data as a graph in a live session.
 Experience SpendOS →
@@ -1676,7 +1427,6 @@ Checked
 Touchless limit · $30K
 Owner approves
 PO 4500211 Purchase order Laptop 40 $850 Rate contract RC-114 Total $34,000
-Illustration, with sample data.
 The intake agent turns one sentence into a structured line: 40 laptops, Chicago, by January 15.
 The matcher finds rate contract RC-114, which covers this model at $850 a unit.
 The policy agent checks the IT budget. The order fits, but it is above the $30K touchless limit.
@@ -1684,7 +1434,6 @@ The category owner approves in one tap, with the contract and price history on t
 The order agent writes the order to SAP, which runs its own checks and returns PO 4500211.
 A person decides at step four, because the order is above the touchless limit.
 ## A written policy becomes routing rules.
-Your buying policy decides which buys agents finish and which reach a person.
 Buying policy PDF
 Routing rules 5 categories Agents place buys up to $10K Contract buys up to $20K Anything above a person
 One sample month, by category 1,100 buys
@@ -1694,7 +1443,6 @@ Packaging 180
 IT 150
 Marketing 90
 969 finished by agents 131 to a person
-Illustration, with sample data.
 The instruction compiler reads the buying policy you upload, clause by clause.
 Each clause becomes a rule. Agents may place buys up to $10K, and contract buys up to $20K.
 A sample month of 1,100 buys across five categories is routed. Agents finish 969 of them.
@@ -1710,7 +1458,6 @@ C $425K Testing excluded, page 87
 D $431K
 E $446K
 Shortlist · A and B
-Illustration, with sample data.
 The terms extractor reads five bids, 412 pages in all, sent as PDFs, spreadsheets and emails.
 The bid normalizer puts every bid on one basis: US dollars, delivered and installed.
 The compliance reviewer finds that bidder C excludes on-site testing, worth about $50K.
@@ -1731,17 +1478,15 @@ Discovery
 Benchmark
 Best and final
 Buyer closes
-Illustration, with sample data.
 The target setter proposes a $1.82 target and $1.88 walk-away. A buyer approves both.
 In discovery, the negotiator asks each supplier for its best price: A opens at $1.98, B at $2.04.
 In the benchmark round it shows the resin index move. A comes down to $1.91, B to $1.93.
-A's best and final is $1.89, above target. The agent stops and hands the working to a buyer.
+A's best and final is $1.89, above target. The agent stops and hands over to a buyer, with its reasoning.
 The buyer closes at $1.86. The outcome is written back for the next film negotiation.
 A person decides whenever the best offer is above the target the buyer approved.
 ## An award is modeled, checked and signed.
 Flexible couplings for three plants end in a split between two suppliers.
 A 100% Over the 70% cap Breaks a rule A 70 · C 30 $150,700 Rechecked A 60 · C 40 $148,200 Rechecked A 50 · B 50 $153,900 Rechecked AWD-0412 Award note A 60% C 40% Category owner signs PO · A PO · C
-Illustration, with sample data.
 The constraint checker applies your rules: no more than 70% to one supplier.
 The scenario builder uses an exact solver, not a language model. The best split is A 60%, C 40%.
 The scenario verifier recomputes all four scenarios from the bids. They agree.
@@ -1751,42 +1496,33 @@ A person decides: no agent signs an award, and purchase orders follow the signat
 We show these films in a working session.
 6 min
 ### One request arrives by voice, chat and a document.
-Autopilot everywhere
 8 min
 ### A maintenance engineer's gearbox parts are bought end to end.
-Freedom flow
 14 min
 ### A $24M substation tender runs from RFQ to award.
-Judgment flow
 ## Questions people ask about the walkthroughs.
-Anything else, Aiera answers in words and links the right page.
 Are these walkthroughs real?
 They show the steps SpendOS takes, on sample data. To see it on your own spend, ask for a working session.
 Which walkthrough should I watch first?
 The request walkthrough if you run buying. The negotiation walkthrough if you run sourcing.
-How do the walkthroughs map to SpendOS?
-Each one is a stage of the same journey. In SpendOS they run together, on your data.
 ## See the same steps run on your own spend.
-In a working session, these steps run on your categories and rules.
 Experience SpendOS →
-Ask for a working session → Meet the agents →
+Meet the agents →
 
 ## Procurement Software by Industry for All Spend
 
 URL: https://www.aerchain.io/industries.html
 
 # Every industry buys differently. One system learns how you do.
-SpendOS keeps your categories, indices, approvals and suppliers in one graph, so agents follow your rules from day one.
+SpendOS keeps your categories, indices, approvals and suppliers in one Knowledge Hub, so agents follow your rules from day one.
 Find your industry → All customer stories →
-Savings lost a year At $10B revenue · directional $0 M Direct spend $0M Indirect spend $0M Tap an industry · each leak marked as it surfaces Explore
+Savings lost a year At $10B revenue · directional $0 M Direct spend $0M Indirect spend $0M Tap an industry to see its leaks. Explore
 ## See where your industry’s spend leaks.
 The way your industry buys lives in your people’s heads: which index a contract follows, which supplier gets the rush order, which charge nobody questions.
-SpendOS learns that context and applies it to every request, so it fits the way you already work.
 Search your industry
 Show me
-Figures assume $10B revenue and are directional, not a savings promise. “Lost a year” is what leaks today; “SpendOS recovers” is what the agents bring back.
+Figures assume $10B revenue and are directional, not a savings promise.
 ## Volatility is the baseline, and procurement drives the next turn of growth.
-Volatility and geopolitical tension top procurement’s risk list in every industry. The companies pulling ahead put AI to work first.
 ### These industries are raising AI investment next year.
 Share of organizations that expect to increase enterprise-wide AI investment, by industry. Tap a row.
 0 % 30%+ 10–29% Under 10%
@@ -1810,46 +1546,40 @@ Global brewer
 65 %
 of RFQs negotiated by agents, with no buyer stepping in.
 Routine RFQs used to wait in a buyer’s queue. Agents now negotiate them inside the brewer’s policy, and buyers step in only above their limits.
-Reference available on request
 Global brewer
 30 min
 to process an invoice, down from 10 days.
 Each invoice is matched to its PO, goods receipt and contract price as it arrives, so accounts payable only sees the real exceptions.
-Reference available on request
 Single e-auction
 $15 M
 saved on a $150M award, in three weeks.
 One competitive event, run end to end in three weeks, from launch to award.
-Reference available on request
 Consumer goods
 €606 M
 of spend under management on SpendOS.
 Commodities, packaging and co-packers run on one record, so rebates agreed in the contract are tracked through to settlement.
-Reference available on request Read the FMCG and F&B story →
+Read the FMCG and F&B story →
 Industrial manufacturing
 4.5 %
 hard savings, booked against contract price.
 Urgent spares are called off at agreed rates instead of bought at whatever the supplier quotes on the day.
-Reference available on request Read the manufacturing story →
+Read the manufacturing story →
 Conglomerate and infrastructure
 15,600 +
 sourcing events run, without adding buyers.
 Every business in the group sources on one policy, with agents preparing events and buyers making the awards.
-Reference available on request Read the infrastructure story →
+Read the infrastructure story →
 ## Your ERP stays the record, and your rules stay yours.
-SpendOS sits on top of the systems you already run. Agents prepare and propose; your ERP stays the record that validates and pays.
-EVERY BUSINESS · EVERY COUNTRY SpendOS PREPARES · PROPOSES Agents Policy Knowledge Hub PROPOSES PO, award, claim VALIDATES · PAYS your rules, your ledger Your ERP SYSTEM OF RECORD Vendor master Purchase order Goods receipt Invoice and pay START GATE GATE THEN WAVE BY WAVE FIRST BUSINESS LIVE A B C A Your ERP validates and pays, as it does today. SpendOS proposes the PO, award or claim. Integrations → B One policy, one graph The same rules and the same supplier, item and contract knowledge across every business and country. Knowledge Hub → C One business goes live first, behind agreed gates A program with gates, one business at a time, not a big bang. Implementation →
+SpendOS sits on top of the systems you already run.
+EVERY BUSINESS · EVERY COUNTRY SpendOS PREPARES · PROPOSES Agents Policy Knowledge Hub PROPOSES PO, award, claim VALIDATES · PAYS your rules, your ledger Your ERP SYSTEM OF RECORD Vendor master Purchase order Goods receipt Invoice and pay START GATE GATE THEN WAVE BY WAVE FIRST BUSINESS LIVE A B C A Your ERP validates and pays, as it does today. SpendOS proposes the PO, award or claim. Integrations → B One policy and one Knowledge Hub The same rules and the same supplier, item and contract knowledge across every business and country. Knowledge Hub → C One business goes live first, behind agreed gates Implementation →
 ## See it in your industry.
 Pick your industry and size, and every number rebuilds around you.
 Experience SpendOS →
 ### Read how customers measured the result.
-Each result says how it is counted.
 Go →
 ### See what SpendOS is.
-One request, start to finish.
 Go →
 ### See how your data is held.
-Your data stays inside.
 Go →
 
 ## Automotive Procurement Software for All Spend
@@ -1865,15 +1595,13 @@ From
 Supplier B
 Subject
 Steel surcharge, +6.5%
-Your call accept or challenge
+You decide: accept or challenge.
 ## About $249M of a $10B automotive company’s spend leaks away each year, mostly where nobody checks.
-Select a category on the line to see its leaks and how SpendOS can help close each one.
+Select a category on the line to see its leaks.
 Download the one-page summary ↓
 ## Set your revenue, and every figure on this page follows it.
-The leak line, the categories and the summary all recalculate.
 Compare another industry → Size it on your own spend →
 ## Four forces squeeze your margin, and procurement can push back.
-Each card shows what has changed for an automotive company since 2022, the figure behind it, and how SpendOS can help.
 ### Chip shortages cost the industry revenue.
 $210B
 of revenue the auto industry was expected to lose in 2021 because parts, mostly chips, did not arrive.
@@ -1895,21 +1623,15 @@ US tariff on imported steel and aluminum from June 2025, double the earlier rate
 Source: The White House, Jun 2025
 Index and tariff sit on every metal quote, and prices are flagged when either moves.
 ## Your spend has seasons, and SpendOS is ready before each one.
-This is a typical year for an automotive company. Pick your region to see where spend peaks and what agents prepare.
 Asia Gulf Europe US
-The typical year for the sector in Asia . Your own calendar replaces it in month one.
+The chart shows a typical year for the sector in Asia , not your own calendar.
 ## SpendOS already runs at enterprise scale.
-$67 B
-spend running on SpendOS
-Annual spend customers run through SpendOS, across all industries.
-1 in 5
-of APAC's top 50 enterprises
-Count of top-50 APAC enterprises by revenue that are customers.
+$67 B spend running on SpendOS
+1 in 5 of APAC's top 50 enterprises are customers
 65 %
 RFQs run by agents at a global brewer
 Share of RFQs created and run end to end by agents, live deployment.
 ## Questions automotive procurement teams ask.
-Anything else, Aiera answers in words and links the right page.
 Can SpendOS handle index-linked part prices?
 Yes. It brings steel, aluminum and resin indices into every price comparison and flags each price that should have moved. Writing the formula into the contract, and checking each invoice against it, is being rolled out now.
 Can it show what is inside a piece price?
@@ -1921,7 +1643,7 @@ Most automotive customers start with one plant or one category, such as MRO spar
 ## See it on your own spend.
 Send your revenue and top categories, and we come back with your automotive lens and a first-year case.
 Experience SpendOS →
-Size it on your own spend → Read how customers measured the result →
+Read how customers measured the result →
 
 ## Chemicals Procurement Software for All Your Spend
 
@@ -1935,16 +1657,14 @@ Propylene Index and invoice
 Index What you pay
 BL-88412 Bill of lading Tank car 2 of 4
 ## About $249M of a $10B chemicals company’s spend leaks away each year, mostly where nobody checks.
-Select a category on the line to see its leaks and how SpendOS can help close each one.
+Select a category on the line to see its leaks.
 Download the one-page summary ↓
 ## Set your revenue, and every figure on this page follows it.
-The leak line, the categories and the summary all recalculate.
 Compare another industry → Size it on your own spend →
 ## Four forces squeeze your margin, and procurement can push back.
-Each card shows what has changed for a chemicals company since 2022, the figure behind it, and how SpendOS can help.
 ### European gas reached an all-time high.
 €340
-per MWh for European gas in August 2022, an all-time high.
+per MWh for European gas in August 2022.
 Source: S&P Global, Aug 2022
 Prices are compared with energy and feedstock indices. Invoice formula checks are rolling out.
 ### Carbon allowances reached €100 a tonne.
@@ -1963,21 +1683,15 @@ rise in container rates from late 2023 to mid-2024, as ships avoided the Red Sea
 Source: Drewry, Jul 2024
 Demurrage and lane rates are checked before each shipment, and claims carry the evidence.
 ## Your spend has seasons, and SpendOS is ready before each one.
-This is a typical year for a chemicals company. Pick your region to see where spend peaks and what agents prepare.
 Asia Gulf Europe US
-The typical year for the sector in Asia . Your own calendar replaces it in month one.
+The chart shows a typical year for the sector in Asia , not your own calendar.
 ## SpendOS already runs at enterprise scale.
-$67 B
-spend running on SpendOS
-Annual spend customers run through SpendOS, across all industries.
-1 in 5
-of APAC's top 50 enterprises
-Count of top-50 APAC enterprises by revenue that are customers.
+$67 B spend running on SpendOS
+1 in 5 of APAC's top 50 enterprises are customers
 65 %
 RFQs run by agents at a global brewer
 Share of RFQs created and run end to end by agents, live deployment.
 ## Questions chemicals procurement teams ask.
-Anything else, Aiera answers in words and links the right page.
 Can SpendOS read our formula-priced contracts?
 It brings the published index into every price comparison today. Checking each formula-priced invoice against the contract formula is being rolled out now.
 Can it catch demurrage and detention charges?
@@ -1989,7 +1703,7 @@ Most chemicals customers start with one site or one category, such as plant serv
 ## See it on your own spend.
 Send your revenue and top categories, and we come back with your chemicals lens and a first-year case.
 Experience SpendOS →
-Size it on your own spend → Read how customers measured the result →
+Read how customers measured the result →
 
 ## Consumer Goods (CPG) Procurement Software
 
@@ -2000,21 +1714,19 @@ Autonomous when it can be. Human where it should be.
 See where your spend leaks → Build my brief → Pull one pack apart →
 CS-0412 Carton spec Wheat Cover by month Jan 80% $262 Feb 60% $258 Mar 35% INV-7731 Co-packer invoice Per case $0.42 PO Receipt Contract
 ## About $249M of a $10B consumer goods company’s spend leaks away each year, mostly where nobody checks.
-Select a category on the line to see its leaks and how SpendOS can help close each one.
+Select a category on the line to see its leaks.
 Download the one-page summary ↓
 ## Set your revenue, and every figure on this page follows it.
-The leak line, the categories and the summary all recalculate.
 Compare another industry → Size it on your own spend →
 ## Four forces squeeze your margin, and procurement can push back.
-Each card shows what has changed for a consumer goods company since 2022, the figure behind it, and how SpendOS can help.
 ### Cocoa reached a record price.
 $12,000+
-a tonne for cocoa in December 2024, a record high. It traded near $2,500 through 2022.
+a tonne for cocoa in December 2024. It traded near $2,500 through 2022.
 Source: Bloomberg, 18 Dec 2024
-Agents watch the market against your cover and bring your buyer the buy.
+Agents watch prices and what you have already bought ahead, and prepare the next buy for your buyer.
 ### Most growth came from price, not volume.
 3 in 4
-dollars of consumer products growth in 2023 came from price rises, not volume.
+dollars of consumer products growth in 2023 came from price rises.
 Source: Bain & Company, 2024
 Should-cost on every quote and agents on the tail find savings buyers miss.
 ### EU packaging rules now apply.
@@ -2028,13 +1740,10 @@ programmatic ad dollars, on average, reaches the audience it was meant for.
 Source: ANA study, Dec 2023
 Agents read agency contracts and check each statement for fees and rebates owed.
 ## Your spend has seasons, and SpendOS is ready before each one.
-This is a typical year for a consumer goods company. Pick your region to see where spend peaks and what agents prepare.
 Asia Gulf Europe US
-The typical year for the sector in Asia . Your own calendar replaces it in month one.
+The chart shows a typical year for the sector in Asia , not your own calendar.
 ## You buy in three different ways, and SpendOS works each one differently.
-Commodities need a person’s judgment, packaging needs a good RFQ, and spares should just happen inside your policy.
 ### Strategic sourcing: your category leads decide.
-Agents bring the market, the should-cost and every option, modeled.
 Watch the market
 Model should-cost
 Prepare options
@@ -2042,9 +1751,7 @@ Decide
 Order and track
 In consumer goods: Wheat and flour, Edible oils, Sugar, Cocoa and dairy, Co-packing
 Prices follow the market. Buys are timed, not rushed. Rebates are claimed.
-See it in one pack →
 ### Tactical sourcing: agents run the RFQ, your buyer awards.
-Agents write each RFQ on your specs and compare the bids like for like.
 Read the spec
 Run the RFQ
 Level the bids
@@ -2052,9 +1759,7 @@ Award
 Order and track
 In consumer goods: Trays, Wrapper film, Shipper cartons, Labels
 Every buy is competed. Specs stay clean. One price for every site.
-See it in one pack →
 ### Indirect buying: agents run it inside your limits.
-Agents run it end to end, and your team sees only the exceptions.
 Take the request
 Match the contract
 Check the policy
@@ -2062,7 +1767,7 @@ Order
 Exceptions only
 In consumer goods: Plant spares, Energy, Shelf displays, Freight, Services
 Policy is followed. Every bill is checked. Spot buys are rare.
-See it in one pack →
+See all three ways of buying in one pack of biscuits →
 ## A global food and beverage group runs its sourcing on SpendOS.
 €606 M
 spend under management, 76 plants, 6 regions
@@ -2076,9 +1781,8 @@ Against a baseline finance agreed: last paid, benchmark or should-cost.
 “The interesting shift here is from AI helping procurement teams to AI actually participating in the workflow.”
 Principal category manager Global food and beverage group
 ## Questions consumer goods procurement teams ask.
-Anything else, Aiera answers in words and links the right page.
 Can SpendOS help us time commodity buys?
-Yes. It watches the commodity markets against your cover and prepares the buy when the signal moves. Your buyer decides when to commit.
+Yes. It watches commodity prices and how much you have already bought ahead, and prepares the buy when prices move. Your buyer decides when to commit.
 Can it track rebates and volume terms?
 Yes. Rebate terms are read from the contract, volumes are tracked from orders and receipts, and claims are raised when thresholds are passed.
 Does it work with SAP and our co-packers?
@@ -2088,7 +1792,7 @@ Most consumer goods customers start with one business and a few categories, such
 ## See it on your own spend.
 Send your revenue and top categories, and we come back with your consumer goods lens and a first-year case.
 Experience SpendOS →
-Size it on your own spend → Read how a food and beverage group runs on SpendOS →
+Read the food and beverage group’s story →
 
 ## Energy and Utilities Procurement Software
 
@@ -2102,13 +1806,11 @@ PO 7700318 Purchase order Power transformer, 230 kV 1 $4.8M Factory test Witness
 Site engineer
 Order Lead time · 104 weeks On site
 ## About $249M of a $10B energy company’s spend leaks away each year, mostly where nobody checks.
-Select a category on the line to see its leaks and how SpendOS can help close each one.
+Select a category on the line to see its leaks.
 Download the one-page summary ↓
 ## Set your revenue, and every figure on this page follows it.
-The leak line, the categories and the summary all recalculate.
 Compare another industry → Size it on your own spend →
 ## Four forces squeeze your margin, and procurement can push back.
-Each card shows what has changed for an energy company since 2022, the figure behind it, and how SpendOS can help.
 ### Large transformers take years to arrive.
 Up to 4 years
 to receive a large power transformer.
@@ -2121,7 +1823,7 @@ Source: International Energy Agency, 2023
 EPC bids are leveled on one scope, and milestones are paid on evidence.
 ### Copper reached a record price.
 $11,000+
-a tonne for copper on the LME in May 2024, a record high.
+a tonne for copper on the LME in May 2024.
 Source: Mining.com, May 2024
 Cable and equipment quotes are compared with the copper index when it moves.
 ### Carbon allowances reached €100 a tonne.
@@ -2130,21 +1832,15 @@ per tonne for EU carbon allowances, first reached in February 2023.
 Source: Carbon Brief, Feb 2023
 Carbon cost is part of every fuel and equipment comparison.
 ## Your spend has seasons, and SpendOS is ready before each one.
-This is a typical year for an energy company. Pick your region to see where spend peaks and what agents prepare.
 Asia Gulf Europe US
-The typical year for the sector in Asia . Your own calendar replaces it in month one.
+The chart shows a typical year for the sector in Asia , not your own calendar.
 ## SpendOS already runs at enterprise scale.
-$67 B
-spend running on SpendOS
-Annual spend customers run through SpendOS, across all industries.
-1 in 5
-of APAC's top 50 enterprises
-Count of top-50 APAC enterprises by revenue that are customers.
+$67 B spend running on SpendOS
+1 in 5 of APAC's top 50 enterprises are customers
 65 %
 RFQs run by agents at a global brewer
 Share of RFQs created and run end to end by agents, live deployment.
 ## Questions energy procurement teams ask.
-Anything else, Aiera answers in words and links the right page.
 Can SpendOS handle EPC tenders?
 Yes. Package RFQs, two-envelope evaluation, bid leveling and award scenarios run in one flow, with the evaluation recorded for audit.
 Can it tie milestone payments to progress?
@@ -2156,7 +1852,7 @@ Most energy customers start with one site or one category, such as field service
 ## See it on your own spend.
 Send your revenue and top categories, and we come back with your energy lens and a first-year case.
 Experience SpendOS →
-Size it on your own spend → Read how customers measured the result →
+Read how customers measured the result →
 
 ## Financial Services Procurement Software
 
@@ -2173,23 +1869,21 @@ Software vendor
 Subject
 Renews automatically in 60 days
 1,400 licenses $2.1M
-Your call renew or right-size
+You decide: renew or right-size.
 ## About $249M of a $10B financial services firm’s spend leaks away each year, mostly where nobody checks.
-Select a category on the line to see its leaks and how SpendOS can help close each one.
+Select a category on the line to see its leaks.
 Download the one-page summary ↓
 ## Set your revenue, and every figure on this page follows it.
-The leak line, the categories and the summary all recalculate.
 Compare another industry → Size it on your own spend →
 ## Four forces squeeze your margin, and procurement can push back.
-Each card shows what has changed for a financial services firm since 2022, the figure behind it, and how SpendOS can help.
 ### Every ICT provider must now be on a register.
 Jan 2025
-is when DORA began to apply. Every ICT provider must sit on a register.
+is when DORA, the EU’s Digital Operational Resilience Act, began to apply.
 Source: ESMA
 Every vendor, contract and service sits on one record, ready for the register.
 ### Market data spending reached a record.
 $44.3B
-spent on financial market data worldwide in 2024, a record.
+spent on financial market data worldwide in 2024.
 Source: Finextra, citing Burton-Taylor, 2025
 Entitlements are checked against leavers and real use before each true-up.
 ### Software prices rise faster than inflation.
@@ -2203,21 +1897,15 @@ of cloud spend is wasted, by organizations’ own estimate.
 Source: Flexera State of the Cloud 2025
 Commitments are tracked against usage months before the true-up.
 ## Your spend has seasons, and SpendOS is ready before each one.
-This is a typical year for a financial services firm. Pick your region to see where spend peaks and what agents prepare.
 Asia Gulf Europe US
-The typical year for the sector in Asia . Your own calendar replaces it in month one.
+The chart shows a typical year for the sector in Asia , not your own calendar.
 ## SpendOS already runs at enterprise scale.
-$67 B
-spend running on SpendOS
-Annual spend customers run through SpendOS, across all industries.
-1 in 5
-of APAC's top 50 enterprises
-Count of top-50 APAC enterprises by revenue that are customers.
+$67 B spend running on SpendOS
+1 in 5 of APAC's top 50 enterprises are customers
 65 %
 RFQs run by agents at a global brewer
 Share of RFQs created and run end to end by agents, live deployment.
 ## Questions financial services procurement teams ask.
-Anything else, Aiera answers in words and links the right page.
 Can SpendOS support our outsourcing risk process?
 Yes. Vendor onboarding, documents and expiry alerts run in SpendOS. Your risk method and due-diligence provider stay in place; SpendOS routes the work and keeps the record.
 Can it stop silent auto-renewals?
@@ -2225,11 +1913,11 @@ Yes. Every renewal date is tracked, and the contract owner gets the usage and pr
 Can it find unused licenses and market data seats?
 Yes, once your identity and license systems are connected. Unused seats, and seats still paid for people who have left, are flagged before renewal.
 Where is our data held?
-Data residency, security and legal terms are covered in the security pack, which your security team can request from the Trust page.
+The security pack, which you can request on the Trust page, covers data residency, security and legal terms.
 ## See it on your own spend.
 Send your revenue and top categories, and we come back with your financial services lens and a first-year case.
 Experience SpendOS →
-Size it on your own spend → Read how customers measured the result →
+Read how customers measured the result →
 
 ## Healthcare Procurement Software for Providers
 
@@ -2246,13 +1934,11 @@ Tourniquet cuff
 Suture kit
 IR-5521 Implant record LOT 22A81 LOT 22A94 Contract price $1,850 Billed $2,400
 ## About $249M of a $10B healthcare provider’s spend leaks away each year, mostly where nobody checks.
-Select a category on the line to see its leaks and how SpendOS can help close each one.
+Select a category on the line to see its leaks.
 Download the one-page summary ↓
 ## Set your revenue, and every figure on this page follows it.
-The leak line, the categories and the summary all recalculate.
 Compare another industry → Size it on your own spend →
 ## Four forces squeeze your margin, and procurement can push back.
-Each card shows what has changed for a healthcare provider since 2022, the figure behind it, and how SpendOS can help.
 ### Hospital drug costs have risen sharply.
 +36.9%
 rise in hospital drug expenses per patient between 2019 and 2021.
@@ -2265,7 +1951,7 @@ Source: American Hospital Association, 2022
 Demand is pooled across hospitals into group contracts, and catalog prices are checked.
 ### Drug shortages reached a record.
 323
-active drug shortages in the US in early 2024, the most on record.
+active US drug shortages in early 2024.
 Source: AHA, citing ASHP, Apr 2024
 Shortage-prone items are watched, with alternatives and stock at other sites ready.
 ### Medical devices face new EU deadlines.
@@ -2274,21 +1960,15 @@ new EU deadlines for medical devices to be certified under MDR.
 Source: DLA Piper, 2023
 Device certificates are tracked per item, so you know which products may leave the market.
 ## Your spend has seasons, and SpendOS is ready before each one.
-This is a typical year for a healthcare provider. Pick your region to see where spend peaks and what agents prepare.
 Asia Gulf Europe US
-The typical year for the sector in Asia . Your own calendar replaces it in month one.
+The chart shows a typical year for the sector in Asia , not your own calendar.
 ## SpendOS already runs at enterprise scale.
-$67 B
-spend running on SpendOS
-Annual spend customers run through SpendOS, across all industries.
-1 in 5
-of APAC's top 50 enterprises
-Count of top-50 APAC enterprises by revenue that are customers.
+$67 B spend running on SpendOS
+1 in 5 of APAC's top 50 enterprises are customers
 65 %
 RFQs run by agents at a global brewer
 Share of RFQs created and run end to end by agents, live deployment.
 ## Questions healthcare procurement teams ask.
-Anything else, Aiera answers in words and links the right page.
 Will clinicians have to change how they order?
 No. They ask in words or pick from the catalog, and SpendOS shows the contracted equivalent and its price at the moment they ask.
 Can it work across a hospital group?
@@ -2300,7 +1980,7 @@ Most hospital groups start with one hospital or one category, such as medical co
 ## See it on your own spend.
 Send your revenue and top categories, and we come back with your healthcare lens and a first-year case.
 Experience SpendOS →
-Size it on your own spend → Read how customers measured the result →
+Read how customers measured the result →
 
 ## Infrastructure and Capex Procurement Software
 
@@ -2313,15 +1993,13 @@ Package 3 Bill of quantities Rebar, t 4,200 $3.1M Concrete, m³ 18,500 $2.4M Pil
 VO-14 Variation order
 Extra piling, east abutment
 Claimed +$1.2M
-Your call approve or contest
+You decide: approve or contest.
 ## About $249M of a $10B infrastructure group’s spend leaks away each year, mostly where nobody checks.
-Select a category on the line to see its leaks and how SpendOS can help close each one.
+Select a category on the line to see its leaks.
 Download the one-page summary ↓
 ## Set your revenue, and every figure on this page follows it.
-The leak line, the categories and the summary all recalculate.
 Compare another industry → Size it on your own spend →
 ## Four forces squeeze your margin, and procurement can push back.
-Each card shows what has changed for an infrastructure group since 2022, the figure behind it, and how SpendOS can help.
 ### India has budgeted ₹11.21 lakh crore of capital spending.
 ₹11.21 lakh cr
 central government capital spending budgeted for 2025-26.
@@ -2343,9 +2021,8 @@ to receive a large power transformer.
 Source: Wood Mackenzie
 Long-lead switchgear and transformers are ordered against the need date.
 ## Your spend has seasons, and SpendOS is ready before each one.
-This is a typical year for an infrastructure group. Pick your region to see where spend peaks and what agents prepare.
 Asia Gulf Europe US
-The typical year for the sector in Asia . Your own calendar replaces it in month one.
+The chart shows a typical year for the sector in Asia , not your own calendar.
 ## Conglomerates already run their sourcing on SpendOS.
 15,600 +
 sourcing events at Reliance
@@ -2357,7 +2034,6 @@ Final against opening bids on the same lots.
 of APAC's top 50 enterprises run on SpendOS
 Count of top-50 APAC enterprises by revenue that are customers.
 ## Questions infrastructure procurement teams ask.
-Anything else, Aiera answers in words and links the right page.
 Can each business keep its own ERP?
 Yes. SpendOS works above every ERP in the group, with one method, and each ERP stays the system of record.
 Does it handle BOQ-based tenders?
@@ -2369,7 +2045,7 @@ Most infrastructure customers start with one business or one project, such as si
 ## See it on your own spend.
 Send your revenue and top categories, and we come back with your infrastructure lens and a first-year case.
 Experience SpendOS →
-Size it on your own spend → Read how Reliance runs sourcing on SpendOS →
+Read how Reliance runs sourcing on SpendOS →
 
 ## Manufacturing Procurement Software for All Spend
 
@@ -2383,16 +2059,14 @@ Line 3 stopped. Gearbox bearing failed.
 6312-2RS In stock: 0
 Spot buy Three quotes Supplier A $1,480 Supplier B $910 Rate contract $640
 ## About $249M of a $10B manufacturer’s spend leaks away each year, mostly where nobody checks.
-Select a category on the line to see its leaks and how SpendOS can help close each one.
+Select a category on the line to see its leaks.
 Download the one-page summary ↓
 ## Set your revenue, and every figure on this page follows it.
-The leak line, the categories and the summary all recalculate.
 Compare another industry → Size it on your own spend →
 ## Four forces squeeze your margin, and procurement can push back.
-Each card shows what has changed for a manufacturer since 2022, the figure behind it, and how SpendOS can help.
 ### Copper reached a record price.
 $11,000+
-a tonne for copper on the LME in May 2024, a record high.
+a tonne for copper on the LME in May 2024.
 Source: Mining.com, May 2024
 Every metal quote is compared with its index. Formula pricing is rolling out to customers.
 ### Skilled people are getting harder to hire.
@@ -2411,9 +2085,8 @@ rise in container rates from late 2023 to mid-2024, as ships avoided the Red Sea
 Source: Drewry, Jul 2024
 Lane rates and surcharges are checked on every shipment, and spot loads bid in minutes.
 ## Your spend has seasons, and SpendOS is ready before each one.
-This is a typical year for a manufacturer. Pick your region to see where spend peaks and what agents prepare.
 Asia Gulf Europe US
-The typical year for the sector in Asia . Your own calendar replaces it in month one.
+The chart shows a typical year for the sector in Asia , not your own calendar.
 ## Industrial companies already run their sourcing on SpendOS.
 $15 M
 saved in three weeks on a $150M auction
@@ -2427,7 +2100,6 @@ Manjushree, published on aerchain.io.
 “Aerchain dramatically increased our auction efficiency, with 87% vendor participation.”
 Ayanish Sen Head of Purchase, Manjushree
 ## Questions manufacturing procurement teams ask.
-Anything else, Aiera answers in words and links the right page.
 We are moving to S/4HANA. Should we wait?
 No. SpendOS sits above the ERP and keeps running through a migration. Many customers use it to simplify what moves.
 Can plants keep their own approval limits?
@@ -2439,7 +2111,7 @@ Most manufacturers start with one plant or one category, such as MRO or freight,
 ## See it on your own spend.
 Send your revenue and top categories, and we come back with your manufacturing lens and a first-year case.
 Experience SpendOS →
-Size it on your own spend → Read how Manjushree runs e-auctions on SpendOS →
+Read how Manjushree runs e-auctions on SpendOS →
 
 ## Pharma and Life Sciences Procurement Software
 
@@ -2452,13 +2124,11 @@ Batch 24-0917 Certificate of analysis API Metformin HCl Assay 99.6% Retest Mar 2
 Lane log 2–8 °C
 Excursion 41 min
 ## About $249M of a $10B pharma company’s spend leaks away each year, mostly where nobody checks.
-Select a category on the line to see its leaks and how SpendOS can help close each one.
+Select a category on the line to see its leaks.
 Download the one-page summary ↓
 ## Set your revenue, and every figure on this page follows it.
-The leak line, the categories and the summary all recalculate.
 Compare another industry → Size it on your own spend →
 ## Four forces squeeze your margin, and procurement can push back.
-Each card shows what has changed for a pharma company since 2022, the figure behind it, and how SpendOS can help.
 ### Patents on major drugs are expiring.
 ~$300B
 of big pharma revenue is exposed to patent expiries by 2030.
@@ -2466,7 +2136,7 @@ Source: PharmaVoice, 2025
 Should-cost and second sources on the molecules that matter, so savings land before revenue falls.
 ### Drug shortages reached a record.
 323
-active drug shortages in the US in early 2024, the most on record.
+active US drug shortages in early 2024.
 Source: AHA, citing ASHP, Apr 2024
 Single sources and certificates are watched per API, with a second source prepared early.
 ### Medicare now negotiates drug prices.
@@ -2480,21 +2150,15 @@ is when the revised EU GMP Annex 1 for sterile manufacturing took effect.
 Source: RAPS, 2022
 Supplier certificates, audits and deviations are tracked against the rules, site by site.
 ## Your spend has seasons, and SpendOS is ready before each one.
-This is a typical year for a pharma company. Pick your region to see where spend peaks and what agents prepare.
 Asia Gulf Europe US
-The typical year for the sector in Asia . Your own calendar replaces it in month one.
+The chart shows a typical year for the sector in Asia , not your own calendar.
 ## SpendOS already runs at enterprise scale.
-$67 B
-spend running on SpendOS
-Annual spend customers run through SpendOS, across all industries.
-1 in 5
-of APAC's top 50 enterprises
-Count of top-50 APAC enterprises by revenue that are customers.
+$67 B spend running on SpendOS
+1 in 5 of APAC's top 50 enterprises are customers
 65 %
 RFQs run by agents at a global brewer
 Share of RFQs created and run end to end by agents, live deployment.
 ## Questions pharma procurement teams ask.
-Anything else, Aiera answers in words and links the right page.
 Does SpendOS fit a GxP environment?
 Every decision, approval and document is kept with its audit trail. Ask for the security pack and our validation approach to see how it fits your quality system.
 Can it track supplier qualification per material?
@@ -2506,7 +2170,7 @@ Most pharma customers start with one site or one category, such as lab consumabl
 ## See it on your own spend.
 Send your revenue and top categories, and we come back with your pharma lens and a first-year case.
 Experience SpendOS →
-Size it on your own spend → Read how customers measured the result →
+Read how customers measured the result →
 
 ## Retail Procurement Software: GNFR and Logistics
 
@@ -2522,13 +2186,11 @@ Knit sweater, 4 colors
 S M L XL 120 340 360 180
 BK-6610 40-ft container Contract rate $2,900 Booked at spot $4,100
 ## About $249M of a $10B retailer’s spend leaks away each year, mostly where nobody checks.
-Select a category on the line to see its leaks and how SpendOS can help close each one.
+Select a category on the line to see its leaks.
 Download the one-page summary ↓
 ## Set your revenue, and every figure on this page follows it.
-The leak line, the categories and the summary all recalculate.
 Compare another industry → Size it on your own spend →
 ## Four forces squeeze your margin, and procurement can push back.
-Each card shows what has changed for a retailer since 2022, the figure behind it, and how SpendOS can help.
 ### Container freight rates rose about fourfold.
 About 4x
 rise in container rates from late 2023 to mid-2024, as ships avoided the Red Sea.
@@ -2550,21 +2212,15 @@ of merchandise returned in the US in 2024, about 16.9% of sales.
 Source: NRF and Happy Returns, 2024
 Returns logistics and recovery contracts are benchmarked and checked like any other spend.
 ## Your spend has seasons, and SpendOS is ready before each one.
-This is a typical year for a retailer. Pick your region to see where spend peaks and what agents prepare.
 Asia Gulf Europe US
-The typical year for the sector in Asia . Your own calendar replaces it in month one.
+The chart shows a typical year for the sector in Asia , not your own calendar.
 ## SpendOS already runs at enterprise scale.
-$67 B
-spend running on SpendOS
-Annual spend customers run through SpendOS, across all industries.
-1 in 5
-of APAC's top 50 enterprises
-Count of top-50 APAC enterprises by revenue that are customers.
+$67 B spend running on SpendOS
+1 in 5 of APAC's top 50 enterprises are customers
 65 %
 RFQs run by agents at a global brewer
 Share of RFQs created and run end to end by agents, live deployment.
 ## Questions retail procurement teams ask.
-Anything else, Aiera answers in words and links the right page.
 Does SpendOS handle goods for resale?
 Yes. It reviews cost-price changes, tracks vendor allowances and checks invoices for goods for resale. Your merchandising system stays the record for range and price.
 Can it make sure vendor allowances are claimed?
@@ -2576,7 +2232,7 @@ Most retailers start with one region or one category, such as store supplies, th
 ## See it on your own spend.
 Send your revenue and top categories, and we come back with your retail lens and a first-year case.
 Experience SpendOS →
-Size it on your own spend → Read how customers measured the result →
+Read how customers measured the result →
 
 ## Technology Procurement Software for IT and Cloud
 
@@ -2590,13 +2246,11 @@ INV-88120 Cloud bill This month $1.36M
 Design lead
 Design software Renewal Used 860 of 1,200 Unused 340
 ## About $249M of a $10B technology company’s spend leaks away each year, mostly where nobody checks.
-Select a category on the line to see its leaks and how SpendOS can help close each one.
+Select a category on the line to see its leaks.
 Download the one-page summary ↓
 ## Set your revenue, and every figure on this page follows it.
-The leak line, the categories and the summary all recalculate.
 Compare another industry → Size it on your own spend →
 ## Four forces squeeze your margin, and procurement can push back.
-Each card shows what has changed for a technology company since 2022, the figure behind it, and how SpendOS can help.
 ### IT spending is forecast to rise.
 +9.8%
 forecast rise in worldwide IT spending in 2025, much of it from higher prices.
@@ -2618,21 +2272,15 @@ average yearly rise in SaaS prices, several times general inflation.
 Source: CFO Dive, citing Vertice, 2024
 Every renewal arrives with usage, the uplift cap and a benchmark attached.
 ## Your spend has seasons, and SpendOS is ready before each one.
-This is a typical year for a technology company. Pick your region to see where spend peaks and what agents prepare.
 Asia Gulf Europe US
-The typical year for the sector in Asia . Your own calendar replaces it in month one.
+The chart shows a typical year for the sector in Asia , not your own calendar.
 ## SpendOS already runs at enterprise scale.
-$67 B
-spend running on SpendOS
-Annual spend customers run through SpendOS, across all industries.
-1 in 5
-of APAC's top 50 enterprises
-Count of top-50 APAC enterprises by revenue that are customers.
+$67 B spend running on SpendOS
+1 in 5 of APAC's top 50 enterprises are customers
 65 %
 RFQs run by agents at a global brewer
 Share of RFQs created and run end to end by agents, live deployment.
 ## Questions technology procurement teams ask.
-Anything else, Aiera answers in words and links the right page.
 Can SpendOS see our SaaS usage?
 Yes, once your identity and license systems are connected in the first phase. Usage then sits beside every renewal.
 Can it manage cloud commitments?
@@ -2644,26 +2292,26 @@ Most technology customers start with one team or one category, such as software 
 ## See it on your own spend.
 Send your revenue and top categories, and we come back with your technology lens and a first-year case.
 Experience SpendOS →
-Size it on your own spend → Read how customers measured the result →
+Read how customers measured the result →
 
 ## Consumer Goods Sourcing: One Pack, 11 Decisions
 
 URL: https://www.aerchain.io/cg-pack.html
 
 # One pack of biscuits holds eleven buying decisions.
-Flour, oil, film and freight are each bought a different way. Pull the pack apart to see how each part is bought, where money leaks, and how SpendOS can help.
+Flour, oil, film and freight are each bought a different way. Pull the pack apart to see how SpendOS can help.
 Pull apart
 Select any part to see how it is bought.
 One case of biscuits, ready to ship.
-Prepared for
+This breakdown is for:
 ### One pack’s cost splits three ways by how it is bought.
-See strategic sourcing in consumer goods 59%
-See tactical sourcing in consumer goods 13%
-See indirect buying in consumer goods 28%
+Strategic sourcing 59%
+Tactical sourcing 13%
+Indirect buying 28%
 Map your own pack with us →
-Shares are a directional planning model for a typical biscuit maker, not your data. In a working session we replace them with your own bill of materials.
+Shares are a directional planning model for a typical biscuit maker, not your data.
 ## See it on your own spend.
-Send your revenue and top categories, and we come back with your consumer goods lens, built on your own bill of materials.
+Send your revenue and top categories, and we come back with the same breakdown for your company.
 Experience SpendOS →
 Back to consumer goods → Read the JDE Peet’s story →
 
@@ -2677,7 +2325,6 @@ Request the security pack → See what a model sees →
 SOC 2 Type II ISO 27001 GDPR India DPDP Annual VAPT CERT-In Independent auditors check us every year. Your data, documents and backups stay in your region.
 ## A model only ever sees fragments.
 Your full data stays inside your tenant.
-Before anything reaches an external model, the gateway masks personal data and splits the work into small pieces.
 The whole record stays here. Three-way match, policy checks and open-weight models work on it without it leaving.
 Names, contacts and bank details are masked or dropped. The task is cut into the few fragments a model needs.
 Only those fragments arrive, on enterprise terms. Your data is never used to train, fine-tune or improve any model.
@@ -2704,19 +2351,16 @@ Terms
 Gateway · nothing sent 0 fragments
 External model Nothing has left your tenant. [SUPPLIER_A] quotes CRT-220, 5-ply, 15,000 units Unit price $14.62; payment in 45 days Score against spec v3 and the last three buys Fragments only No training
 ## Every customer is kept apart, five layers deep.
-Every request is bound to one customer before it touches data.
-The application filters again, the database checks a third time, and storage keys every file to you. We test this on every release.
-1 Network Private network; no internet route to your data 2 Identity Every request bound to one customer first 3 Application A customer filter on every single query 4 Database Row-level security as an independent second guard 5 Storage Files on paths keyed to you; links that expire Your data
+We test all five layers on every release.
+1 Network 2 Identity 3 Application 4 Database 5 Storage Your data
 Access Who can do what
 Single sign-on with MFA, run from your directory
 Roles and data scope checked on the server, on every request
 No one can raise and approve the same request
 AES-256 at rest, TLS 1.2+ in transit, your own keys if you want
-Your data, documents and backups stay in your region.
 99.9 % Monthly uptime 15 min Recovery point 7 years Audit trail kept 24×7 Monitoring
 ## Every token is metered, so your AI bill stays in sight.
-We spend tokens where decisions are.
-Most of what an agent needs comes from your Knowledge Hub, not a model. Routine work runs on low-cost open-weight models; frontier models are kept for scoring, awards and negotiation.
+We use the most capable AI models only where a decision is made.
 Your Knowledge Hub first Before any model
 Past buys, contract prices, policies and supplier history are looked up, not regenerated.
 Open-weight models 34 agents
@@ -2734,7 +2378,6 @@ Autonomy is earned on evidence, and you can pull it back at any time.
 Suggest Prepare Act with approval Act alone
 ## Six guardrails run on every AI call.
 They run whatever the model and whatever the category.
-Three limit what a model can see. Three limit what an agent can do.
 AI call Audit log · sample
 ### What a model can see.
 09:02:11.04
@@ -2758,8 +2401,6 @@ Confidence decides whether a person checks it.
 Medium confidence goes to a person; low is asked again.
 ## Our commitments to you are in writing.
 Each one sits in our contract and data processing agreement.
-They are terms you can hold us to, not promises on a web page.
-Commitments Contract and data processing agreement
 1.
 ### You hear about an incident first.
 We tell you on detection, and report to CERT-In within six hours.
@@ -2788,7 +2429,7 @@ Your data, documents and backups stay in your region. The application and data t
 Who approves what an agent does?
 You do. You set how far agents go, category by category, and you can pull autonomy back at any time. Agents use only allowed tools, as the signed-in user, and no one can raise and approve the same request.
 ## Request the security pack your IT and risk teams need.
-Everything your IT and risk teams ask for, under NDA.
+We share the pack under NDA.
 Send your questionnaire too; we answer it within a week.
 Request the security pack →
 SOC 2 Type II report
@@ -2806,37 +2447,35 @@ See how SpendOS connects to your ERP →
 URL: https://www.aerchain.io/customers.html
 
 # Enterprises run their spend on SpendOS, and every result says how it is measured.
-One in five of APAC's top 50 enterprises run on SpendOS, at enterprise scale.
+One in five of APAC's top 50 enterprises run on SpendOS.
 Experience SpendOS → What customers measure →
-One deployment, measured Month 6 €606 M managed spend +35 % events per buyer Month before go-live Month 6
-## Each customer is a reference for its own modules.
-Named only where the customer has approved it.
+One customer’s results at month 6 €606 M managed spend +35 % events per buyer Month before go-live Month 6
+## Each customer vouches for the products it uses.
 97 %
 ### AB InBev processes invoices 97% faster.
 Consumer goods, invoices
-Read the story →
+→
 €606 M
 ### A global food and beverage group has €606M under management.
 Consumer goods, sourcing
-Read the story →
+→
 15,600 +
 ### Reliance runs 15,600+ sourcing events on SpendOS.
 Conglomerates and infrastructure, sourcing
-Read the story →
+→
 SAP ECC
 ### JDE Peet’s runs guided buying into SAP ECC.
 Consumer goods, guided buying
-Read the story →
+→
 99 %
 ### Cars24 reached 99% adoption.
 Retail, e-commerce and logistics, procure-to-pay
-Read the story →
+→
 4.5 %
 ### Manjushree records 4.5% hard cash savings.
 Industrial manufacturing, sourcing and e-auctions
-Read the story →
+→
 ## These are the definitions customers agree before go-live.
-Finance signs off each one, so every result reads the same way.
 Touchless rate
 Orders from request to PO with no manual step, over all orders.
 Contract compliance
@@ -2852,7 +2491,7 @@ Active over invited users at day 90.
 ## Could this work for you?
 We will show a result from a company like yours.
 Experience SpendOS →
-See where your industry leaks → Read when SpendOS fits, and when it does not yet →
+See where your industry leaks →
 
 ## Sourcing Case Study: A Food and Beverage Group
 
@@ -2868,12 +2507,11 @@ Suppliers invited 6
 Award, above the buyer’s limit
 Illustration with sample data.
 ## Here is what changed, with each figure and its baseline.
-Each figure is measured the way finance agreed, as set out below.
-€606 M spend under management Across 76 plants and 6 regions. +35 % Month before go-live Month six sourcing events per buyer From the month before go-live to month six. €18 M additional savings On tail spend, against an agreed baseline.
+€606 M spend under management Across 76 plants and 6 regions. +35 % Month before go-live Month six sourcing events per buyer €18 M additional savings On tail spend, against an agreed baseline.
 ## This is how they bought before SpendOS.
 The highlighted stages now run on SpendOS. Your ERP keeps the record and pays.
 Before SpendOS
-Sourcing ran region by region. Buyers covered the large categories; the tail across 76 plants was bought at quoted prices because there was no time to run events.
+Smaller purchases across 76 plants were bought at the prices quoted, because there was no time to run sourcing events.
 On SpendOS
 Request
 Sourcing
@@ -2882,13 +2520,13 @@ Purchase order
 Receipt
 Invoice
 Routine work, with Freedom
-Routine plant buying moved to catalogs and contracts, called off by agents.
+Routine plant buying moved to catalogs and contracts, and agents place the orders.
 Big decisions, with Judgment
 Buyers ran 35% more events each, prepared by agents.
 Planning, with Foresight
-3.4% of spend flagged for review before it became a leak.
+3.4% of spend was flagged for review before it became a leak.
 ## The baseline finance agreed.
-Savings are counted against a baseline finance agreed for each category: last price paid, a benchmark or should-cost. Events per buyer compare month six with the month before go-live.
+Savings are counted against a baseline finance agreed for each category: last price paid, a benchmark or should-cost.
 ## Could this work for you?
 We will show the same flow on your spend, with your baselines.
 Experience SpendOS →
@@ -2907,10 +2545,9 @@ Buyer signs
 PO 4500918 Purchase order Transformer spares 1 lot Written back to SAP
 Illustration with sample data.
 ## Here is what changed, with each figure and its baseline.
-Each figure is measured the way finance agreed, as set out below.
-15,600 + sourcing events Run on SpendOS from SAP requisition to PO. 1 flow Requisition, event and PO, with SAP as the record. SAP stays the record Requisitions in, POs back, with SAP checks.
+15,600 + sourcing events These are completed events, from SAP requisition to purchase order, as counted in SpendOS. SAP stays the record Requisitions in, POs back, with SAP checks.
 ## This is how they bought before SpendOS.
-The highlighted stages now run on SpendOS. Your ERP keeps the record and pays.
+The highlighted stages now run on SpendOS.
 Before SpendOS
 Requisitions were raised in SAP and sourced through separate tools and email, with the event history spread across teams.
 On SpendOS
@@ -2924,10 +2561,6 @@ Routine work, with Freedom
 Requisitions arrive from SAP and are structured on arrival.
 Big decisions, with Judgment
 Every sourcing event runs in one flow, with evaluation and award on record.
-Planning, with Foresight
-Event history across businesses sits in one graph.
-## The baseline finance agreed.
-Sourcing events are completed events from SAP requisition to PO, counted from the platform.
 ## Could this work for you?
 We will show the same flow on your spend, with your baselines.
 Experience SpendOS →
@@ -2948,15 +2581,13 @@ Total $48,210
 PO Receipt Contract
 Illustration with sample data.
 ## Here is what changed, with each figure and its baseline.
-Each figure is measured the way finance agreed, as set out below.
-97 % Before After cycle time reduction Invoice processing, before and after.
+97 % Before After cycle time reduction We measure the time from invoice arrival to approval for payment, before and after go-live.
 30 min
 30 min About 10 days
 to process an invoice
-Down from about 10 days.
 ERP still pays SpendOS reads and matches; the ERP pays.
 ## This is how they bought before SpendOS.
-The highlighted stages now run on SpendOS. Your ERP keeps the record and pays.
+The highlighted stages now run on SpendOS.
 Before SpendOS
 Invoices arrived in many formats and were keyed and matched by hand, so approval took days.
 On SpendOS
@@ -2967,15 +2598,11 @@ Purchase order
 Receipt
 Invoice
 Routine work, with Freedom
-Invoices read on arrival and matched to PO and receipt.
+Invoices are read on arrival and matched to the PO and receipt.
 Big decisions, with Judgment
 Only mismatches reach a person, with the evidence.
-Planning, with Foresight
-Duplicates and price drift caught before payment.
 “Aerchain revolutionized our invoice processing, cutting time from days to minutes.”
 Ronan Gaeti Sr. Global Director, AB InBev
-## The baseline finance agreed.
-Cycle time is invoice arrival to approval for payment, before and after go-live.
 ## Could this work for you?
 We will show the same flow on your spend, with your baselines.
 Experience SpendOS →
@@ -2991,10 +2618,8 @@ Experience SpendOS → See where your industry leaks →
 Punch-out Supplier catalog
 PO 4500211 SAP ECC order Laptops 40 In SAP ECC
 “40 laptops for the Chicago office by January 15.”
-A request, in plain words
 Illustration with sample data.
 ## Here is what changed in how they buy.
-These parts of buying now run on SpendOS.
 AI intake Requests in plain words. Punch -out catalogs Supplier sites inside guided buying. ECC POs to SAP POs flow to SAP ECC.
 ## This is how they bought before SpendOS.
 The highlighted stages now run on SpendOS. Your ERP keeps the record and pays.
@@ -3008,11 +2633,9 @@ Purchase order
 Receipt
 Invoice
 Routine work, with Freedom
-Guided buying, AI intake, catalogs, approvals and punch-out.
+Guided buying, AI intake, catalogs, approvals and punch-out all run on SpendOS.
 Big decisions, with Judgment
-Approvals routed by policy, with the evidence on the card.
-Planning, with Foresight
-Off-contract buying visible as it happens.
+Approvals are routed by policy, with the evidence on the card.
 ## Could this work for you?
 We will show the same flow on your spend, with your baselines.
 Experience SpendOS →
@@ -3031,8 +2654,7 @@ Last price paid
 7 of 8 bidding
 Illustration with sample data.
 ## Here is what changed, with each figure and its baseline.
-Each figure is measured the way finance agreed, as set out below.
-4.5 % Last price paid On SpendOS hard cash savings Against last price paid. 87 % Invited Bid vendor participation In auctions run on SpendOS. 1 flow From event to award.
+4.5 % Last price paid On SpendOS hard cash savings The savings are measured against the last price paid for the same items. 87 % Invited Bid vendor participation In auctions run on SpendOS.
 ## This is how they bought before SpendOS.
 The highlighted stages now run on SpendOS. Your ERP keeps the record and pays.
 Before SpendOS
@@ -3045,15 +2667,11 @@ Purchase order
 Receipt
 Invoice
 Routine work, with Freedom
-Auctions set up by agents from the event.
+Agents set up each auction from its sourcing event.
 Big decisions, with Judgment
-Bidders briefed and supported, so more of them bid.
-Planning, with Foresight
-Bidding patterns watched for collusion.
+Bidders are briefed and supported, so more of them bid.
 “Aerchain dramatically increased our auction efficiency, with 87% vendor participation.”
 Ayanish Sen Head of Purchase, Manjushree
-## The baseline finance agreed.
-Hard cash savings against last price paid on the same items. Participation is bidders who bid over bidders invited.
 ## Could this work for you?
 We will show the same flow on your spend, with your baselines.
 Experience SpendOS →
@@ -3068,13 +2686,11 @@ Retail, e-commerce and logistics, with requests, approvals and orders in one flo
 Experience SpendOS → See where your industry leaks →
 Cars24 Invited users Active 99%
 “Office chairs for the Atlanta hub, 60 units.”
-A request, in plain words
 Illustration with sample data.
 ## Here is what changed, with each figure and its baseline.
-Each figure is measured the way finance agreed, as set out below.
-99 % Invited Active adoption rate Active over invited users. P2P end to end Request to invoice on SpendOS. ERP still pays Payments in the ERP.
+99 % Invited Active adoption rate Active over invited users. P2P procure-to-pay, end to end Request to invoice on SpendOS. ERP still pays
 ## This is how they bought before SpendOS.
-The highlighted stages now run on SpendOS. Your ERP keeps the record and pays.
+The highlighted stages now run on SpendOS.
 Before SpendOS
 A fast-growing business bought through email and spreadsheets, and approvals lagged the pace of growth.
 On SpendOS
@@ -3085,15 +2701,11 @@ Purchase order
 Receipt
 Invoice
 Routine work, with Freedom
-Requests to POs with no forms for requesters.
+Requests become POs without requesters filling in forms.
 Big decisions, with Judgment
-Approvals routed by policy.
-Planning, with Foresight
-Spend visible by team as it happens.
+Approvals are routed by policy.
 “Aerchain revolutionized our P2P operations at Cars24, increasing procurement efficiency multi-fold.”
 Anupam Iyer Supply Chain Director, Cars24
-## The baseline finance agreed.
-Adoption is active users over invited users.
 ## Could this work for you?
 We will show the same flow on your spend, with your baselines.
 Experience SpendOS →
@@ -3104,28 +2716,17 @@ See the guided buying product they use → See the retail page →
 URL: https://www.aerchain.io/resources.html
 
 # Find the proof, briefings and walkthroughs your buying committee will ask for.
-Research, conversations and ideas from the leaders we build with, for the champion building the case and the skeptic doing homework.
-Experience SpendOS → Read the most forwarded page: the landscape →
+Experience SpendOS → See how procurement platforms compare →
 A global food and beverage group has €606M under management.
 ## Everything your buying committee asks for sits in one place.
 Stories and walkthroughs are never gated. Briefings come by email.
 ### Read how customers measured the result.
-Six customer stories, each with its baseline.
-Results with how they are measured.
-Read the stories →
-See when SpendOS fits, and when it does not yet.
-Five kinds of platform, one map.
-Read the landscape →
+Six customer stories, each with its baseline. Read the stories → See when SpendOS fits, and when it does not yet. Compare the platforms →
 ### Read the briefing written for your role.
-Six briefings, one for each reader.
-Papers from the Knowledge Hub to security.
-Pick a briefing →
-The procurement terms we use, in plain words.
-From agentic procurement to three-way match.
-Look up a term →
+Six briefings, one for each reader. Pick a briefing → The procurement terms we use, in plain words. Look up a term →
 ### Watch the agents work.
 Five narrated walkthroughs of agents at work.
-A request becomes a purchase order, quotes are compared and an award is signed, on sample data.
+Each walkthrough uses sample data.
 Watch the walkthroughs →
 ## Join the 1% Community.
 Procurement leaders comparing notes on AI in the workflow. One issue a month.
@@ -3133,53 +2734,48 @@ Register your interest →
 ## Read, then see it live.
 Bring your questions to a live session.
 Experience SpendOS →
-Read the briefings → Watch the agents work →
 
 ## Procurement AI Briefings and Whitepapers
 
 URL: https://www.aerchain.io/guides.html
 
 # Six briefings explain one operating model, each written for one reader.
-Short papers for each reader on the buying committee. The summary is free to read; the PDF comes by email.
+Each briefing’s summary is free to read, and the full PDF comes by email.
 Experience SpendOS →
 ## Pick the briefing written for your role.
-A CIO should start with the ERP briefing, and a CFO with “Should-cost on every quote”.
-For the CPO and CIO, 24 pages
 ### One brain. Every agent.
-The Knowledge Hub paper: how 60 agents share one memory.
+How 60 agents share one memory.
+For the CPO and CIO, 24 pages
 Get the PDF →
-For the CISO and risk, 18 pages
 ### Built to protect, not just to pass
-Security and data handling, written for IT and risk.
+How SpendOS secures and handles your data.
+For the CISO and risk, 18 pages
 Get the PDF →
-For the CIO and IT, 14 pages
 ### How SpendOS connects to your ERP and suite
-How SpendOS connects to SAP, Oracle and suites.
+For the CIO and IT, 14 pages
 Get the PDF →
-For the CPO and PMO, 16 pages
 ### From signature to value
-Implementation, gates and adoption.
+How a rollout runs, from signature to adoption.
+For the CPO and PMO, 16 pages
 Get the PDF →
-For the CPO and CFO, 12 pages
 ### The procurement landscape, simplified into one map
-Five kinds of platform, one map.
+For the CPO and CFO, 12 pages
 Get the PDF →
-For the CPO and CFO, 20 pages
 ### Should-cost on every quote
 The method behind index-linked pricing.
+For the CPO and CFO, 20 pages
 Get the PDF →
 ## Read it, then see it.
 Bring the paper to a live session.
 Experience SpendOS →
-Ask for a working session → Look up a term →
+Look up a term →
 
 ## Procurement Glossary: Source-to-Pay Terms Defined
 
 URL: https://www.aerchain.io/glossary.html
 
 # These are the procurement terms we use, explained in plain words.
-From agentic procurement to three-way match, each term in one or two sentences, with a link to the page that covers it.
-Look up a term →
+Each term links to the page that covers it.
 ## Look up a term, from A to Z.
 44 terms buyers search for, defined the same way everywhere on this site.
 Agent →
@@ -3187,7 +2783,7 @@ An AI agent is software that does one defined job, inside your rules, and logs e
 Agentic procurement →
 Procurement in which AI agents carry out routine work end to end, while people keep the decisions that matter. Autonomous when it can be, human where it should be.
 AI procurement software →
-Software that uses AI to read requests, documents and bids and to act on them, rather than only storing records. It covers direct and indirect spend.
+Software that uses AI to read requests, documents and bids and to act on them, rather than only storing records.
 Aiera →
 The assistant in SpendOS you ask in plain words. It plans the work and calls the agents.
 Approval limits →
@@ -3271,7 +2867,6 @@ Checking an invoice against its purchase order and goods receipt before payment.
 Touchless PO →
 A purchase order created from a request with no manual step.
 ## See these terms at work on your own spend.
-Every term on this page, running on your spend.
 Experience SpendOS →
 See what SpendOS is → Read the briefings →
 
@@ -3280,22 +2875,19 @@ See what SpendOS is → Read the briefings →
 URL: https://www.aerchain.io/about.html
 
 # Built by procurement people. Run by your people.
-Aerchain makes SpendOS, the operating system for enterprise spend. We help enterprises buy the right goods and services, at the right price and terms, every time.
+Aerchain makes SpendOS, the operating system for enterprise spend.
 Experience SpendOS → Careers →
-Bengaluru · since 2019
 ### We are profitable, funded and founder-led.
 $67 B spend on the platform 150 K+ suppliers 125 + people 30 countries 60 agents, request to invoice 23 languages, including Arabic
 ## We build SpendOS on three beliefs, and every release has to keep them.
-They decide what we build, what we leave out, and what an agent may do without asking.
 ### Data moves, but intelligence doesn't.
-Your data already flows between the ERP, email and spreadsheets. What your best buyer learned on the last deal stays in their head. SpendOS keeps that intelligence and brings it to every next decision.
+Today, what your best buyer learned on the last deal stays in their head. SpendOS keeps that knowledge and brings it to every next decision.
 ### Autonomous when it can be. Human where it should be.
 Agents run what your policy allows. People make the calls that matter, with the evidence in front of them.
 ### Every decision should be the best one possible, made the right way.
-With every insight in front of the person deciding: market prices, contract terms, supplier history and policy. That is how savings grow as large as they can, and stay real when finance counts them.
+The person deciding has market prices, contract terms, supplier history and policy in front of them.
 ## The system finally does the work.
 Procurement software has moved from keeping records to doing the work.
-People still make the decisions.
 Ledger 4500198 $1,240 4500199 $860 4500200 $3,105
 01
 Keeps records
@@ -3306,12 +2898,10 @@ Moves tasks
 Suites and tools moved tasks between people.
 03
 Does the work
-Agents do the work; people decide.
+Agents do the work, and people decide.
 ## We grew from Bengaluru to customers in 30 countries.
 The Americas Europe Middle East Bengaluru
-2019
-Founded in Bengaluru
-By procurement and platform engineers.
+2019 Founded in Bengaluru
 Early years
 First enterprise rollouts
 Sourcing and buying for large Indian groups.
@@ -3322,7 +2912,6 @@ $16M raised in total.
 SpendOS
 The operating system for enterprise spend.
 ## Founded by people who have bought for enterprises and built platforms at scale.
-Both founders studied at BITS Pilani, built their careers on different paths, and came together at Aerchain in 2019.
 Harsha Kadimisetty
 Co-founder and CEO
 10+ years in procurement and supply chain. Built SupplyBasics, a B2B e-commerce business.
@@ -3334,14 +2923,10 @@ Built platforms at scale across fintech, healthtech and HR-tech.
 Bank of America Practo Belong BITS Pilani
 Himavanth on LinkedIn
 ## We are backed by people who know the work.
-Infosys is an investor and a delivery partner.
 Infosys Investor and delivery partner Pavestone Series A lead IndiaMART Investor Season Two Investor
-SOC 2 Type II ISO 27001 Annual VAPT GDPR India DPDP
+We hold SOC 2 Type II and ISO 27001 certification, run a penetration test every year, and follow GDPR and India’s DPDP data protection law.
 ## Our headquarters are in Bengaluru, with customers in 30 countries.
-India, the Middle East, Europe and the Americas. Ground Floor, South Tower, Vaishnavi Tech Park, Sarjapur Main Road, Bengaluru 560103.
 ## Questions people ask about Aerchain.
-Short answers about the company behind SpendOS.
-Anything else, Aiera answers in words and links the right page.
 Why an operating system, not a tool?
 Because the work spans every step from request to payment. One system with one memory can do the work; a set of tools hands it between people.
 Who has invested in Aerchain?
@@ -3360,13 +2945,10 @@ URL: https://www.aerchain.io/careers.html
 # Join the team that is changing how enterprises buy.
 We are 125+ people in Bengaluru and beyond, building agents that do real work for some of the largest companies in Asia and Europe.
 See open roles → About us →
-Bengaluru · Dubai · Europe
 ### We work where our customers buy.
 ## Four habits shape how we work.
-They are the same habits we build into our agents.
-Small, checked steps and numbers anyone can defend.
 ### Sales is everyone's job.
-Engineers sit in customer calls. Everyone can tell our story the same way.
+Engineers sit in customer calls.
 ### We ship small and log everything.
 The way our agents work is the way we work: small, checked, reversible steps.
 ### Every number we publish must be defensible.
@@ -3374,14 +2956,11 @@ In product, in sales and in the board pack.
 ### We stay close to the buyer.
 Most of us have sat with a procurement team for a day.
 ## See where you would fit.
-Five teams build and run SpendOS.
 Open roles come from our hiring board and change weekly.
 Engineering
 Agents, the Knowledge Hub, integrations and the platform.
 Bengaluru
-Product and design
-The work people see, and the work they never have to.
-Bengaluru
+Product and design Bengaluru
 Delivery
 Implementation, integration and change, with customers.
 Bengaluru, Dubai, Europe
@@ -3392,8 +2971,6 @@ Operations
 Finance, people and security.
 Bengaluru
 ## Hiring takes four steps and about three weeks.
-You meet the people you would work with before any offer.
-A work sample is paid if it takes more than a few hours.
 30 min
 01
 Intro call
@@ -3428,13 +3005,11 @@ Topic
 This is a preview, so nothing is sent.
 Thanks. This is a preview, so nothing was sent. On the live site a person replies within one working day.
 ## Every route reaches a named team, with a reply time you can hold us to.
-Write to the team that fits your question.
-Each one replies within the time shown.
 Sales
-sales@aerchain.io · a live session on your spend.
+sales@aerchain.io
 Within 1 working day
 Security and IT
-security@aerchain.io · the security pack and questionnaires.
+security@aerchain.io
 Within 1 week
 Support
 For customers, inside SpendOS or by email.
@@ -3444,4 +3019,4 @@ Funding news, launches and brand assets.
 Within 2 working days
 ## Our headquarters are in Bengaluru.
 Ground Floor, South Tower, Vaishnavi Tech Park, Sarjapur Main Road, Bengaluru 560103.
-Our teams also work from Dubai and Europe. Read how your data is held →
+Our teams also work from Dubai and Europe.
