@@ -1,0 +1,51 @@
+/* Aerchain shared parts (visual clarity plan §1, 2 Dec 2026). Linked on every page by build/stamp.py, before each page's own CSS.
+   Self-contained: works without site.css (products.html and industries.html), so every colour carries a fallback.
+   Parts: .ax-tag (Freedom / Judgment / Foresight), .ax-ico-a / .ax-ico-p / .ax-who (agent and person icons), .ax-rp (replay). */
+
+/* ---------- S2 · The Freedom / Judgment / Foresight tag (the only tag on the site) ---------- */
+.ax-tag{ display:inline-flex; align-items:center; flex:none; font:500 12px/1 var(--mono,"Geist Mono",ui-monospace,monospace);
+  letter-spacing:.08em; text-transform:uppercase; white-space:nowrap; padding:6px 8px 5px;
+  color:var(--s900,#4C4B48); box-shadow:inset 0 0 0 1px var(--s300,#C1BFB8); border-radius:0; vertical-align:middle; }
+.ax-tag.on{ background:var(--s1500,#111110); color:var(--s50,#F2F1ED); box-shadow:none; }
+.dark .ax-tag, .s-dark .ax-tag, .s-ink .ax-tag, .s-graphite .ax-tag, .s-steel .ax-tag, .ax-tag.ax-on-dark{
+  color:var(--s100,#DCDAD2); box-shadow:inset 0 0 0 1px rgba(255,255,255,.28); }
+.ax-tag + h3, .ax-tag + h2, .ax-tag + b, .ax-tag + p{ margin-top:12px; }
+
+/* ---------- S3 · Agent and person icons (shape, not colour: square frame with a node = agent; head and shoulders = person) ---------- */
+.ax-who{ display:inline-flex; align-items:baseline; gap:.5em; }
+.ax-who::before, .ax-ico-a::before, .ax-ico-p::before,
+ol.k-steps > li > h3::before, ol.k-steps > li > .k-h::before, ol.k-steps > li > .k-sh::before,
+.agents-in .rows .row > b::before, p.k-call::before, .kc-call::before{
+  content:""; flex:none; width:1em; height:1em; min-width:14px; min-height:14px; max-width:16px; max-height:16px;
+  align-self:center; background:currentColor; -webkit-mask:var(--ax-m) center/contain no-repeat; mask:var(--ax-m) center/contain no-repeat; }
+.ax-ico-a::before, .ax-ico-p::before,
+ol.k-steps > li > h3::before, ol.k-steps > li > .k-h::before, ol.k-steps > li > .k-sh::before,
+.agents-in .rows .row > b::before, p.k-call::before{ display:inline-block; margin-right:.5em; vertical-align:-.12em; }
+.kc-call::before{ display:inline-block; vertical-align:-.12em; }   /* .kc-call is a flex row: its own gap spaces the icon */
+/* agent */
+.ax-who--agent, .ax-ico-a,
+ol.k-steps > li > h3, ol.k-steps > li > .k-h, ol.k-steps > li > .k-sh, .agents-in .rows .row > b{
+  --ax-m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill-rule='evenodd' d='M1.5 1.5h13v13h-13zM3 3v10h10V3zM6 6h4v4H6z'/%3E%3C/svg%3E"); }
+/* person (a step marked li.k-me is done by a person; the "You decide" line is the reader's) */
+.ax-who--person, .ax-ico-p,
+ol.k-steps > li.k-me > h3, ol.k-steps > li.k-me > .k-h, ol.k-steps > li.k-me > .k-sh, p.k-call, .kc-call{
+  --ax-m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='4.75' r='3'/%3E%3Cpath d='M2 15v-1.5a6 4.75 0 0 1 12 0V15z'/%3E%3C/svg%3E"); }
+.ax-ico{ width:16px; height:16px; flex:none; vertical-align:-.15em; }
+.ax-vh{ position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+
+/* ---------- S4 · The replay control (made by AER.replay in parts.js; never written by hand) ---------- */
+/* position is !important: some page rules make every child of a frame relative (e.g. lift.css .ph.has-img .r > *) */
+.ax-rp{ all:unset; box-sizing:border-box; cursor:pointer; position:absolute !important; top:4px; right:4px; z-index:6; width:44px; height:44px;
+  display:grid; place-items:center; color:var(--s900,#4C4B48); -webkit-tap-highlight-color:transparent; }
+.ax-rp::before{ content:""; position:absolute; inset:4px; border-radius:999px; background:rgba(255,255,255,.78);
+  box-shadow:inset 0 0 0 1px rgba(17,17,16,.18); transition:box-shadow .25s ease; }
+.ax-rp svg{ position:relative; width:18px; height:18px; transition:transform .5s ease; }
+.ax-rp:hover::before, .ax-rp:focus-visible::before{ box-shadow:inset 0 0 0 1px rgba(17,17,16,.5); }
+.ax-rp:focus-visible{ outline:2px solid currentColor; outline-offset:-2px; border-radius:999px; }
+.ax-rp:active svg{ transform:rotate(-120deg); }
+.ax-rp.ax-rp--dark{ color:var(--s100,#DCDAD2); }
+.ax-rp.ax-rp--dark::before{ background:rgba(27,27,25,.72); box-shadow:inset 0 0 0 1px rgba(255,255,255,.24); }
+.ax-rp.ax-rp--dark:hover::before, .ax-rp.ax-rp--dark:focus-visible::before{ box-shadow:inset 0 0 0 1px rgba(255,255,255,.55); }
+.ax-rp.ax-rp--bl{ top:auto; right:auto; bottom:4px; left:4px; }
+@media (prefers-reduced-motion:reduce){ .ax-rp{ display:none; } }
+@media print{ .ax-rp{ display:none; } }

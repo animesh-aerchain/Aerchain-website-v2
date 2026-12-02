@@ -33,6 +33,7 @@ Supplier records
 Market indices
 Requests from people
 What it tells you, with sample data
+Foresight
 60 agents each run one step of source to pay. Your ERP stays the system of record.
 ## An agent runs each step of the sourcing cycle.
 Meet the agents →
@@ -43,9 +44,9 @@ Meet the agents →
 ### E-auction agents run the auction.
 ### Award agents model the split.
 ### When an agent needs a person, it stops and asks.
-Invoice above contract · INV-2231 Acme Facilities
+Invoice INV-2231 from Acme Facilities is above the contract price.
 #### Billed 8% over the contract price.
-Contract RC-114 caps increases at 3% · last 3 invoices on price
+Contract RC-114 caps increases at 3%. The last 3 invoices were on price.
 You decide: approve or dispute.
 ## Procurement leaders say what changed, and their finance teams measured it.
 All customer stories →
@@ -99,21 +100,24 @@ A rejection, an edit or a preference becomes a rule agents follow next time.
 The Knowledge Hub is the memory every SpendOS agent shares. Its owner approves each new rule.
 ### Next time, agents finish that kind of request on their own.
 ## SpendOS gives your team freedom, judgment and foresight.
+Freedom
 ### Routine spend runs itself, inside your policy.
 Requests come in through Teams, email or the app.
 Each one goes to a catalog, a contract or a quick quote.
 The purchase order lands in your ERP in minutes.
 See Guided buying →
+Judgment
 ### Agents prepare the big decisions. Your buyers make them.
 Bids scored against the criteria you weighted.
 Should-cost beside every quote.
 A negotiation plan with a target and a walk-away price.
 See Should-cost →
+Foresight
 ### Agents look ahead and bring you the plan.
+Foresight is rolling out to customers now.
 Index moves checked against contract formulas.
 Renewals flagged before notice windows close.
 Each opportunity sized before you act.
-Foresight is rolling out to customers now.
 ## SpendOS already runs procurement at enterprise scale.
 Customer results are anonymized.
 $67B of spend runs on the platform 150,000 suppliers transact on it 30 countries have live customers
@@ -201,6 +205,7 @@ Go →
 
 URL: https://www.aerchain.io/buying.html
 
+Products Guided buying Freedom
 # Guided buying where people ask in their own words and agents place the order.
 Experience SpendOS → Watch a request become a purchase order →
 PO 4500211 Purchase order Laptop, 14-inch 40 $840 Total $33,600
@@ -220,7 +225,7 @@ Facilities
 ### Buyers spend the day on small orders.
 75–88% of orders are routine, yet they queue with the strategic buys.
 ## Intake and orchestration take one request from a sentence to a PO.
-This request and its times are sample data.
+This request is sample data.
 “40 laptops for Chicago by January 15.”
 In Teams
 Read
@@ -229,15 +234,10 @@ Checked
 Touchless limit · $30K
 Owner approves
 PO 4500211 Purchase order Laptop, 14-inch 40 $840 Total $33,600
-09:02
 ### The intake agent turns a sentence into a structured line.
-09:02
 ### The matcher finds the rate contract that covers it.
-09:03
 ### The policy agent checks policy and budget.
-09:03
 ### The order is above the $30K touchless limit, so the category owner approves it in one tap.
-09:05
 ### The order agent writes the PO to your ERP.
 ## Only the exceptions reach a buyer, inside limits you set.
 ### Five agents share the buying work.
@@ -288,6 +288,7 @@ See how agents run a sourcing event → Read the JDE Peet’s story →
 
 URL: https://www.aerchain.io/sourcing.html
 
+Products Sourcing Judgment
 # Autonomous sourcing runs every RFx from request to award, and your buyers sign it.
 Experience SpendOS → Watch three quotes become one comparison →
 From
@@ -364,6 +365,7 @@ See how agents negotiate → Read the Reliance story →
 
 URL: https://www.aerchain.io/negotiation.html
 
+Products Negotiation Judgment
 # Agents negotiate every round inside your limits, and hand over at the line you set.
 Experience SpendOS → Watch a negotiation run, round by round →
 Supplier A Quote Packaging film, 120 t per kg $1.98 $1.86 Agreed
@@ -386,7 +388,7 @@ Supplier A
 $1.98
 $1.91
 $1.89
-Hands over
+The agent hands over.
 $1.86
 Discovery
 Benchmark
@@ -399,16 +401,19 @@ Round one
 Round two
 ### The benchmark round compares the quote with the market.
 Best and final
-### The best and final offer lands above target.
+### The best and final offer lands above target, so you take over and close.
 Close
 ### The outcome is written back to the record.
 ## The agent negotiates, and you hold the line.
 ### Four kinds of agent prepare and run each negotiation.
 Target setter
+Sets the target and walk-away from should-cost and the market.
 Playbook strategist
 Picks the negotiation approach for this supplier and category.
 Negotiator
+Runs the rounds by email or chat, inside your limits.
 E-auction agents
+They set up the lots and rules and watch for collusive bidding patterns.
 ## Every result is measured against a baseline your finance team agreed.
 Three results, each with how it is counted.
 65 %
@@ -444,6 +449,7 @@ See what the price should be → Read the Manjushree story →
 
 URL: https://www.aerchain.io/should-cost.html
 
+Products Should-cost Judgment
 # Should-cost analysis shows what a price should be before the supplier quotes.
 Know the price before the quote, so only the margin is left to negotiate.
 Experience SpendOS → See one quote checked against cost →
@@ -457,15 +463,10 @@ Under 10% of spend is modeled, and the models go stale.
 ## The example is a corrugated carton, checked against its cost.
 The carton quote in this example is sample data.
 Material, kraft board $1.06 Conversion $0.19 Freight $0.09 Margin $0.08 Should cost $1.42 Quote $1.58 11% over
-0 s
 ### The should-cost agent reads the bill of materials.
-2 s
 ### The market indices are applied to the model.
-3 s
 ### The should-cost is built, with its reasoning.
-3 s
 ### A quote 11% above cost is flagged for you.
-1 day
 ### The supplier sees the breakdown, never your model.
 ## Agents keep a cost model current for every category.
 ### Three agents build and use the cost model.
@@ -504,6 +505,7 @@ See how suppliers and contracts are kept → Read the should-cost briefing →
 
 URL: https://www.aerchain.io/suppliers.html
 
+Products Suppliers and contracts Freedom
 # Supplier management, contracts and invoice matching are kept on one record.
 Every supplier known and every term kept, from first contact to renewal. Your ERP still pays.
 Experience SpendOS → Watch the walkthroughs →
@@ -579,17 +581,7 @@ URL: https://www.aerchain.io/integrations.html
 Experience SpendOS → Talk to an architect →
 SpendOS Proposes Requisition PR 10023817 PO 4500211 Your ERP Validates, numbers, pays
 ## SpendOS is one layer above the systems you already run.
-Supplier data
-Tax
-Data platforms
-AI assistants
-Identity
-Market data
-Other suites
-SpendOS One layer, reads and writes
-Proposes PO draft
-PO 4500211
-Your ERP SAP, Oracle, Microsoft Dynamics
+SpendOS One layer, reads and writes Proposes PO draft PO 4500211 Your ERP SAP, Oracle, Microsoft Dynamics
 ERP SAP S/4HANA, ECC, Business One, Oracle, Microsoft Dynamics
 Supplier data Registries, tax, bank and sanctions checks
 Tax E-invoicing, sales tax and VAT where they apply
@@ -666,7 +658,6 @@ Gate 4 Scale
 ## One rollout passes through four gates.
 Each gate has exit criteria you agree up front.
 After Gate 4, a weekly value review raises autonomy category by category.
-Assess Design Build Scale
 Gate 1
 Assess
 Spend, policy and systems are read, and the value case is agreed.
@@ -681,16 +672,22 @@ Scale
 More businesses, categories and countries, wave by wave.
 ## Each of your roles has a counterpart on our side.
 About 14 people on our side across delivery, with a partner where you want one.
+The hours below are illustrative.
 Executive sponsor
 Works with our value owner at the monthly steering.
+Two hours a month at steering.
 Head of procurement
 Works with our engagement manager at the weekly program board.
+Half a day a week in design, then an hour a week.
 Finance
 Works with our procurement specialist on the value case and baselines.
+Agrees the baselines savings are counted against, at Gate 1.
 Category owners
 Work with our solution architect on channels and limits.
+Two design workshops each, then reviews of exceptions.
 IT and ERP lead
 Works with our integration consultant on adapters and testing.
+Access, a test system and sign-off.
 Champions
 Work with our change manager on adoption, every day.
 ## People learn SpendOS in their own work, not in a classroom.
@@ -704,19 +701,6 @@ Published on aerchain.io.
 4 weeks
 head start for champions before go-live
 Champions run the first orders with our change manager.
-## The rollout asks for a few people and a few hours.
-Time from your team peaks in design and tapers once the first business is live.
-The hours below are illustrative.
-Executive sponsor
-Two hours a month at steering.
-Head of procurement
-Half a day a week in design, then an hour a week.
-Category owners
-Two design workshops each, then reviews of exceptions.
-IT and ERP lead
-Access, a test system and sign-off.
-Finance
-Agrees the baselines savings are counted against, at Gate 1.
 ## Questions leaders ask about implementing SpendOS.
 How much of our time does it take?
 It peaks in design: a few workshops per category owner and half a day a week from the head of procurement. It drops once the first business is live.
@@ -736,6 +720,7 @@ This page compares five kinds of platform and says when SpendOS fits.
 Experience SpendOS → Read the four questions worth asking →
 ## Each kind of platform covers a different part of the work.
 This is our reading of the market. Your own evaluation may differ.
+A filled square means strong, a half-filled square means partial, and a hollow square means absent.
 Procurement software compared by stage, from request to invoice
 Platform
 Request
@@ -749,7 +734,7 @@ Point solutions
 Quick-start platforms
 Intake and orchestration
 SpendOS
-Filled: strong. Half: partial. Hollow: absent. SpendOS works alongside your ERP and suite for contracts, orders and invoices.
+SpendOS works alongside your ERP and suite for contracts, orders and invoices.
 ## What to weigh in an alternative to a legacy procurement suite.
 Most teams are not choosing between a suite and nothing. They are choosing what does the work.
 Intake and orchestration or a suite
@@ -810,7 +795,10 @@ E-auction
 Award
 ## All 60 agents are shown in the order they work.
 The orange square is the one that stops most often to ask a person: the Negotiator, at best and final.
-All 60 Acts within policy · 36 Prepares, you decide · 19 Watches and advises · 5
+All 60 36 act within policy 19 prepare, and you decide 5 watch and advise
+Freedom The agent acts within policy.
+Judgment The agent prepares, and you decide.
+The other five agents watch and advise.
 Request Intake agent Clarifier Enrichment Matcher Reranker Policy agent Rules judge Router Consolidator Budget agent Source RFx author Section writers Supplier finder Supplier chaser Quote reader Document reader Market price agent Should-cost agent Evaluate Compliance reviewer Profiler Questionnaire Terms extractor Bid normalizer Technical rec. Commercial rec. Negotiate Target setter Playbook Drafter Negotiator Summarizer Award Constraints Scenarios Verifier Recommender Decision gate Contract Contract reader Clause reviewer Contract analyst Obligation watcher Order and pay Order agent Delivery tracker Receipt agent Invoice matcher Fraud guard Payment planner Suppliers Onboarding agent Risk watcher Supplier support Performance agent Always on Aiera Spend analyst Insight agent Instruction compiler Voice and language Graph builder Entity resolver Classifier Quality guard Learner Search indexer
 ## Every agent follows the same four steps.
 The same loop runs for all 60, so every action can be traced.
@@ -831,10 +819,12 @@ Test
 Run on past data, scored.
 Shadow
 The agent runs beside people and changes nothing.
+Judgment
 Assist
 The agent prepares, and a person acts.
+Freedom
 Act
-Acts inside limits; people see all.
+The agent acts inside its limits, and people see everything.
 Monitor
 Accuracy watched; rollback in one click.
 ## Frontier models are used only where they earn their cost.
@@ -864,34 +854,34 @@ By voice, on mobile
 ## Ten agents share the intake stage, and each does one small job.
 Intake agent
 Reads requests in any channel and pulls out lines, quantities, sites and dates.
-Acts within policy
+Freedom
 Clarifier
 Asks the one missing question, in the requester's own channel.
-Acts within policy
+Freedom
 Enrichment agent
 Adds cost center, category and spec from the Knowledge Hub.
-Acts within policy
+Freedom
 Matcher
 Finds the catalog item, contract or framework that fits.
-Acts within policy
+Freedom
 Reranker
 Orders the matches by price, delivery and policy fit.
-Acts within policy
+Freedom
 Policy agent
 Applies your buying policy to every line.
-Acts within policy
+Freedom
 Rules judge
 Checks approval limits and the person's permissions.
-Acts within policy
+Freedom
 Router
 Sends each line to catalog, contract, autonomous or strategic.
-Acts within policy
+Freedom
 Consolidator
 Pools the same need across plants and requesters.
-Prepares, you decide
+Judgment
 Budget agent
 Checks budget left before anything is ordered.
-Acts within policy
+Freedom
 ## One sentence about gearbox parts becomes structured lines and orders.
 A maintenance engineer asks for parts for line 3.
 “Bearings, a seal kit and a coupling for line 3. This week.”
@@ -903,16 +893,16 @@ PO 4500233 Purchase order Bearings, 6205 2 $46 Seal kit 1 $118 Rate contract RC-
 Buyer: pool it, or buy now?
 RFQ-3312 Pooled Coupling 3 plants
 Illustration, with sample data.
-07:41 · Intake agent
-### One sentence becomes three order lines.
-07:41 · Matcher
-### Two lines match a rate contract.
-07:42 · Consolidator
-### The coupling is pooled across plants.
-07:42 · You
+07:41
+### The intake agent turns one sentence into three order lines.
+07:41
+### The matcher matches two lines to a rate contract.
+07:42
+### The consolidator pools the coupling across plants.
+07:42
 ### The buyer confirms the pooled order.
-07:50 · Router
-### The orders are placed in your ERP.
+07:50
+### The router places the orders in your ERP.
 ## This is where the agents stop and ask a person.
 Intake asks a person when a line is above your touchless limit, off policy, or when pooling would delay a need.
 How autonomy is earned →
@@ -948,42 +938,42 @@ RFQ-3312 Request for quotation Flexible couplings, 3 plants Should-cost $137 a u
 ## Eight agents share the sourcing stage, and each does one small job.
 RFx author
 Drafts the RFx from the request and your templates.
-Prepares, you decide
+Judgment
 Section writers
 Write the technical and commercial sections.
-Prepares, you decide
+Judgment
 Supplier finder
 Finds qualified suppliers, including new ones.
-Prepares, you decide
+Judgment
 Supplier chaser
 Follows up until every supplier replies.
-Acts within policy
+Freedom
 Quote reader
 Reads quotes in PDF, Excel or email.
-Acts within policy
+Freedom
 Document reader
 Reads specs, drawings and certificates.
-Acts within policy
+Freedom
 Market price agent
 Reads the indices you choose.
 Watches and advises
 Should-cost agent
 Builds what the item should cost.
-Prepares, you decide
+Judgment
 ## One pooled RFQ is drafted, sent and chased.
 A request for couplings becomes one RFQ for three plants.
 RFQ-3312 RFQ Flexible couplings, 3 plants Buyer releases Supplier A $141 Supplier B $146 Supplier C $139 Supplier D $152 Supplier E $144 Supplier F $138 Supplier G $149 Supplier H No reply
 Illustration, with sample data.
-Day 1 · 09:00 · RFx author
-### The RFQ is drafted from the request.
-Day 1 · 09:20 · You
+Day 1
+### The RFx author drafts the RFQ from the request.
+Day 1
 ### The buyer reviews and releases it.
-Day 1 · 09:21 · Supplier finder
-### Three new suppliers are invited.
-Day 3 · Supplier chaser
-### Two late replies are chased.
-Day 5 · Quote reader
-### All seven quotes are read and compared.
+Day 1
+### The supplier finder invites three new suppliers.
+Day 3
+### The supplier chaser chases two late replies.
+Day 5
+### The quote reader reads and compares all seven quotes.
 ## This is where the agents stop and ask a person.
 Sourcing agents prepare everything, and a buyer releases the event.
 How autonomy is earned →
@@ -1021,25 +1011,25 @@ Bidder C Page 87 14.2 On-site testing is excluded. Bid $375K With testing $425K
 ## Seven agents share the bid analysis stage, and each does one small job.
 Compliance reviewer
 Checks each bid against the mandatory terms.
-Acts within policy
+Freedom
 Supplier profiler
 Adds risk, performance and capacity.
-Prepares, you decide
+Judgment
 Questionnaire scorer
 Scores technical answers against your rubric.
-Prepares, you decide
+Judgment
 Terms extractor
 Pulls payment, delivery and warranty terms.
-Acts within policy
+Freedom
 Bid normalizer
 Puts every bid in one unit, currency and basis.
-Acts within policy
+Freedom
 Technical recommender
 Ranks bids on the technical case.
-Prepares, you decide
+Judgment
 Commercial recommender
 Ranks bids on landed cost and terms.
-Prepares, you decide
+Judgment
 ## One capex tender is read line by line.
 A transformer package for a substation. One bid hides an exclusion.
 A PDF B XLS C PDF D Email E PDF, EUR
@@ -1050,16 +1040,16 @@ C $425K Testing excluded, page 87
 D $431K
 E $446K
 Illustration, with sample data.
-Hour 0 · Terms extractor
-### All five bids are read line by line.
-Hour 1 · Bid normalizer
-### All five bids are put on one basis.
-Hour 1 · Compliance reviewer
-### One exclusion is found in the small print.
-Hour 2 · You
+Hour 0
+### The terms extractor reads all five bids line by line.
+Hour 1
+### The bid normalizer puts all five bids on one basis.
+Hour 1
+### The compliance reviewer finds one exclusion in the small print.
+Hour 2
 ### The evaluation committee reviews the scores.
-Day 2 · Commercial recommender
-### Two suppliers make the shortlist.
+Day 2
+### The commercial recommender recommends two suppliers for the shortlist.
 ## This is where the agents stop and ask a person.
 How autonomy is earned →
 Lowest bid excludes testing.
@@ -1095,19 +1085,19 @@ NEG-74 Limits, set before round one Packaging film, 120 t Walk-away $1.88 Target
 ## Five agents share the negotiation stage, and each does one small job.
 Target setter
 Sets target and walk-away from should-cost and market.
-Prepares, you decide
+Judgment
 Playbook strategist
 Chooses the levers for this supplier.
-Prepares, you decide
+Judgment
 Message drafter
 Writes each round in the supplier's language.
-Prepares, you decide
+Judgment
 Negotiator
 Runs the rounds inside your limits.
-Acts within policy
+Freedom
 Round summarizer
 Writes back what changed and why.
-Acts within policy
+Freedom
 ## One packaging film negotiation runs two rounds and a best and final offer.
 The agent knows the target and the walk-away. The suppliers do not.
 Walk-away · $1.88
@@ -1124,16 +1114,16 @@ Benchmark
 Best and final
 Buyer closes
 Illustration, with sample data.
-Start · Target setter
-### The target is set from should-cost.
-Round one · Negotiator
-### The discovery round opens the conversation.
-Round two · Negotiator
-### The benchmark round compares the quote with the market.
-Best and final · You
+Start
+### The target setter sets the target from should-cost.
+Round one
+### The negotiator opens the conversation with a discovery round.
+Round two
+### The negotiator compares the quote with the market in the benchmark round.
+Best and final
 ### The best and final offer comes in above target, so the agent hands over to a buyer.
-Close · Round summarizer
-### The outcome is written back to the record.
+Close
+### The round summarizer writes the outcome back to the record.
 ## This is where the agents stop and ask a person.
 The agent hands over to a buyer when the price is above the target, or when a supplier asks for a person.
 How autonomy is earned →
@@ -1174,32 +1164,32 @@ AUC-2208 · Lot 1 Steel plate Bids 9
 ## Five agents share the e-auction stage, and each does one small job.
 Auction designer
 Sets lots, start prices, decrements and extensions.
-Prepares, you decide
+Judgment
 Bidder onboarding
 Invites and briefs suppliers, checks readiness.
-Acts within policy
+Freedom
 Auction monitor
 Runs the room and the auto-extensions.
-Acts within policy
+Freedom
 Collusion check
 Reads bidding patterns for signs of coordination.
 Watches and advises
 Award agents
 Hand the result to the award stage.
-Prepares, you decide
+Judgment
 ## One $150M auction runs across six lots.
 An industrial conglomerate runs a multi-lot reverse auction.
 Lot 1 Lot 2 Lot 3 Lot 4 Two bidders in lockstep · held Lot 5 Lot 6 0:00 1:00 2:00 2:40 2h 40m 14 extensions
 Illustration, with sample data.
-Week 1 · Auction designer
-### Lots and rules are set from should-cost.
-Week 2 · Bidder onboarding
-### Eleven bidders are briefed and ready.
-Week 3 · Auction monitor
-### The auction runs with 14 extensions.
-Week 3 · Collusion check
-### One bidding pattern is flagged for review.
-Week 3 · You
+Week 1
+### The auction designer sets the lots and rules from should-cost.
+Week 2
+### The bidder onboarding agent briefs eleven bidders and gets them ready.
+Week 3
+### The auction monitor runs the auction through 14 extensions.
+Week 3
+### The collusion check flags one bidding pattern for review.
+Week 3
 ### The committee reviews lot 4.
 ## This is where the agents stop and ask a person.
 The auction runs on its own once a person opens it.
@@ -1241,33 +1231,33 @@ AWD-0412 Award note Flexible couplings, 3 plants A 60% C 40% Landed cost Lowest 
 ## Five agents share the award stage, and each does one small job.
 Constraint checker
 Applies capacity, risk and policy limits.
-Acts within policy
+Freedom
 Scenario builder
 Builds split scenarios with an exact solver.
-Prepares, you decide
+Judgment
 Scenario verifier
 Re-checks each scenario independently.
-Acts within policy
+Freedom
 Award recommender
 Recommends one scenario, with reasons.
-Prepares, you decide
+Judgment
 Decision gate
 Sends the award to the person your policy names.
-Acts within policy
+Freedom
 ## One split award is modeled, checked and signed.
 An RFQ for couplings ends in a split between two suppliers.
 A 100% Over the 70% cap Breaks a rule A 70 · C 30 $150,700 Rechecked A 60 · C 40 $148,200 Rechecked A 50 · B 50 $153,900 Rechecked AWD-0412 Award note A 60% C 40% Category owner signs PO · A PO · C
 Illustration, with sample data.
-Hour 0 · Constraint checker
-### The agents apply your award rules first.
-Hour 0 · Scenario builder
-### Four award scenarios are built and costed.
-Hour 0 · Scenario verifier
-### A second agent checks every scenario independently.
-Hour 1 · You
+Hour 0
+### The constraint checker applies your award rules first.
+Hour 0
+### The scenario builder builds and costs four award scenarios.
+Hour 0
+### The scenario verifier checks every scenario independently.
+Hour 1
 ### The category owner signs the award.
-Hour 1 · Decision gate
-### Purchase orders follow the signature.
+Hour 1
+### The decision gate sends the purchase orders once the award is signed.
 ## This is where the agents stop and ask a person.
 How autonomy is earned →
 Split 60 / 40 between A and C.
@@ -1390,6 +1380,7 @@ A data lake stores rows. The Knowledge Hub answers questions, such as who suppli
 Question CRT-220 Who supplies this carton? Item Carton CRT-220 Supplier Supplier A Contract Rate contract, to March 31 Price $14.20 Last order 4500182
 ## Spend analytics come from the same Knowledge Hub the agents use.
 Spend is classified as it happens, so analysts and agents read the same checked numbers.
+Foresight
 Foresight, which scans the Knowledge Hub for renegotiation and consolidation opportunities, is rolling out to customers.
 One month of buys, by category Sample month
 MRO 420 buys
@@ -1417,6 +1408,7 @@ URL: https://www.aerchain.io/lab.html
 # Watch SpendOS agents work through a request, one narrated step at a time.
 Five short walkthroughs on sample data. Nothing here is live, and nothing you do is sent.
 Start with a request → Experience SpendOS →
+Freedom
 ## One sentence becomes a purchase order.
 An office admin asks for 40 laptops in Teams. Five agents take it from there.
 “40 laptops for the Chicago office by January 15.”
@@ -1433,6 +1425,7 @@ The policy agent checks the IT budget. The order fits, but it is above the $30K 
 The category owner approves in one tap, with the contract and price history on the card.
 The order agent writes the order to SAP, which runs its own checks and returns PO 4500211.
 A person decides at step four, because the order is above the touchless limit.
+Freedom
 ## A written policy becomes routing rules.
 Buying policy PDF
 Routing rules 5 categories Agents place buys up to $10K Contract buys up to $20K Anything above a person
@@ -1448,6 +1441,7 @@ Each clause becomes a rule. Agents may place buys up to $10K, and contract buys 
 A sample month of 1,100 buys across five categories is routed. Agents finish 969 of them.
 The other 131 reach a buyer, with quotes compared and the policy check already done.
 A person decides on every buy above the limit your policy sets.
+Judgment
 ## Five bids in three formats become one comparison.
 A substation needs two power transformers. One bid hides an exclusion.
 A PDF B XLS C PDF D Email E PDF, EUR
@@ -1463,6 +1457,7 @@ The bid normalizer puts every bid on one basis: US dollars, delivered and instal
 The compliance reviewer finds that bidder C excludes on-site testing, worth about $50K.
 With testing added, C drops from lowest to third. The committee shortlists A and B.
 A person decides: the evaluation committee sees every score with its reason and sets the shortlist.
+Judgment
 ## A negotiation runs four rounds, and a buyer makes the final call.
 Packaging film from two suppliers. The agent knows the target and the walk-away; the suppliers do not.
 Walk-away · $1.88
@@ -1484,6 +1479,7 @@ In the benchmark round it shows the resin index move. A comes down to $1.91, B t
 A's best and final is $1.89, above target. The agent stops and hands over to a buyer, with its reasoning.
 The buyer closes at $1.86. The outcome is written back for the next film negotiation.
 A person decides whenever the best offer is above the target the buyer approved.
+Judgment
 ## An award is modeled, checked and signed.
 Flexible couplings for three plants end in a split between two suppliers.
 A 100% Over the 70% cap Breaks a rule A 70 · C 30 $150,700 Rechecked A 60 · C 40 $148,200 Rechecked A 50 · B 50 $153,900 Rechecked AWD-0412 Award note A 60% C 40% Category owner signs PO · A PO · C
@@ -1744,29 +1740,30 @@ Asia Gulf Europe US
 The chart shows a typical year for the sector in Asia , not your own calendar.
 ## You buy in three different ways, and SpendOS works each one differently.
 ### Strategic sourcing: your category leads decide.
-Watch the market
-Model should-cost
-Prepare options
-Decide
-Order and track
-In consumer goods: Wheat and flour, Edible oils, Sugar, Cocoa and dairy, Co-packing
+Agents: Watch the market
+Agents: Model should-cost
+Agents: Prepare options
+Your team: Decide
+Agents: Order and track
+In consumer goods this covers wheat and flour, edible oils, sugar, cocoa and dairy, and co-packing.
 Prices follow the market. Buys are timed, not rushed. Rebates are claimed.
 ### Tactical sourcing: agents run the RFQ, your buyer awards.
-Read the spec
-Run the RFQ
-Level the bids
-Award
-Order and track
-In consumer goods: Trays, Wrapper film, Shipper cartons, Labels
+Agents: Read the spec
+Agents: Run the RFQ
+Agents: Level the bids
+Your team: Award
+Agents: Order and track
+In consumer goods this covers trays, wrapper film, shipper cartons, and labels.
 Every buy is competed. Specs stay clean. One price for every site.
 ### Indirect buying: agents run it inside your limits.
-Take the request
-Match the contract
-Check the policy
-Order
-Exceptions only
-In consumer goods: Plant spares, Energy, Shelf displays, Freight, Services
+Agents: Take the request
+Agents: Match the contract
+Agents: Check the policy
+Agents: Order
+Your team: Exceptions only
+In consumer goods this covers plant spares, energy, shelf displays, freight, and services.
 Policy is followed. Every bill is checked. Spot buys are rare.
+Agents do it Your team decides
 See all three ways of buying in one pack of biscuits →
 ## A global food and beverage group runs its sourcing on SpendOS.
 €606 M
@@ -2322,7 +2319,8 @@ URL: https://www.aerchain.io/trust.html
 # Your data stays inside. Your bill stays in sight.
 SpendOS keeps every customer inside one private boundary, meters every AI call, and leaves every decision that matters with your people.
 Request the security pack → See what a model sees →
-SOC 2 Type II ISO 27001 GDPR India DPDP Annual VAPT CERT-In Independent auditors check us every year. Your data, documents and backups stay in your region.
+We hold SOC 2 Type II and ISO 27001 certification, run a penetration test every year, follow GDPR and India’s DPDP data protection law, and report incidents to CERT-In.
+Independent auditors check us every year. Your data, documents and backups stay in your region.
 ## A model only ever sees fragments.
 Your full data stays inside your tenant.
 The whole record stays here. Three-way match, policy checks and open-weight models work on it without it leaving.
@@ -2333,7 +2331,7 @@ Passwords, tokens and sessions
 Approval decisions and workflow state
 Bulk master data
 Another customer's data, ever
-Inside your tenant SUP-1180 · Quotation
+Inside your tenant
 Supplier
 Meridian Packaging Inc. [SUPPLIER_A]
 Contact
@@ -2348,8 +2346,8 @@ Unit price
 $14.62
 Terms
 45 days, delivery by Jan 15
-Gateway · nothing sent 0 fragments
-External model Nothing has left your tenant. [SUPPLIER_A] quotes CRT-220, 5-ply, 15,000 units Unit price $14.62; payment in 45 days Score against spec v3 and the last three buys Fragments only No training
+[SUPPLIER_A] quotes CRT-220, 5-ply, 15,000 units Unit price $14.62; payment in 45 days Score against spec v3 and the last three buys
+Nothing has left your tenant.
 ## Every customer is kept apart, five layers deep.
 We test all five layers on every release.
 1 Network 2 Identity 3 Application 4 Database 5 Storage Your data
@@ -2378,25 +2376,19 @@ Autonomy is earned on evidence, and you can pull it back at any time.
 Suggest Prepare Act with approval Act alone
 ## Six guardrails run on every AI call.
 They run whatever the model and whatever the category.
-AI call Audit log · sample
+AI call Sample audit log
 ### What a model can see.
-09:02:11.04
 A model only ever receives fragments.
 Never a full record.
-09:02:11.09
 Documents are treated as data, never as instructions.
 Hidden instructions in a file are ignored.
-09:02:11.12
 Every answer is grounded in your records.
 No source, no claim. Every recommendation lists its facts.
 ### What an agent can do.
-09:02:11.31
 Agents are denied by default.
 Agents use only allowed tools, as the signed-in user.
-09:02:11.33
 Every output is checked before it is used.
 Against its schema and your rules.
-09:02:11.35
 Confidence decides whether a person checks it.
 Medium confidence goes to a person; low is asked again.
 ## Our commitments to you are in writing.
@@ -2504,7 +2496,7 @@ Sourcing event
 RFQ-2291 Tail spend event
 Corrugated cartons, three plants
 Suppliers invited 6
-Award, above the buyer’s limit
+This award is above the buyer’s limit.
 Illustration with sample data.
 ## Here is what changed, with each figure and its baseline.
 €606 M spend under management Across 76 plants and 6 regions. +35 % Month before go-live Month six sourcing events per buyer €18 M additional savings On tail spend, against an agreed baseline.
@@ -2519,12 +2511,13 @@ Contract
 Purchase order
 Receipt
 Invoice
-Routine work, with Freedom
+Freedom
 Routine plant buying moved to catalogs and contracts, and agents place the orders.
-Big decisions, with Judgment
+Judgment
 Buyers ran 35% more events each, prepared by agents.
-Planning, with Foresight
+Foresight
 3.4% of spend was flagged for review before it became a leak.
+Foresight is rolling out to customers now.
 ## The baseline finance agreed.
 Savings are counted against a baseline finance agreed for each category: last price paid, a benchmark or should-cost.
 ## Could this work for you?
@@ -2541,7 +2534,7 @@ Conglomerates and infrastructure, with more than 15,600 sourcing events on one f
 Experience SpendOS → See where your industry leaks →
 PR 1000482 SAP requisition
 Transformer spares, one site
-Buyer signs
+The buyer signs.
 PO 4500918 Purchase order Transformer spares 1 lot Written back to SAP
 Illustration with sample data.
 ## Here is what changed, with each figure and its baseline.
@@ -2557,9 +2550,9 @@ Contract
 Purchase order
 Receipt
 Invoice
-Routine work, with Freedom
+Freedom
 Requisitions arrive from SAP and are structured on arrival.
-Big decisions, with Judgment
+Judgment
 Every sourcing event runs in one flow, with evaluation and award on record.
 ## Could this work for you?
 We will show the same flow on your spend, with your baselines.
@@ -2597,9 +2590,9 @@ Contract
 Purchase order
 Receipt
 Invoice
-Routine work, with Freedom
+Freedom
 Invoices are read on arrival and matched to the PO and receipt.
-Big decisions, with Judgment
+Judgment
 Only mismatches reach a person, with the evidence.
 “Aerchain revolutionized our invoice processing, cutting time from days to minutes.”
 Ronan Gaeti Sr. Global Director, AB InBev
@@ -2632,9 +2625,9 @@ Contract
 Purchase order
 Receipt
 Invoice
-Routine work, with Freedom
+Freedom
 Guided buying, AI intake, catalogs, approvals and punch-out all run on SpendOS.
-Big decisions, with Judgment
+Judgment
 Approvals are routed by policy, with the evidence on the card.
 ## Could this work for you?
 We will show the same flow on your spend, with your baselines.
@@ -2666,9 +2659,9 @@ Contract
 Purchase order
 Receipt
 Invoice
-Routine work, with Freedom
+Freedom
 Agents set up each auction from its sourcing event.
-Big decisions, with Judgment
+Judgment
 Bidders are briefed and supported, so more of them bid.
 “Aerchain dramatically increased our auction efficiency, with 87% vendor participation.”
 Ayanish Sen Head of Purchase, Manjushree
@@ -2700,9 +2693,9 @@ Contract
 Purchase order
 Receipt
 Invoice
-Routine work, with Freedom
+Freedom
 Requests become POs without requesters filling in forms.
-Big decisions, with Judgment
+Judgment
 Approvals are routed by policy.
 “Aerchain revolutionized our P2P operations at Cars24, increasing procurement efficiency multi-fold.”
 Anupam Iyer Supply Chain Director, Cars24

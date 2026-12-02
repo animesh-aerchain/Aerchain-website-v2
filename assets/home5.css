@@ -139,5 +139,9 @@ main .chg .chg-r{ display:grid; }
   .chg .chg-l{ grid-column:1 / span 4; }
   .chg .chg-r{ grid-column:5 / span 8; }
   .chg .chg-i button{ position:relative; grid-template-columns:12px minmax(0,1fr); padding-top:56px; }
-  .chg .chg-i .kw{ position:absolute; top:22px; left:28px; }
+  .chg .chg-i .ax-tag{ position:absolute; top:22px; left:28px; }
 }
+
+/* visual clarity (2 Dec, C5, C16): on phones the record card moves in from the right edge, so the replay control in the stage's
+   top-right corner never covers its status (Home #chg and the SpendOS scenes share these parts) */
+@media (max-width:700px){ .mg-rec{ right:40px; } }

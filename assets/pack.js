@@ -364,7 +364,7 @@
     var axis = function (y) { var x0 = box[0] - 50, x1 = box[2] + 50; return '<line x1="' + x0 + '" y1="' + (y + SLOPE * x0) + '" x2="' + x1 + '" y2="' + (y + SLOPE * x1) + '" stroke="#AFADA7" stroke-width="1" stroke-dasharray="14 4 2 4" vector-effect="non-scaling-stroke"/>'; };
     var labels = parts.map(function (q, i) {
       var t = lab[i], p = q.p, r = +P(10.5), cy = t.end + (t.below ? r : -r), L = LANES[p.lane];
-      var balloon = function (x) { return '<circle class="balloon" cx="' + x + '" cy="' + cy + '" r="' + r + '"/><text class="num" style="font-size:' + P(11.5) + 'px" x="' + x + '" y="' + (cy + +P(4)) + '" text-anchor="middle">' + (i + 1) + '</text>'; };
+      var balloon = function (x) { return '<circle class="balloon" cx="' + x + '" cy="' + cy + '" r="' + r + '"/><text class="num" style="font-size:' + P(12) + 'px" x="' + x + '" y="' + (cy + +P(4)) + '" text-anchor="middle">' + (i + 1) + '</text>'; };
       var nameW = p.label.length * 7.6 + 30;
       var body = phone ? balloon(t.cx) : '<g transform="translate(' + (-P(nameW / 2 - 10.5)) + ' 0)">' + balloon(t.cx) + '</g>' +
         '<text class="n" style="font-size:' + P(14.5) + 'px" x="' + (t.cx + +P(12)) + '" y="' + (cy + +P(5)) + '" text-anchor="middle">' + esc(p.label) + '</text>';
@@ -422,10 +422,12 @@
   /* ---------- the console ---------- */
   var LSUM = { s: 0, t: 0, i: 0 }; PARTS.forEach(function (p) { LSUM[p.lane] += p.share; });
   function consoleView() {
-    $('#pk-lanes').innerHTML = ['s', 't', 'i'].map(function (l) {
-      return '<div class="pk-lane' + (S.lane === l ? ' on' : '') + '" data-l="' + l + '"><button type="button" class="pk-lh" data-lane="' + l + '" aria-pressed="' + (S.lane === l) + '"><span>' + LANES[l].name + '</span><b>' + LSUM[l] + '%</b></button><div class="pk-chips">' +
-        PARTS.map(function (p, i) { return p.lane !== l ? '' : '<button type="button" data-part="' + p.id + '" aria-pressed="' + (S.sel === p.id) + '"><i>' + (i + 1) + '</i>' + esc(p.label) + '</button>'; }).join('') + '</div></div>';
-    }).join('');
+    /* visual clarity (2 Dec), I13: the three ways of buying as names with their share; only the picked way lists its parts */
+    var cur = S.lane || PARTS.find(function (x) { return x.id === S.sel; }).lane;
+    $('#pk-lanes').innerHTML = '<div class="pk-ways">' + ['s', 't', 'i'].map(function (l) {
+      return '<button type="button" class="pk-lh' + (cur === l ? ' on' : '') + '" data-lane="' + l + '" aria-pressed="' + (cur === l) + '"><b>' + LANES[l].name + '</b>, ' + LSUM[l] + '% of the pack’s cost</button>';
+    }).join('') + '</div><div class="pk-chips" role="group" aria-label="' + LANES[cur].name + ': its parts">' +
+      PARTS.map(function (p, i) { return p.lane !== cur ? '' : '<button type="button" data-part="' + p.id + '" aria-pressed="' + (S.sel === p.id) + '"><i>' + (i + 1) + '</i>' + esc(p.label) + '</button>'; }).join('') + '</div>';
     var p = PARTS.find(function (x) { return x.id === S.sel; }), L = LANES[p.lane], n = ORDER.indexOf(p.id) + 1, st = STORY[p.id];
     $('#pk-body').innerHTML =
       '<div class="pk-head"><span class="pk-n">' + n + '</span><b class="pk-name">' + esc(p.name) + '</b><span class="pk-tag t-' + p.lane + '">' + L.name + '</span></div>' +
@@ -433,10 +435,16 @@
       '<div class="pk-story"><div class="pk-tale"><p>' + esc(st.s) + '</p><p class="pk-pain">' + esc(st.pain) + '</p></div>' +
       '<div class="pk-solve"><div class="pk-flow" data-step="0" role="img" aria-label="How SpendOS handles it: ' + esc(st.f.map(function (x) { return (x[0] ? x[0] + ', ' : '') + x[1]; }).join('; ')) + '">' +
         '<span class="pk-rail" aria-hidden="true"><i></i></span>' +
-        st.f.map(function (x, i) { var last = i === st.f.length - 1; return '<div class="pk-fs' + (last ? ' last' + (x[2] ? ' done' : '') : '') + '" style="--i:' + i + '"><span class="nd"></span>' + (x[0] ? '<span class="tg">' + esc(x[0]) + '</span>' : '') + '<span class="tx">' + esc(x[1]) + '</span></div>'; }).join('') +
+        st.f.map(function (x, i) { var last = i === st.f.length - 1, who = i === 0 ? '' : last && /^Your /.test(x[0]) ? 'p' : 'a';
+          return '<div class="pk-fs' + (last ? ' last' + (x[2] ? ' done' : '') : '') + '" style="--i:' + i + '"><span class="nd' + (who ? ' nd-' + who : '') + '">' + (who ? WHO[who] : '') + '</span>' + (x[0] ? '<span class="tg">' + esc(x[0]) + '</span>' : '') + '<span class="tx">' + esc(x[1]) + '</span></div>'; }).join('') +
       '</div></div></div>';
     play();
   }
+
+  var WHO = {
+    a: '<svg class="ax-ico" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M1.5 1.5h13v13h-13zM3 3v10h10V3zM6 6h4v4H6z"/></svg>',
+    p: '<svg class="ax-ico" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><circle fill="currentColor" cx="8" cy="4.75" r="3"/><path fill="currentColor" d="M2 15v-1.5a6 4.75 0 0 1 12 0V15z"/></svg>'
+  };
 
   /* the SpendOS flow plays step by step once per part selected, then rests with all four steps lit (launch C17) */
   var flowT = null, RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -487,5 +495,8 @@
   var started = false;
   function start() { if (started) return; started = true; setTimeout(function () { move(1, 2200); }, 350); }
   if ('IntersectionObserver' in window) new IntersectionObserver(function (en) { if (en[0].isIntersecting) start(); }, { threshold: .3 }).observe(svg); else start();
+  /* visual clarity (2 Dec), I12 */
+  var stg = $('.pk-stage', root);
+  if (stg && window.AER && AER.replay && AER.replay(stg, function () { started = true; cancelAnimationFrame(anim); pose(0); move(1, 2200); }, { pos: 'bl' })) stg.classList.add('pk-has-rp');
   setTimeout(start, 4000);
 })();

@@ -71,6 +71,11 @@
   }
 
   draw();
+  /* visual clarity (2 Dec, C7): replay draws the thread again from its start; bottom-left, clear of the six agents */
+  if (!RM && window.AER && AER.replay) AER.replay(wrap, function () {
+    played = false; svg.classList.remove('on', 'still'); draw();
+    requestAnimationFrame(function () { requestAnimationFrame(play); });
+  }, { dark: true, pos: 'bl' });
   if (!played && 'IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (e) { if (e.isIntersecting) { io.disconnect(); requestAnimationFrame(play); } });

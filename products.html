@@ -27,6 +27,8 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="assets/aiera-widget.css">
+<link rel="stylesheet" href="assets/parts.css">
+<script src="assets/parts.js"></script>
 <script src="assets/site-config.js"></script>
 <script src="assets/aiera-widget.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.aerchain.io/#organization","name":"Aerchain","url":"https://www.aerchain.io/","logo":{"@type":"ImageObject","url":"https://www.aerchain.io/assets/og/aerchain-logo.png","width":512,"height":512},"slogan":"Autonomous when it can be. Human where it should be.","foundingDate":"2019","founder":[{"@type":"Person","name":"Harsha Kadimisetty","jobTitle":"Co-founder and CEO"},{"@type":"Person","name":"Himavanth Jasti","jobTitle":"Co-founder and CTO"}],"address":{"@type":"PostalAddress","streetAddress":"Ground Floor, South Tower, Vaishnavi Tech Park, Sarjapur Main Road","addressLocality":"Bengaluru","postalCode":"560103","addressCountry":"IN"},"contactPoint":[{"@type":"ContactPoint","contactType":"sales","email":"sales@aerchain.io"},{"@type":"ContactPoint","contactType":"security","email":"security@aerchain.io"}]},{"@type":"WebSite","@id":"https://www.aerchain.io/#website","url":"https://www.aerchain.io/","name":"Aerchain","publisher":{"@id":"https://www.aerchain.io/#organization"},"inLanguage":"en-US"},{"@type":"WebPage","@id":"https://www.aerchain.io/products.html#webpage","url":"https://www.aerchain.io/products.html","name":"Source-to-Pay Software Run by AI Agents","description":"SpendOS covers source-to-pay: guided buying, e-sourcing, negotiation, should-cost, contracts and invoice matching, with AI agents working on one knowledge base.","isPartOf":{"@id":"https://www.aerchain.io/#website"},"inLanguage":"en-US","primaryImageOfPage":{"@type":"ImageObject","url":"https://www.aerchain.io/assets/og/products.jpg","width":1200,"height":630},"breadcrumb":{"@id":"https://www.aerchain.io/products.html#breadcrumb"},"about":{"@id":"https://www.aerchain.io/#spendos"},"mainEntity":{"@id":"https://www.aerchain.io/products.html#list"}},{"@type":"BreadcrumbList","@id":"https://www.aerchain.io/products.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.aerchain.io/"},{"@type":"ListItem","position":2,"name":"Products","item":"https://www.aerchain.io/products.html"}]},{"@type":"SoftwareApplication","@id":"https://www.aerchain.io/#spendos","name":"SpendOS","url":"https://www.aerchain.io/spendos.html","applicationCategory":"BusinessApplication","applicationSubCategory":"Procurement software","operatingSystem":"Web","featureList":["Guided buying","Sourcing","Negotiation","Should-cost","Suppliers and contracts"],"publisher":{"@id":"https://www.aerchain.io/#organization"}},{"@type":"ItemList","@id":"https://www.aerchain.io/products.html#list","name":"The five SpendOS products","numberOfItems":5,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"SoftwareApplication","name":"Guided buying","url":"https://www.aerchain.io/buying.html"}},{"@type":"ListItem","position":2,"item":{"@type":"SoftwareApplication","name":"Sourcing","url":"https://www.aerchain.io/sourcing.html"}},{"@type":"ListItem","position":3,"item":{"@type":"SoftwareApplication","name":"Negotiation","url":"https://www.aerchain.io/negotiation.html"}},{"@type":"ListItem","position":4,"item":{"@type":"SoftwareApplication","name":"Should-cost","url":"https://www.aerchain.io/should-cost.html"}},{"@type":"ListItem","position":5,"item":{"@type":"SoftwareApplication","name":"Suppliers and contracts","url":"https://www.aerchain.io/suppliers.html"}}]}]}</script>
@@ -148,6 +150,8 @@ a:hover .ar{transform:translateX(3px)}
   box-shadow:inset 1px 1px 0 rgba(255,255,255,.3),inset -1px -1px 0 rgba(0,0,0,.25)}
 .sp.on .sp-body{animation:rise .8s var(--ease) .15s both}
 .sp-body .micro{color:var(--s400)}
+.sp-body .ax-tag{justify-self:start}
+#cy .cy-hd{padding-right:44px}
 .sp-how{color:var(--s200);font-size:15.5px;line-height:1.55;text-wrap:pretty}
 .art{display:grid;gap:6px;padding:14px 16px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.04)}
 .art .r1{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
@@ -442,7 +446,7 @@ a:hover .ar{transform:translateX(3px)}
 .mode-h .micro{color:var(--s800);display:flex;gap:8px;align-items:center}
 .mode-h .micro::before{content:"";width:8px;height:8px;border:1px solid currentColor}
 .mode-h b{font-weight:500;font-size:26px;line-height:1.2;letter-spacing:-.01em}
-.mode-h p{color:var(--s800);font-size:15px;line-height:1.45;max-width:38ch;min-height:44px}
+.mode-h p{color:var(--s800);font-size:15px;line-height:1.45;max-width:38ch;min-height:66px}
 .mode-p{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;align-items:stretch}
 .pb2{display:grid;grid-template-columns:28px 1fr;gap:4px 12px;align-items:center;align-content:center;text-align:left;padding:14px 14px;background:rgba(255,255,255,.55);border:0;cursor:pointer;color:var(--s1500);box-shadow:inset 1px 1px 0 rgba(255,255,255,.7);transition:background .3s var(--ease),color .3s var(--ease);--c:14px;clip-path:polygon(0 0,100% 0,100% calc(100% - var(--c)),calc(100% - var(--c)) 100%,0 100%)}
 .pb2 svg{width:26px;height:26px;stroke:currentColor;grid-row:1 / span 2}
@@ -560,7 +564,7 @@ a:hover .ar{transform:translateX(3px)}
   <div class="r"><div class="cy-wrap"><figure class="cy cham" id="cy">
     <div class="cy-hd micro"><span>One price, followed from source to pay</span></div>
     <svg id="cySvg" viewBox="0 0 640 600" role="img" aria-label="The source-to-pay cycle: sourcing, negotiation, contract, buying and invoice check, all connected to the Knowledge Hub in the center. Strategic spend runs on its own track across sourcing, negotiation and contract."></svg>
-    <figcaption class="cy-rd" aria-live="polite"><span class="micro" id="cyStep"></span><p id="cyTxt"></p><span class="cy-you" id="cyYou"><svg viewBox="-24 -24 48 48" aria-hidden="true"><circle cx="0" cy="-9" r="8"/><path d="M-15,20 v-5 a15,12 0 0 1 30,0 v5 z"/></svg><span></span></span></figcaption>
+    <figcaption class="cy-rd" aria-live="polite"><span class="micro" id="cyStep"></span><p id="cyTxt"></p><span class="cy-you" id="cyYou"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="4.75" r="3"/><path d="M2 15v-1.5a6 4.75 0 0 1 12 0V15z"/></svg><span></span></span></figcaption>
   </figure></div></div>
 </div></div>
 </section>
@@ -627,9 +631,9 @@ a:hover .ar{transform:translateX(3px)}
       </div>
     </div>
     <div class="stg-r">
-      <div class="col"><h3 class="micro">Agents prepare the event.</h3>
+      <div class="col"><h3 class="micro ax-ico-a">Agents prepare the event.</h3>
         <ul><li>Level every bid onto the same basis, line by line</li><li>Build a should-cost for each major line</li><li>Model award scenarios across 60+ constraints</li><li>Flag legal and compliance risk before you sign</li></ul></div>
-      <div class="col you"><h3 class="micro">Your team decides the award.</h3>
+      <div class="col you"><h3 class="micro ax-ico-p">Your team decides the award.</h3>
         <ul><li>The strategy and negotiation targets</li><li>Which suppliers to trust with the work</li><li>The award</li></ul></div>
       <a class="btn btn-ink btn-l" href="negotiation.html">Explore Strategic spend <span class="ar">→</span></a><a class="link" href="should-cost.html" style="grid-column:1 / -1">See the should-cost behind each bid <span class="ar">→</span></a>
     </div>
@@ -716,7 +720,7 @@ var P=[
 ];
 var MODES=[{n:'Freedom',no:'01',d:'Agents run routine work end to end, inside the rules you set.',p:[0,1]},
  {n:'Judgment',no:'02',d:'Agents prepare the work. Your people make the call.',p:[2,3]},
- {n:'Foresight',no:'03',d:'Agents find the next saving and bring you the business case.',p:[4]}];
+ {n:'Foresight',no:'03',d:'Agents find the next saving and bring you the business case.',ro:'Foresight is rolling out to customers now.',p:[4]}];
 var ICON={
  Buy:'<path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>',
  Pay:'<path d="M6 3h9l3 3v15H6z"/><path d="M9 14l2 2 4-4"/>',
@@ -909,20 +913,21 @@ cySts.forEach(function(g,i){function go(){cyI=i;cyPh='dwell';cyT=0;cyPlace(STG[i
 var cyEl=$('#cy');cyEl.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse')cyHover=true;});cyEl.addEventListener('pointerleave',function(e){if(e.pointerType==='mouse')cyHover=false;});
 if('IntersectionObserver' in window){new IntersectionObserver(function(e){cyVis=e[0].isIntersecting;},{threshold:0}).observe(cyEl);}
 requestAnimationFrame(cyFrame);
+if(window.AER&&AER.replay)AER.replay(cyEl,function(){cyPause=0;cyI=0;cyPh='dwell';cyT=0;cyPlace(STG[0].a);cyArrive(0);},{dark:false});
 
 /* =========================================================
    PRODUCTS: grouped by Freedom, Judgment, Foresight
    ========================================================= */
 var modesEl=$('#modes'),stage=$('#stage'),gi=-1;
-modesEl.innerHTML=MODES.map(function(m){return '<div class="mode"><div class="mode-h"><b>'+m.n+'</b><p>'+m.d+'</p></div><div class="mode-p">'+
+modesEl.innerHTML=MODES.map(function(m){return '<div class="mode"><div class="mode-h"><b>'+m.n+'</b><p>'+m.d+(m.ro?'<span class="mode-ro"> '+m.ro+'</span>':'')+'</p></div><div class="mode-p">'+
   m.p.map(function(i){var d=P[i];return '<button type="button" class="pb2 cham'+(d.jump?' jump':'')+'" data-i="'+i+'" aria-pressed="false"'+(d.jump?'':' aria-controls="stage"')+'>'+icon(d.code)+'<span>'+d.name+'</span><small>'+d.sub+'</small></button>';}).join('')+'</div></div>';}).join('');
 var SPI=[];P.forEach(function(d,i){if(!d.jump)SPI.push(i);});
 stage.innerHTML=SPI.map(function(i){var d=P[i];
   return '<article class="sp" id="sp-'+i+'" aria-label="'+d.name+'" aria-hidden="true">'+
    '<div class="sp-art" data-scene="'+d.code+'"></div>'+
    '<span class="sp-tag"><i></i><em>Stops</em>'+d.stop+'</span>'+
-   '<div class="sp-body cham"><h3 class="h2">'+d.head+'</h3>'+
-   '<p class="sp-how">'+d.how+'</p>'+
+   '<div class="sp-body cham"><span class="ax-tag ax-on-dark">'+MODES.filter(function(m){return m.p.indexOf(i)>=0;})[0].n+'</span><h3 class="h2">'+d.head+'</h3>'+
+   '<p class="sp-how">'+d.how+(d.slug==='savings-pipeline'?' Foresight is rolling out to customers now.':'')+'</p>'+
    '<div class="art"><div class="r1"><span class="id">'+d.id+'</span></div><span class="it">'+d.item+'</span><span class="st"><i></i>'+d.st+'</span></div>'+
    '<div class="sp-cta"><a class="btn btn-stone btn-m" href="'+({'guided-buying':'buying.html','sourcing':'sourcing.html','strategic-spend':'negotiation.html','contract-to-pay':'suppliers.html','savings-pipeline':'knowledge-graph.html#spend-analytics'}[d.slug]||d.slug+'.html')+'" tabindex="-1">Explore '+d.name+' <span class="ar">→</span></a>'+(d.chip?'<span class="chip">'+d.chip+'</span>':'')+'</div></div></article>';
 }).join('');
@@ -963,14 +968,16 @@ LY.forEach(function(y,i){
   routes.push(el('path',{d:'M'+X0+','+YM+' C80,'+YM+' 80,'+y+' '+XL+','+y+' L'+XE+','+y,'class':'rt-route'}));
   var g=el('g',{});lanesG.push(g);
   el('line',{x1:XL,y1:y,x2:XE,y2:y,'class':'ln-base'},g);
-  var t=el('text',{x:XL+2,y:y-16,'class':'ln-t'},g);t.textContent=LN[i].t;
+  var ic=el('g',{'class':'ln-t',transform:'translate('+(XL+2)+' '+(y-28)+') scale(.8)','aria-hidden':'true'},g);
+  if(i%2){el('circle',{cx:8,cy:4.75,r:3},ic);el('path',{d:'M2 15v-1.5a6 4.75 0 0 1 12 0V15z'},ic);}else el('path',{'fill-rule':'evenodd',d:'M1.5 1.5h13v13h-13zM3 3v10h10V3zM6 6h4v4H6z'},ic);
+  var t=el('text',{x:XL+22,y:y-16,'class':'ln-t'},g);t.textContent=LN[i].t;
   var p=el('text',{x:XL+2,y:y+26,'class':'ln-p'},g);p.textContent=LN[i].p;lanesP.push(p);
   el('rect',{x:XE-6,y:y-6,width:12,height:12,fill:'#1B1B19',stroke:'#9C9B95'},g);
 });
 el('rect',{x:-6,y:YM-6,width:12,height:12,fill:'#1B1B19',stroke:'#DCDAD2'});
 var tok=el('rect',{x:-5,y:-5,width:10,height:10,fill:'#F2F1ED',opacity:0});
 var outG=el('g',{opacity:0}),outR=el('rect',{x:0,y:0,width:10,height:34,fill:'#FFFFFF'},outG),outT=el('text',{x:0,y:0,'font-family':'Geist Mono, ui-monospace, monospace','font-size':'12','letter-spacing':'1.2'},outG);
-var lnList=$('#lnList');lnList.innerHTML=LN.map(function(l){return '<li><b>'+l.t+'</b><span>'+l.p.replace('YOUR PART · ','Your part: ').toLowerCase().replace('your part:','Your part:')+'</span><em></em></li>';}).join('');var lnLis=[].slice.call(lnList.children);
+var lnList=$('#lnList');lnList.innerHTML=LN.map(function(l,i){return '<li><b class="'+(i%2?'ax-ico-p':'ax-ico-a')+'">'+l.t+'</b><span>'+l.p.replace('YOUR PART · ','Your part: ').toLowerCase().replace('your part:','Your part:')+'</span><em></em></li>';}).join('');var lnLis=[].slice.call(lnList.children);
 var rqEl=$('#rq'),pckL=$('#pckL'),pckPath=$('#pckPath'),ri=-1,rTimer=null,rAnim=null,rHover=false,rPause=0;
 rqEl.innerHTML=RT.map(function(r,i){return '<button type="button" class="rqb" role="tab" aria-selected="false" data-i="'+i+'"><b>'+r.n+'</b><span>'+r.m+'</span></button>';}).join('');
 var rqbs=[].slice.call(rqEl.children);
@@ -1003,6 +1010,7 @@ var rtEl=$('#rt');rtEl.addEventListener('pointerenter',function(e){if(e.pointerT
 var pckEl=$('#rt .pck');function pckFit(){var keep=pckL.innerHTML,mx=0;pckEl.style.minHeight='';RT.forEach(function(r){pckL.innerHTML=r.r.map(function(x){return '<li class="on '+(x[1]?'dec':'')+'"><i></i><span>'+x[0]+(x[1]?'<small>Decides the path</small>':'')+'</span></li>';}).join('');mx=Math.max(mx,pckEl.getBoundingClientRect().height);});pckL.innerHTML=keep;pckEl.style.minHeight=Math.ceil(mx)+'px';var lm=0;lnList.style.minHeight='';RT.forEach(function(r){var li=lnLis[r.l],em=li.querySelector('em'),c=li.className,t=em.textContent;li.className='on'+(r.need?' need':'');em.textContent=r.o;lm=Math.max(lm,lnList.getBoundingClientRect().height);li.className=c;em.textContent=t;});lnList.style.minHeight=lm?Math.ceil(lm)+'px':'';lnList.style.alignContent='start';}
 pckFit();window.addEventListener('resize',pckFit);if(document.fonts)document.fonts.ready.then(pckFit);
 var rStarted=false;
+if(window.AER&&AER.replay)AER.replay(rtEl,function(){rStarted=true;rPause=0;clearTimeout(rTimer);rShow(0);},{dark:true});
 if('IntersectionObserver' in window){new IntersectionObserver(function(es){if(es[0].isIntersecting&&!rStarted){rStarted=true;rShow(0);}},{threshold:.3}).observe(rtEl);}else rShow(0);
 
 /* =========================================================

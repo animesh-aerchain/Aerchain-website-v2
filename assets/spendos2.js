@@ -89,10 +89,13 @@
       rows.forEach(function (r) { r.querySelector('.cr-card').classList.remove('jump'); }); fill.style.transition = '';
     }
     var steps = [];
+    /* visual clarity (2 Dec, C21): the first hand-off comes quicker, so the "With SpendOS" card gets its first row about 1.5 seconds in,
+       not 3 seconds; the later hand-offs keep their pace */
     [1, 2, 3].forEach(function (i) {
-      steps.push([1400, function () { tCtx[i - 1].classList.add('gone'); if (gh[i - 1]) gh[i - 1].classList.add('on'); }]);
-      steps.push([500, function () { go(i); }]);
-      steps.push([1100, function () { oCtx[i - 1].classList.add('got'); }]);
+      var f = i === 1;
+      steps.push([f ? 500 : 1400, function () { tCtx[i - 1].classList.add('gone'); if (gh[i - 1]) gh[i - 1].classList.add('on'); }]);
+      steps.push([f ? 400 : 500, function () { go(i); }]);
+      steps.push([f ? 600 : 1100, function () { oCtx[i - 1].classList.add('got'); }]);
     });
     steps.push([1100, function () { ends.forEach(function (e) { e.classList.add('on'); }); }]);
     var L = Loop(S, steps, reset, 4200);
@@ -107,7 +110,8 @@
     }
     fitCards(); addEventListener('resize', fitCards); document.fonts && document.fonts.ready.then(fitCards);
     var rw = innerWidth; addEventListener('resize', function () { if (innerWidth === rw) return; rw = innerWidth; rows.forEach(function (r) { var c = r.querySelector('.cr-card'); c.classList.add('jump'); place(r, at); void c.offsetWidth; c.classList.remove('jump'); }); });
-    var rp = S.querySelector('.sx-rp'); if (rp) { if (reduce) rp.hidden = true; rp.addEventListener('click', function () { L.run(); }); }
+    // replay: the shared control from parts.js (visual clarity plan S6)
+    if (!reduce && window.AER && AER.replay) AER.replay(S, function () { L.run(); });
   })();
 
   /* ---- 3 · Five steps: one request, one Aiera scene, the steps follow along ---- */
@@ -132,7 +136,8 @@
     ];
     var ROWS = [[0, 'Item', 'Helmet, class E'], [0, 'Contract', '$18.40'], [1, 'Value', '$36,800'], [2, 'Best quote', '$17.90', 1], [3, 'Awarded by', 'You']];
     var TOAST = ['PO-30518 sent', 'Reason saved to the Knowledge Hub'];
-    ol.innerHTML = STEPS.map(function (s) { return '<li><button type="button" aria-pressed="false"><span class="sxq"></span><span class="tt">' + s[0] + '</span><span class="ds">' + s[1] + '</span></button><i class="bar"></i></li>'; }).join('');
+    /* visual clarity (2 Dec, C20): the agent icon starts each step agents do, the person icon the step a person does; they replace the square bullets */
+    ol.innerHTML = STEPS.map(function (s, i) { return '<li><button type="button" aria-pressed="false"><span class="sxq ' + (i === 3 ? 'ax-ico-p' : 'ax-ico-a') + '" aria-hidden="true"></span><span class="tt">' + s[0] + '</span><span class="ds">' + s[1] + '</span></button><i class="bar"></i></li>'; }).join('');
     var lis = [].slice.call(ol.children);
     var sc = Scene(F.querySelector('.sx-in'), { id: 'RQ-4471', t: '2,000 helmets, Houston' });
     var timers = [], live = false, auto = !reduce, played = false;
@@ -178,6 +183,8 @@
     }
     fitList(); addEventListener('resize', fitList); document.fonts && document.fonts.ready.then(fitList);
     if (reduce) finalState(); else still(0);
+    /* visual clarity (2 Dec, C16): replay plays the request again from step one; the steps then stay where the reader leaves them */
+    if (!reduce && window.AER && AER.replay) AER.replay(F, function () { auto = false; play(0); });
     if (!reduce) onView(F, function (v) { if (v && !live) { live = true; if (auto && !played) play(0); } else if (!v && live) { live = false; if (auto && !played) { clear(); still(0); } } }, .35);
   })();
 
@@ -210,13 +217,15 @@
       [900, function () { sc.say(['chk', 'Rule', s().use]); }], [900, function () { sc.say(['a', s().fin]); }],
       [1300, function () { sc.toast(s().toast); k++; }]
     ];
-    Loop(H, steps, reset, 5200, function () {
+    var L = Loop(H, steps, reset, 5200, function () {
       k = 0; sc.clear(); rules(0); beat(-1);
       var t = ST[0];
       sc.say(['ev', t.ask]); sc.say(['al', t.q]); sc.say(['u', t.ans]); sc.say(['a', SAVED]);
       sc.row(t.rule[0], t.rule[1], 1, false); sc.status('3 rules');
       sc.say(['ev', t.again]); sc.say(['chk', 'Rule', t.use]); sc.say(['a', t.fin]); sc.toast(t.toast);
     });
+    /* visual clarity (2 Dec, C16): replay starts again from the first story */
+    if (!reduce && window.AER && AER.replay) AER.replay(H, function () { k = 0; L.run(); });
   })();
 
   /* ---- 5a · Freedom: routine requests run their checks; the order goes out ---- */
@@ -231,7 +240,8 @@
     var steps = [[500, function () {}]];
     chks.forEach(function (c) { steps.push([700, function () { c.classList.add('ok'); }]); });
     steps.push([600, function () { S.classList.add('done'); }]);
-    Loop(S, steps, reset, 600, function () { chks.forEach(function (c) { c.classList.add('ok'); }); S.classList.add('done'); });
+    var L = Loop(S, steps, reset, 600, function () { chks.forEach(function (c) { c.classList.add('ok'); }); S.classList.add('done'); });
+    if (!reduce && window.AER && AER.replay) AER.replay(S, function () { L.run(); });   /* visual clarity (2 Dec, C16) */
   })();
 
   /* ---- 5b · Judgment: quotes against should-cost, then the decision card ---- */
@@ -243,7 +253,8 @@
     bars.forEach(function (b) { steps.push([420, function () { b.style.setProperty('--k', 1); }]); });
     steps.push([1100, function () { S.classList.add('gap'); }]);
     steps.push([1400, function () { S.classList.add('done'); }]);
-    Loop(S, steps, reset, 5200, function () { bars.forEach(function (b) { b.style.setProperty('--k', 1); }); S.classList.add('gap', 'done'); });
+    var L = Loop(S, steps, reset, 5200, function () { bars.forEach(function (b) { b.style.setProperty('--k', 1); }); S.classList.add('gap', 'done'); });
+    if (!reduce && window.AER && AER.replay) AER.replay(S, function () { L.run(); });   /* visual clarity (2 Dec, C16) */
   })();
 
   /* ---- 5c · Foresight: the index falls, the contract doesn't ---- */
@@ -251,7 +262,8 @@
     var S = $('sxSee'); if (!S) return;
     var ln = S.querySelector('.fs-line'); ln.setAttribute('pathLength', 1);
     function reset() { S.classList.remove('gap', 'done'); ln.style.transition = 'none'; ln.style.strokeDashoffset = 1; ln.getBoundingClientRect(); ln.style.transition = 'stroke-dashoffset 2.2s cubic-bezier(.45,0,.2,1)'; }
-    Loop(S, [[300, function () { ln.style.strokeDashoffset = 0; }], [2300, function () { S.classList.add('gap'); }], [1000, function () { S.classList.add('done'); }]], reset, 5200,
+    var L = Loop(S, [[300, function () { ln.style.strokeDashoffset = 0; }], [2300, function () { S.classList.add('gap'); }], [1000, function () { S.classList.add('done'); }]], reset, 5200,
       function () { ln.style.transition = 'none'; ln.style.strokeDashoffset = 0; S.classList.add('gap', 'done'); });
+    if (!reduce && window.AER && AER.replay) AER.replay(S, function () { L.run(); });   /* visual clarity (2 Dec, C16) */
   })();
 })();

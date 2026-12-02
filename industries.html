@@ -27,6 +27,8 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="assets/aiera-widget.css">
+<link rel="stylesheet" href="assets/parts.css">
+<script src="assets/parts.js"></script>
 <script src="assets/site-config.js"></script>
 <script src="assets/aiera-widget.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.aerchain.io/#organization","name":"Aerchain","url":"https://www.aerchain.io/","logo":{"@type":"ImageObject","url":"https://www.aerchain.io/assets/og/aerchain-logo.png","width":512,"height":512},"slogan":"Autonomous when it can be. Human where it should be.","foundingDate":"2019","founder":[{"@type":"Person","name":"Harsha Kadimisetty","jobTitle":"Co-founder and CEO"},{"@type":"Person","name":"Himavanth Jasti","jobTitle":"Co-founder and CTO"}],"address":{"@type":"PostalAddress","streetAddress":"Ground Floor, South Tower, Vaishnavi Tech Park, Sarjapur Main Road","addressLocality":"Bengaluru","postalCode":"560103","addressCountry":"IN"},"contactPoint":[{"@type":"ContactPoint","contactType":"sales","email":"sales@aerchain.io"},{"@type":"ContactPoint","contactType":"security","email":"security@aerchain.io"}]},{"@type":"WebSite","@id":"https://www.aerchain.io/#website","url":"https://www.aerchain.io/","name":"Aerchain","publisher":{"@id":"https://www.aerchain.io/#organization"},"inLanguage":"en-US"},{"@type":"WebPage","@id":"https://www.aerchain.io/industries.html#webpage","url":"https://www.aerchain.io/industries.html","name":"Procurement Software by Industry for All Spend","description":"See how direct and indirect procurement differs across eleven industries, where spend tends to leak in each, and how SpendOS agents and your people close it.","isPartOf":{"@id":"https://www.aerchain.io/#website"},"inLanguage":"en-US","primaryImageOfPage":{"@type":"ImageObject","url":"https://www.aerchain.io/assets/og/industries.jpg","width":1200,"height":630},"breadcrumb":{"@id":"https://www.aerchain.io/industries.html#breadcrumb"},"mainEntity":{"@id":"https://www.aerchain.io/industries.html#list"}},{"@type":"BreadcrumbList","@id":"https://www.aerchain.io/industries.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.aerchain.io/"},{"@type":"ListItem","position":2,"name":"Industries","item":"https://www.aerchain.io/industries.html"}]},{"@type":"ItemList","@id":"https://www.aerchain.io/industries.html#list","name":"SpendOS by industry","numberOfItems":11,"itemListElement":[{"@type":"ListItem","position":1,"name":"Automotive","url":"https://www.aerchain.io/industry-automotive.html"},{"@type":"ListItem","position":2,"name":"Chemicals","url":"https://www.aerchain.io/industry-chemicals.html"},{"@type":"ListItem","position":3,"name":"Consumer goods","url":"https://www.aerchain.io/industry-consumer-goods.html"},{"@type":"ListItem","position":4,"name":"Energy and utilities","url":"https://www.aerchain.io/industry-energy.html"},{"@type":"ListItem","position":5,"name":"Banking and financial services","url":"https://www.aerchain.io/industry-financial-services.html"},{"@type":"ListItem","position":6,"name":"Healthcare providers","url":"https://www.aerchain.io/industry-healthcare.html"},{"@type":"ListItem","position":7,"name":"Conglomerates and infrastructure","url":"https://www.aerchain.io/industry-infrastructure.html"},{"@type":"ListItem","position":8,"name":"Industrial manufacturing","url":"https://www.aerchain.io/industry-manufacturing.html"},{"@type":"ListItem","position":9,"name":"Pharma and life sciences","url":"https://www.aerchain.io/industry-pharma.html"},{"@type":"ListItem","position":10,"name":"Retail","url":"https://www.aerchain.io/industry-retail.html"},{"@type":"ListItem","position":11,"name":"Technology","url":"https://www.aerchain.io/industry-technology.html"}]}]}</script>
@@ -569,6 +571,9 @@ a:hover .ar{transform:translateX(3px)}
 .lv{background:#ECEAE3!important;color:var(--s1500);box-shadow:inset 1px 1px 0 rgba(255,255,255,.7)}
 .lv-wrap{filter:drop-shadow(13px 40px 48px rgba(0,0,0,.55))}
 .lv-hd{color:var(--s800);border-bottom-color:var(--s300)}
+#lv .lv-hd{padding-right:44px}
+@media (max-width:900px){#stage .sp-tag{max-width:calc(100% - 84px)}}
+.bp .ax-rp svg{width:18px;height:18px}
 .lv-ind{color:var(--s1500)}
 .lv-ind svg{stroke:var(--s1500)}
 .lv-num small{color:var(--s700)}
@@ -762,7 +767,7 @@ a:hover .ar{transform:translateX(3px)}
   </div>
   <div class="ptools"><span class="pos" id="pPos" aria-live="polite"></span>
     <div class="r"><button class="rbtn" id="pPrev" type="button" aria-label="Previous results">←</button><button class="rbtn" id="pNext" type="button" aria-label="Next results">→</button></div></div>
-  <div class="ptrack" id="ptrack" tabindex="0" aria-label="Customer results, scroll sideways">
+  <div class="ptrack-w" id="ptrackW" style="position:relative"><div class="ptrack" id="ptrack" tabindex="0" aria-label="Customer results, scroll sideways">
     <article class="pk"><div class="pk-art" data-scene="CPG"></div><span class="pk-chip">Global brewer</span>
       <div class="pk-body"><div class="pk-num">65<small>%</small></div><p class="pk-what">of RFQs negotiated by agents, with no buyer stepping in.</p><p class="pk-how">Routine RFQs used to wait in a buyer’s queue. Agents now negotiate them inside the brewer’s policy, and buyers step in only above their limits.</p></div></article>
     <article class="pk"><div class="pk-art" data-scene="Invoice"></div><span class="pk-chip">Global brewer</span>
@@ -775,7 +780,7 @@ a:hover .ar{transform:translateX(3px)}
       <div class="pk-body"><div class="pk-num">4.5<small>%</small></div><p class="pk-what">hard savings, booked against contract price.</p><p class="pk-how">Urgent spares are called off at agreed rates instead of bought at whatever the supplier quotes on the day.</p><div class="pk-ft"><a href="industry-manufacturing.html">Read the manufacturing story <span class="ar">→</span></a></div></div></article>
     <article class="pk"><div class="pk-art" data-scene="Infra"></div><span class="pk-chip">Conglomerate and infrastructure</span>
       <div class="pk-body"><div class="pk-num">15,600<small>+</small></div><p class="pk-what">sourcing events run, without adding buyers.</p><p class="pk-how">Every business in the group sources on one policy, with agents preparing events and buyers making the awards.</p><div class="pk-ft"><a href="industry-infrastructure.html">Read the infrastructure story <span class="ar">→</span></a></div></div></article>
-  </div>
+  </div></div>
 </div></section>
 
 <!-- WHAT STAYS -->
@@ -798,7 +803,7 @@ a:hover .ar{transform:translateX(3px)}
   <g class="g-b">
     <rect x="80" y="60" width="580" height="170" fill="#FFFFFF" stroke="#111110" stroke-width="1.4"/>
     <text x="100" y="92" class="bpt">SpendOS</text><text x="640" y="92" text-anchor="end" class="bpm">PREPARES · PROPOSES</text>
-    <rect x="100" y="110" width="168" height="96" fill="#F2F1ED" stroke="#605F5B"/><text x="114" y="132" class="bpl">Agents</text>
+    <rect x="100" y="110" width="168" height="96" fill="#F2F1ED" stroke="#605F5B"/><svg x="114" y="121" width="12" height="12" viewBox="0 0 16 16" aria-hidden="true"><path fill="#2E2E2C" fill-rule="evenodd" d="M1.5 1.5h13v13h-13zM3 3v10h10V3zM6 6h4v4H6z"/></svg><text x="132" y="132" class="bpl">Agents</text>
     <g fill="none" stroke="#111110"><rect x="116" y="150" width="10" height="10"/><rect x="142" y="168" width="10" height="10"/><rect x="168" y="150" width="10" height="10"/><rect x="194" y="168" width="10" height="10"/><rect x="220" y="150" width="10" height="10"/><rect x="246" y="168" width="10" height="10"/></g>
     <rect x="286" y="110" width="168" height="96" fill="#F2F1ED" stroke="#605F5B" class="pol"/><text x="300" y="132" class="bpl">Policy</text>
     <g stroke="#605F5B"><line x1="300" y1="150" x2="420" y2="150"/><line x1="300" y1="162" x2="402" y2="162"/><line x1="300" y1="174" x2="384" y2="174"/><line x1="300" y1="186" x2="366" y2="186"/></g>
@@ -1161,6 +1166,14 @@ window.addEventListener('resize',upd);upd();
 
 /* ERP blueprint callouts */
 var bpEl=$('#bp');
+/* visual clarity (2 Dec, C28): replay controls. axRestart puts every CSS animation inside a frame back on its first frame. */
+function axRestart(root){if(root.getAnimations){root.getAnimations({subtree:true}).forEach(function(a){a.cancel();a.play();});}else{var n=root.cloneNode(true);root.parentNode.replaceChild(n,root);}}
+if(window.AER&&AER.replay&&!RM){
+  AER.replay(lv,function(){auto=true;pauseUntil=0;drips=[];off=0;heroSet(0,false);ev.cycleAt=performance.now();},{dark:false});
+  AER.replay(stage,function(){var p=sps[gi];if(p)axRestart(p);},{dark:true});
+  AER.replay($('#ptrackW'),function(){axRestart(track);},{dark:true});
+  AER.replay(bpEl,function(){axRestart(bpEl);},{dark:false});
+}
 [].forEach.call(document.querySelectorAll('.co'),function(c){
   function on(){bpEl.setAttribute('data-k',c.getAttribute('data-k'));}
   function off(){bpEl.removeAttribute('data-k');}

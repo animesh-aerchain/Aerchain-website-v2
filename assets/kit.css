@@ -150,7 +150,8 @@
 .k-dh::before{ content:""; width:8px; height:8px; margin-top:7px; border:1px solid var(--s400); flex:none; transition:background-color .4s var(--ease), border-color .4s var(--ease); }
 .k-dh.k-o::before{ background:var(--hot); border-color:var(--hot); }
 .k-ev{ color:var(--s400); }
-.k-call{ padding-top:10px; border-top:1px solid rgba(255,255,255,.12); font-family:var(--mono); font-size:var(--fs-mono); letter-spacing:.08em; text-transform:uppercase; color:var(--s500); }
+/* the reader's decision line: a plain sentence with the person icon (parts.css), never a button (visual clarity plan S7) */
+.k-call{ padding-top:10px; border-top:1px solid rgba(255,255,255,.12); font-size:var(--fs-small); line-height:1.45; color:var(--s300); }
 .k-call b{ font-weight:500; color:var(--s50); }
 
 /* ================= K4 · Light and beam ================= */
@@ -291,16 +292,8 @@ html.k-js [data-k]:not(.k-done) .k-resolve.k-node.hot::before{ background:var(--
 html.k-js [data-k]:not(.k-done) .k-mc .gr{ transform:scaleX(0); }
 html.k-js [data-k]:not(.k-done) .k-fade{ opacity:0; }
 .k-fade{ transition:opacity .5s var(--ease); }
-/* replay, for scenes longer than 4s */
-.k-replay{ all:unset; box-sizing:border-box; cursor:pointer; position:absolute; top:16px; right:16px; z-index:5; width:36px; height:36px; display:grid; place-items:center; border-radius:999px; color:var(--s800); background:rgba(255,255,255,.7); box-shadow:inset 0 0 0 1px rgba(17,17,16,.16); transition:color .25s var(--ease), box-shadow .25s var(--ease), transform .5s var(--ease); }
-.k-replay svg{ width:18px; height:18px; }
-.k-replay:hover, .k-replay:focus-visible{ color:var(--s1500); box-shadow:inset 0 0 0 1px rgba(17,17,16,.5); }
-.k-replay:focus-visible{ outline:2px solid var(--s1500); outline-offset:3px; }
-.k-replay:active{ transform:rotate(-120deg); }
-.k-stage.dark .k-replay{ color:var(--s300); background:rgba(255,255,255,.08); box-shadow:inset 0 0 0 1px rgba(255,255,255,.18); }
 @media (prefers-reduced-motion:reduce){
   [data-k] *, [data-k]::before, [data-k]::after, .k-stage::before{ transition:none !important; animation:none !important; }
-  .k-replay{ display:none; }
 }
 
 /* =====================================================================================================================

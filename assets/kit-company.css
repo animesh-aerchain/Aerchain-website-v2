@@ -5,7 +5,8 @@
 
 /* shared: the static decision line on paper ("Your call · X or Y", never a button) */
 .kc-call{ display:flex; align-items:center; flex-wrap:wrap; gap:4px 8px; margin:0; padding-top:10px; border-top:1px solid var(--s200);
-  font-family:var(--mono); font-size:var(--fs-mono); letter-spacing:.08em; text-transform:uppercase; color:var(--s800); }
+  font-size:var(--fs-small); line-height:1.45; color:var(--s900); }
+.kc-call b{ font-weight:500; color:var(--s1500); }
 .kc-call .k-st{ font-family:inherit; font-size:inherit; color:var(--s1500); }
 .kc-call .k-st::after{ content:"·"; margin-left:8px; color:var(--s600); }
 
@@ -493,3 +494,47 @@ html.k-js .kc-shelf2[data-k]:not(.k-on) .kc-cover{ opacity:0; translate:0 16px; 
 .kc-cert{ margin-top:48px; max-width:640px; }
 @media (min-width:641px){ #roles .row > .micro{ grid-column:3; } }
 .kc-rp-f:first-child, .kc-rv + .kc-rv + .kc-rv + .kc-rv + .kc-rp-f{ margin-top:0; padding-top:0; border-top:0; }
+
+/* =====================================================================================================
+   visual clarity (2 Dec): reviews/visual-clarity-plan.md, package company (M5 to M17). Tags, icons and the replay
+   control come from parts.css; these rules only place them and calm the type around them.
+   ===================================================================================================== */
+/* M7 trust hero: the certifications are one sentence above the line that was already there */
+.thero .foot-row{ display:grid; gap:6px; justify-content:start; }
+.kc-cert-h{ max-width:760px; color:var(--s1300); }
+/* M6 trust fragments: one card per step, the record (steps 1 and 2) or the fragments (step 3), and a closing sentence */
+#rec{ display:flex; flex-direction:column; grid-template-rows:none; }
+#rec dl{ flex:1 1 auto; align-content:start; }
+#rec[data-f="2"] dl{ display:none; }
+#rec .ext{ display:none; flex:1 1 auto; min-height:0; }
+#rec .ext.on{ display:grid; }
+#rec .ext.on .fr{ animation:kc-fr .5s var(--ease) both; }
+#rec .ext.on .fr:nth-child(2){ animation-delay:.12s; } #rec .ext.on .fr:nth-child(3){ animation-delay:.24s; }
+@keyframes kc-fr{ from{ opacity:0; transform:translateX(-8px); } }
+#rec .gw{ display:block; margin:0; padding-top:14px; border-top:1px solid rgba(255,255,255,.14); font-size:var(--fs-small); line-height:1.45; color:var(--s300);
+  font-family:inherit; letter-spacing:0; text-transform:none; }
+#rec .hd{ padding-right:44px; }   /* the replay control sits in the top-right corner */
+@media (prefers-reduced-motion:reduce){ #rec .ext.on .fr{ animation:none; } }
+/* M8 guardrails: no clock times; the agent column is marked; the person icon replaces the last orange square */
+.kc-lgr li{ grid-template-columns:auto minmax(0,1fr); }
+.kc-lgr .kc-pi{ font-size:15px; line-height:1; translate:0 2px; }
+.kc-lgr .kc-pi::before{ margin-right:0; background:var(--blaze); transition:background-color .4s var(--ease); }
+html.k-js .kc-logst:not(.k-done) .kc-pi::before{ background:var(--s400); }
+.kc-lgr li:not(.hi) .k-st{ margin:0 4px; }
+/* M9 token tiers: the counts in sentence case, body type */
+main .tier .hd .kc-tn{ font-size:var(--fs-small); color:var(--s400); white-space:nowrap; }
+/* M5 autonomy card: "Agents" and "People" in body type with their icons */
+main .who2.kc-who .row2{ grid-template-columns:104px minmax(0,1fr); }
+main .who2.kc-who .row2 b{ font-family:inherit; font-size:var(--fs-small); letter-spacing:0; text-transform:none; color:var(--s1500); padding-top:0; white-space:nowrap; }
+/* M12 about, the thread card: sentence case with the agent and person icons */
+.kc-thk{ font-family:inherit; font-size:var(--fs-small); letter-spacing:0; text-transform:none; color:var(--s900); }
+/* M14 why-spendos: the key above the coverage table, with the squares drawn */
+.kc-key{ margin:0 0 20px; display:block; }
+.kc-key .dot{ width:11px; height:11px; vertical-align:-1px; margin:0 2px; }
+/* M15, M16 contact and careers: reply times and locations as body text, in a fixed third column */
+.kc-rows .row{ grid-template-columns:minmax(0,4fr) minmax(0,6fr) minmax(0,3fr); }
+.kc-rows .row .kc-rt{ grid-column:3; font-size:var(--fs-small); color:var(--s900); text-align:right; }
+@media (max-width:640px){ .kc-rows .row{ grid-template-columns:1fr; } .kc-rows .row .kc-rt{ grid-column:auto; text-align:left; } }
+/* trust five layers, 901 to 1180px (iPad portrait): the page's own .lay rules kept the stack in six columns, so the plates ran
+   over the layer text; the stack and the detail now take the full width, as intended above */
+@media (max-width:1180px){ .lay.kc-lay > .l, .lay.kc-lay > .r{ grid-column:1 / -1; } }

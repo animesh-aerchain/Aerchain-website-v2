@@ -43,6 +43,7 @@
       items.forEach(function (it, i) {
         var on = i === n, b = it.querySelector('button'), p = it.querySelector('.chg-p');
         it.classList.toggle('on', on); b.setAttribute('aria-expanded', on); p.hidden = !on;
+        var tg = it.querySelector('.ax-tag'); if (tg) tg.classList.toggle('on', on);   /* visual clarity (2 Dec, C4): the open item's tag is filled */
       });
       scns.forEach(function (s, i) { s.classList.toggle('on', i === n); });
     };

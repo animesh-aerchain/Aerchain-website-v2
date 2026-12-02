@@ -97,18 +97,26 @@
   /* ================= 2. Leak line ================= */
   // Leaks caused by markets or suppliers; the rest start inside your own process.
   var MARKET = {}; ['buyingTiming', 'indexLag', 'surchargeStick', 'spotFreight', 'premiumFreight', 'demurrage', 'spotBroker', 'singleSource', 'costChanges', 'longLead', 'coldChain', 'warrantyRecovery', 'qualityCost', 'scrapValue', 'emergency', 'turnaround', 'ldRecovery', 'changeOrders', 'studyChangeOrders', 'mediaRebates'].forEach(function (k) { MARKET[k] = 1; });
-  var ICO = {
-    f: '<svg viewBox="0 0 24 24"><path d="M4 12h12M12 6l6 6-6 6"/></svg>',
-    j: '<svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1.2-3.6 4-5 7-5s5.8 1.4 7 5"/></svg>',
-    o: '<svg viewBox="0 0 24 24"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="2.6"/></svg>',
-    k: '<svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="2.6"/><path d="M5 6v6c0 1.4 3.1 2.6 7 2.6s7-1.2 7-2.6V6M5 12v6c0 1.4 3.1 2.6 7 2.6s7-1.2 7-2.6v-6"/></svg>'
-  };
+  /* visual clarity (2 Dec), I3b: the three automatic checks as one sentence, built from the same three strings */
+  /* a few check names are clipped on their own; in the sentence they read in full (the data in leak-depth.js stays as it is) */
+  var CHK = { 'Amount billed since': 'the amount billed since then', 'Units shipped since': 'the units shipped so far',
+    'Invoices since': 'the invoices sent since that date', 'Same service, different rates': 'the same service bought at different rates',
+    'Theatre records': 'the operating room records', 'Yield against agreed': 'the yield against the agreed yield', 'Role against rate card': 'each role against the rate card',
+    'Spot against lane rate': 'the spot rate against the lane rate', 'Broker against contract price': 'the broker price against the contract price',
+    'Deviations open': 'the open deviations', 'Other site needs': 'the needs of other sites', 'Uplift against cap': 'the uplift against the cap', 'Orders since': 'the orders placed since the contract price was set',
+    'Committed against used': 'what is committed against what is used', 'Promotion executed': 'the promotion as it ran',
+    'Containers out': 'the containers sent out', 'Suppliers able to serve all': 'the suppliers able to serve all sites', 'Who caused it': 'who caused it' };
+  function checked(a) {
+    var w = a.map(function (c) { c = String(c); return CHK[c] || 'the ' + c.charAt(0).toLowerCase() + c.slice(1); });
+    var and = w.some(function (t) { return / and /.test(t); }) ? ', and ' : ' and ';   /* a comma before the last item when an item has its own "and" */
+    return 'Checked for you: ' + (w.length > 1 ? w.slice(0, -1).join(', ') + and + w[w.length - 1] : w[0] || '') + '.';
+  }
   var CELLS = [
     /* plain-English fixes (2 Dec): each step note is a full sentence; d(n, more) keeps the verb right for one leak */
     { k: 'cq', t: 'First results', d: function (n) { return 'SpendOS can help close ' + n + ' leak' + (n === 1 ? '' : 's') + ' inside your own process.'; } },
     { k: 'mq', t: 'Market moves caught', d: function (n) { return 'SpendOS can help catch ' + n + ' leak' + (n === 1 ? '' : 's') + ' when a market price moves.'; } },
     { k: 'cs', t: 'After a set-up step', d: function (n, more) { return n + (more ? ' more' : '') + (n === 1 ? ' leak needs' : ' leaks need') + ' a data source or a policy agreed first.'; } },
-    { k: 'ms', t: 'Risks hedged', d: function (n) { return n + (n === 1 ? ' leak comes from market swings, and your team decides it.' : ' leaks come from market swings, and your team decides each one.'); } }
+    { k: 'ms', p: 1, t: 'Risks hedged', d: function (n) { return n + (n === 1 ? ' leak comes from market swings, and your team decides it.' : ' leaks come from market swings, and your team decides each one.'); } }
   ];
   document.querySelectorAll('[data-beam]').forEach(function (host) {
     var L = window.LENS, X = window.LEAKX || {}; if (!L) return;
@@ -187,7 +195,7 @@
           var a = agg[c.k]; if (!a.n) return ''; st++; var base = cum; cum += a.back;
           return '<button type="button" class="bw-s' + (st === 1 ? ' first' : '') + '" data-c="' + c.k + '" aria-pressed="' + (filt === c.k) + '"><b>' + c.t + '</b>' +
             '<span class="bw-bar" aria-hidden="true"><i class="was" style="height:' + (base / won * 100) + '%"></i><i class="add" style="height:' + (a.back / won * 100) + '%;bottom:' + (base / won * 100) + '%"></i></span>' +
-            '<span class="bw-v">+' + M(a.back) + '</span><span class="bw-d">' + c.d(a.n, st > 1) + '</span></button>';
+            '<span class="bw-v">+' + M(a.back) + '</span><span class="bw-d ' + (c.p ? 'ax-ico-p' : 'ax-ico-a') + '">' + c.d(a.n, st > 1) + '</span></button>';
         }).join('') + '</div>' +
         '<p class="bw-t">Together, SpendOS can help win back about <b>' + M(won) + '</b> a year of the <b>' + M(lost) + '</b> lost. Directional planning model, not a savings promise.</p>';
     }
@@ -230,6 +238,11 @@
           var Lq = pth.getTotalLength(), pt = pth.getPointAtLength(Lq * q.t); q.e.setAttribute('cx', pt.x); q.e.setAttribute('cy', pt.y); q.e.setAttribute('opacity', 1 - q.t * .8);
         }
       })(0);
+      /* visual clarity (2 Dec), I6: replay on the leak line. Pulses run in again from the left and the result bars rise again; the reader's selection stays. */
+      if (window.AER && AER.replay) AER.replay(host, function () {
+        pulses.forEach(function (p) { p.e.remove(); }); drops.forEach(function (q) { q.e.remove(); }); pulses.length = 0; drops.length = 0;
+        filled = true; spawnAcc = 0; pulse(-80); draw();
+      }, { dark: true });
     }
     nodesBox.addEventListener('click', function (e) { var b = e.target.closest('.bm-node'); if (!b) return; var i = +b.dataset.i; active = i; open = open === i ? null : i; draw(); if (open !== null) setTimeout(function () { fan.scrollIntoView({ block: 'nearest', behavior: RM ? 'auto' : 'smooth' }); }, 60); });
     if (where) where.addEventListener('click', function (e) { var b = e.target.closest('[data-c]'); if (!b) return; filt = filt === b.dataset.c ? null : b.dataset.c; draw(); });
@@ -253,14 +266,15 @@
           '<div class="lk-money"><p class="lk-mh"><b>' + M(r.today) + '</b> lost a year today, for a company with $' + R + 'B revenue</p>' +
             '<div class="lk-bar" role="img" aria-label="' + M(back) + ' of ' + M(r.today) + ' can be won back with SpendOS"><i class="bk" style="width:' + pct + '%"></i><i class="rm"></i></div>' +
             '<p class="lk-leg"><span class="bk"><i></i><b>' + M(back) + '</b> SpendOS can help win back</span></p></div>' +
-          '<div class="lk-proc"><ol>' + proc + '</ol><p class="lk-pc"><span class="k lk"><i></i>Money leaks here</span><span class="k fx"><i></i>SpendOS steps in</span></p></div>' +
+          '<div class="lk-proc"><ol>' + proc + '</ol><p class="lk-pc"><span class="k lk"><i></i>Money leaks here</span><span class="k fx"><i></i>SpendOS steps in</span></p>' +
+            '<p class="lk-ps">' + (at[0] === at[1] ? 'Money leaks at <b>' + ST[at[0]] + '</b>. SpendOS checks it there, before the money is gone.' : 'Money leaks at <b>' + ST[at[0]] + '</b>. SpendOS steps in at <b>' + ST[at[1]] + '</b>.') + '</p></div>' +
         '</div>' +
         '<div class="lk-how"><div class="lk-flow">' +
-          '<div class="kh"><b>' + ICO.k + 'Knowledge Hub</b><em>What it already knows</em><ul>' + x[3].map(function (k) { return '<li>' + esc(k) + '</li>'; }).join('') + '</ul></div>' +
-          '<div class="lk-s fr"><b>' + ICO.f + 'Freedom</b><em>What agents do</em><p>' + esc(cp.does) + '</p></div>' +
-          '<div class="lk-s jd"><b>' + ICO.j + 'Judgment</b><em>What you decide, with each option modeled</em><p class="q">' + esc(x[0]) + '</p><div class="op" role="radiogroup" aria-label="Options">' + opts + '</div><p class="cons">' + esc((x[1][0] || ['', ''])[1]) + '</p><p class="ck"><span>Checked for you</span>' + x[2].map(function (c) { return '<i>' + esc(c) + '</i>'; }).join('') + '</p></div>' +
-          '<div class="lk-s fo"><b>' + ICO.o + 'Foresight</b><em>What it will watch next. Foresight is rolling out to customers.</em><p>' + esc(x[4]) + '</p></div>' +
-        '</div><div class="lk-loop" aria-hidden="true"><span>Every decision and its outcome go back into the Knowledge Hub, so the next one starts better informed.</span></div></div>' +
+          '<div class="kh"><b>Knowledge Hub</b><em>What it already knows</em><ul>' + x[3].map(function (k) { return '<li>' + esc(k) + '</li>'; }).join('') + '</ul></div>' +
+          '<div class="lk-s fr"><span class="ax-tag">Freedom</span><em class="ax-ico-a">What agents do</em><p>' + esc(cp.does) + '</p></div>' +
+          '<div class="lk-s jd"><span class="ax-tag">Judgment</span><em class="ax-ico-p">What you decide, with each option modeled</em><p class="q">' + esc(x[0]) + '</p><div class="op" role="radiogroup" aria-label="Options">' + opts + '</div><p class="cons">' + esc((x[1][0] || ['', ''])[1]) + '</p><p class="ck">' + esc(checked(x[2])) + '</p></div>' +
+          '<div class="lk-s fo"><span class="ax-tag">Foresight</span><em class="ax-ico-a">What it will watch next. Foresight is rolling out to customers.</em><p>' + esc(x[4]) + '</p></div>' +
+        '</div><div class="lk-loop"><span>Every decision and its outcome go back into the Knowledge Hub, so the next one starts better informed.</span></div></div>' +
         '<div class="lk-ft"><span class="lk-nav"><button type="button" data-n="-1">← Previous leak</button><button type="button" data-n="1">Next leak →</button></span></div></div>';
       P._x = x;
       P.hidden = false; lastFocus = lastFocus || document.activeElement;
@@ -329,6 +343,7 @@
       var mks = items.map(function (m, j) {
         var g = el('g', { class: 'mk', transform: 'translate(' + X(m[0]) + ' ' + Yv(idx[m[0]]) + ')', tabindex: 0, role: 'button', 'aria-label': MON[m[0]] + ': ' + m[1] }, svg);
         el('rect', { x: -6, y: -6, width: 12, height: 12, fill: 'var(--paper)', stroke: '#F55A00', 'stroke-width': 1.5 }, g);
+        el('rect', { class: 'hit', x: -22, y: -22, width: 44, height: 44, fill: 'transparent' }, g);   /* visual clarity I15: a 44px target, sized in fitSvgText */
         g.addEventListener('click', function () { go(j, true); }); g.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(j, true); } });
         return g;
       });
@@ -362,9 +377,16 @@
       var b = e.target.closest('[data-g]'); if (!b || !GEO[b.dataset.g]) return;
       tabs.querySelectorAll('[data-g]').forEach(function (x) { x.setAttribute('aria-selected', x === b); });
       if (gname) gname.textContent = { asia: 'Asia', gulf: 'the Gulf', europe: 'Europe', us: 'the US' }[b.dataset.g];
-      run = build(GEO[b.dataset.g]); started = true; run(0);
+      curItems = GEO[b.dataset.g]; run = build(curItems); started = true; run(0);
     });
     function start() { if (started) return; started = true; run(0); }
+    /* visual clarity (2 Dec), I9: bottom-left (region tabs top-left, card top-right). This runs before kit.js, so kit.js leaves the scene's button
+       to this call. Restart: the line draws again and the moments play once, in the region the reader chose. */
+    var curItems = first;
+    if (window.AER && AER.replay) AER.replay(host, function () {
+      clearTimeout(timer); run = build(curItems); started = true;
+      if (AER.kplay) AER.kplay(host); run(0);
+    }, { pos: 'bl' });
     /* launch C10: as kit.js, play at 35% in view or when the scene fills half the screen (short phones) */
     if ('IntersectionObserver' in window) { var sio = new IntersectionObserver(function (en) { var e = en[0]; if (e.isIntersecting && (e.intersectionRatio >= .35 || e.intersectionRect.height >= window.innerHeight * .5)) { start(); sio.disconnect(); } }, { threshold: [0, .1, .2, .35] }); sio.observe(host); } else start();
     setTimeout(start, 6000);
@@ -375,6 +397,7 @@
     document.querySelectorAll('.chain svg, .sz-chart svg').forEach(function (svg) {
       var m = svg.getScreenCTM && svg.getScreenCTM(); if (!m || !m.a) return;
       svg.querySelectorAll('text').forEach(function (t) { t.style.fontSize = (12 / m.a).toFixed(3) + 'px'; });
+      var hs = Math.max(12, 44 / m.a); svg.querySelectorAll('.mk .hit').forEach(function (r) { r.setAttribute('x', -hs / 2); r.setAttribute('y', -hs / 2); r.setAttribute('width', hs); r.setAttribute('height', hs); });
     });
   }
   var fitT; function fitSoon() { clearTimeout(fitT); fitT = setTimeout(fitSvgText, 30); }

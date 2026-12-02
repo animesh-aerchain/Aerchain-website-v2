@@ -88,3 +88,7 @@
    so the rule lives here as well as in site.css. Plain colours: this file does not rely on site.css tokens. */
 .skip{position:absolute;left:16px;top:-48px;z-index:200;padding:10px 16px;background:#111110;color:#F2F1ED;font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:500;line-height:1.4;text-decoration:none}
 .skip:focus{top:12px}
+
+/* Visual clarity plan S8 (2 Dec): the bar steps aside while a page pop-up is open, so it never covers the pop-up's text
+   (industry leak pop-up .lk-pop, industry lens dialog .ln-modal). */
+body:has(.lk-pop.on) .aiera, body:has(.ln-modal:not([hidden])) .aiera{ opacity:0; visibility:hidden; pointer-events:none; }

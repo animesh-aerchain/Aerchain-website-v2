@@ -250,3 +250,20 @@ html.k-js .ks-ba:not(.k-done) .ks-caps .k-st.k-resolve::before{ background:var(-
 /* text cuts (2 Dec): the card link keeps only its arrow, set at the right */
 .ks-file .go > span:only-child{ margin-left:auto; }
 @media (prefers-reduced-motion:reduce){ .ks-file{ transition:none; } }
+
+/* =========================================================================================== visual clarity (2 Dec)
+   reviews/visual-clarity-plan.md, package company (M1, M4, M11). Tags and icons come from parts.css. */
+/* M1: the caption is the tag alone; it sits at the start of its column, not stretched */
+.ks-caps .ax-tag{ justify-self:start; }
+.ks-caps .ax-tag + p{ margin-top:4px; }
+/* M4: the person icon takes the orange of the square it replaced, grey until the scene lands */
+.ks-h .ks-o::before{ background:var(--blaze); transition:background-color .4s var(--ease); }
+html.k-js .ks-h:not(.k-done) .ks-o::before{ background:var(--s400); }
+.ks-tick .ks-o{ white-space:nowrap; }
+.ks-h .k-rw .ks-o{ display:inline-flex; align-items:baseline; }
+.ks-h .k-rw .ks-o::before{ align-self:flex-start; margin-top:.2em; }
+/* the tick sentence is longer than the old label: between the two cards on tablets, clear of the order */
+@media (min-width:641px) and (max-width:1100px){ .ks-reliance .ks-tick{ top:212px !important; } }
+/* M11: the four small case files share one height, so both columns end on one line */
+.ks-files .k-stage{ grid-auto-rows:1fr; }
+@media (max-width:900px){ .ks-files .k-stage{ grid-auto-rows:auto; } }

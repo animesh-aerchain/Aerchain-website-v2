@@ -87,11 +87,16 @@
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   var inds = O.querySelector('.oc-inds'), cats = O.querySelector('.oc-cats'), lanes = O.querySelector('.oc-lanes'), res = O.querySelector('.oc-res'), tok = O.querySelector('.oc-tok'), intake = O.querySelector('.oc-intake b');
   inds.innerHTML = IND.map(function (I, i) { return '<button type="button" role="radio" aria-checked="' + (i === 0) + '" aria-label="' + I[1] + '" data-i="' + i + '"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">' + ICON[I[2]] + '</svg><span class="nm" aria-hidden="true">' + I[1] + '</span></button>'; }).join('');
-  lanes.innerHTML = ROUTES.map(function (r) { return '<div class="oc-lane" data-r="' + r[0] + '"><div class="hd"><b>' + r[1] + '</b><span>' + r[2] + '</span></div><div class="chips"></div></div>'; }).join('');
+  /* visual clarity (2 Dec, C18c): the agent icon heads the four routes agents finish, the person icon the route where your team decides
+     (the icon takes the place of the lane's square, and its colour shows the open lane, as the square did) */
+  lanes.innerHTML = ROUTES.map(function (r) { return '<div class="oc-lane" data-r="' + r[0] + '"><div class="hd ' + (r[0] === 'people' ? 'ax-ico-p' : 'ax-ico-a') + '"><b>' + r[1] + '</b><span>' + r[2] + '</span></div><div class="chips"></div></div>'; }).join('');
+  /* visual clarity (2 Dec, C18b): the result card's top line is a sentence, not "Route · X" */
+  var ROUTE_LINE = { catalog: 'This buy takes the catalog route.', contract: 'This buy takes the contract route.', nonpo: 'This buy takes the invoice-only route.',
+    source: 'Agents source this buy.', people: 'This buy goes to your team.' };
   var st = { i: 0, c: 0, b: 0 }, timer = null, auto = !reduce, live = false;
   function cat() { return IND[st.i][3][st.c]; }
   function drawCats() {
-    cats.innerHTML = IND[st.i][3].map(function (c, j) { return '<button type="button" role="radio" aria-checked="' + (j === st.c) + '" data-c="' + j + '"><span class="g">' + c[1] + '</span>' + esc(c[0]) + '</button>'; }).join('');
+    cats.innerHTML = IND[st.i][3].map(function (c, j) { return '<button type="button" role="radio" aria-checked="' + (j === st.c) + '" data-c="' + j + '">' + esc(c[0]) + '</button>'; }).join('');
   }
   function drawChips() {
     [].forEach.call(lanes.children, function (l) { l.querySelector('.chips').innerHTML = ''; });
@@ -103,7 +108,7 @@
   }
   function resHTML(b) {
     var R = ROUTES.filter(function (r) { return r[0] === b[2]; })[0], people = b[2] === 'people';
-    return '<div class="top"><span><i></i>Route · ' + R[1] + '</span><span>' + money(b[1]) + '</span></div>' +
+    return '<div class="top"><span><i></i>' + ROUTE_LINE[b[2]] + '</span><span>' + money(b[1]) + '</span></div>' +
       /* text cuts (2 Dec): the "what happens" line is hidden where the lane above already says it (spendos2.css); phones hide the lane line, so they keep this one */
       '<h4>' + esc(b[0]) + '</h4><p class="ev">' + esc(b[3]) + '</p>' +
       /* plain-English fixes (2 Dec): one plain sentence that says what the limit is and what happens, not an "X · Y" label */

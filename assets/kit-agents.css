@@ -74,7 +74,7 @@ html.k-js [data-k]:not(.k-done) .ka-pt.hot.k-resolve > i{ background:var(--s300)
 .ka-dec .card .k-dh::before{ margin-top:9px; }
 .ka-dec .card .k-ev{ font-size:var(--fs-small); display:flex; gap:10px; }
 .ka-dec .card .k-ev::before{ content:""; width:5px; height:5px; margin-top:9px; background:var(--s600); flex:none; }
-.ka-dec .card .ka-rule{ font-family:var(--mono); font-size:var(--fs-mono); letter-spacing:.02em; line-height:1.5; color:var(--s400); padding:10px 12px; background:rgba(255,255,255,.05); border-radius:6px; }
+.ka-dec .card .ka-rule{ font-family:var(--display); font-size:var(--fs-small); line-height:1.5; color:var(--s300); padding:10px 12px; background:rgba(255,255,255,.05); border-radius:6px; }
 /* launch fix B13 (2 Dec): the card's outline is there from the first frame; on play the glass fills in, then its text */
 html.k-js .ka-dec [data-k]:not(.k-on) .card{ background:transparent; -webkit-backdrop-filter:none; backdrop-filter:none;
   box-shadow:inset 0 0 0 1px rgba(255,255,255,.24); }
@@ -89,9 +89,24 @@ html.k-js .ka-dec [data-k]:not(.k-on) .card > *{ opacity:0; translate:0 8px; }
   .ka-dec .card{ position:relative; right:auto; top:auto; translate:none; width:auto; }
 }
 
-/* launch fix B2 (2 Dec): a page left with one figure plate keeps the two-plate column width, not a full-width stretch */
-.k-figs.k-figs-one{ grid-template-columns:repeat(2,minmax(0,1fr)); }
-@media (max-width:900px){ .k-figs.k-figs-one{ grid-template-columns:1fr; } }
+/* launch fix B2 (2 Dec), redone for visual clarity A17 (2 Dec): a page left with one figure plate uses the full width.
+   With a "how it is counted" line, the figure sits on the left and the line beside it; without one, number, caption and chart share one row. */
+.k-figs.k-figs-one{ grid-template-columns:minmax(0,1fr); }
+@media (min-width:901px){
+  .k-figs-one .k-fig{ grid-template-columns:minmax(0,5fr) minmax(0,7fr); column-gap:48px; align-items:end; }
+  .k-figs-one .k-fig > *{ grid-column:1; }
+  .k-figs-one .k-fig > .how{ grid-column:2; grid-row:1 / span 2; align-self:end; margin:0; padding:4px 0 4px 32px; border-top:0; border-left:1px dashed var(--s300); max-width:46ch; }
+  .k-figs-one .k-fig:not(:has(.how)){ grid-template-columns:auto minmax(0,1fr) auto; column-gap:32px; }
+  .k-figs-one .k-fig:not(:has(.how)) > .k-fig-top{ display:contents; }
+  .k-figs-one .k-fig:not(:has(.how)) .n-xl{ grid-column:1; grid-row:1; }
+  .k-figs-one .k-fig:not(:has(.how)) > b{ grid-column:2; grid-row:1; align-self:end; padding-bottom:.55em; font-size:var(--fs-lead);
+    display:flex; align-items:center; gap:24px; }
+  .k-figs-one .k-fig:not(:has(.how)) > b::after{ content:""; flex:1; border-top:1px dashed var(--s300); }   /* a leader from the caption to its chart */
+  .k-figs-one .k-fig:not(:has(.how)) .k-mc{ grid-column:3; grid-row:1; align-self:end; margin-bottom:.4em; }
+}
+/* visual clarity A6: a person mark is 14px, not 8px, so its point moves to keep the icon centred on the line */
+.ka-int .fork.ka-p{ left:calc(63.5% - 7px); top:calc(77.6% - 7px); }   /* the coupling line runs at 77.6% */
+.ka-src .rel.ka-p{ left:calc(36% - 7px); top:calc(50% - 7px); }
 
 /* "Built so you can check it": one audit slip, like a till receipt */
 .ka-aud{ display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:24px; align-items:center; }
@@ -542,8 +557,8 @@ html.k-js [data-k]:not(.k-on) .ka-gn.on, html.k-js [data-k]:not(.k-on) .ka-gn.ho
 .ka-wk .wk-close{ grid-row:2; grid-column:1; }
 .ka-wcap{ margin-top:12px; font-size:var(--fs-small); color:var(--s800); }
 .wk-js [data-f]{ transition:opacity .5s var(--ease); }
-.wk-js [data-f].wk-later{ opacity:.2; }   /* launch fix B14e (2 Dec): was .12/.1; the scene's frame shows in step 1 */
-.wk-js .k-node[data-f].wk-later, .wk-js .k-line[data-f].wk-later{ opacity:.18; }
+.wk-js [data-f].wk-later{ opacity:0; }   /* visual clarity A16 (2 Dec): later parts are hidden until their step (their space is kept), so step 1 is a clean picture */
+.wk-js .k-node[data-f].wk-later, .wk-js .k-line[data-f].wk-later{ opacity:0; }
 @media (max-width:900px){
   .ka-wk .wk-side{ grid-template-columns:minmax(0,1fr); }
   .ka-wk .wk-frames{ grid-template-columns:minmax(0,1fr); }
@@ -595,3 +610,49 @@ html.k-js [data-k]:not(.k-on) .ka-gn.on, html.k-js [data-k]:not(.k-on) .ka-gn.ho
 .wk-js.ka-wk .wk-frames > li::before{ display:none; }   /* "Step n of N" in the controls says the position */
 /* text cuts (2 Dec): the loop scenes on agents.html and aiera.html lost the line under each step title; the stage is shorter to match */
 @media (min-width:901px){ .ka-ride .k-stage{ --k-h:340px; } .ka-loop .k-stage{ --k-h:380px; } }
+
+/* =========================================================================================== visual clarity (2 Dec) */
+/* reviews/visual-clarity-plan.md, package agents. The tag, the two icons and the replay button are parts.css; this block only places them. */
+/* a tag in a grid column keeps its own width; above a headline or lede the column's 24px gap is cut to 12px */
+:is(.shead, .split2) > .l > .ax-tag, .ka-slab > .ax-tag, .row > .ax-tag{ justify-self:start; }
+:is(.shead, .split2) > .l > .ax-tag + *{ margin-top:-12px; }
+.ka-slab > .ax-tag + b{ margin-top:4px; }
+@media (max-width:900px){ .ka-slab > .ax-tag{ padding:5px 6px 4px; letter-spacing:.04em; } }
+/* A3: the roster's right column holds the tag (or "Watches and advises" in words) */
+.row > .ax-tag{ align-self:center; }
+/* a fixed right column, so the tag's width (Judgment is longer than Freedom) no longer shifts each row's middle column */
+@media (min-width:641px){ .rows .row:has(> b.ax-ico-a){ grid-template-columns:minmax(0,4fr) minmax(0,7fr) 168px; }
+  .rows .row:has(> b.ax-ico-a) > :nth-child(3){ justify-self:end; } }
+@media (max-width:640px){ .row > .ax-tag{ margin-top:4px; } }
+/* A2: every one of the 60 names carries the agent icon; the filter and the key say which group it is in; the Negotiator stays orange */
+.amap .a i, .amap .a.run i, .amap .a.prep i, .amap .a.adv i{ width:14px; height:14px; border:0; background:currentColor;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill-rule='evenodd' d='M1.5 1.5h13v13h-13zM3 3v10h10V3zM6 6h4v4H6z'/%3E%3C/svg%3E") center/contain no-repeat; mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill-rule='evenodd' d='M1.5 1.5h13v13h-13zM3 3v10h10V3zM6 6h4v4H6z'/%3E%3C/svg%3E") center/contain no-repeat; }
+.amap .a.need i{ background:var(--hot); }
+.ka-key{ display:flex; flex-wrap:wrap; align-items:center; gap:12px 32px; margin:-12px 0 36px; padding:0; list-style:none; font-size:var(--fs-small); line-height:1.4; color:var(--s300); }
+.ka-key li{ display:inline-flex; align-items:center; gap:10px; }
+@media (max-width:640px){ .ka-key{ display:grid; gap:12px; } }
+/* A6, A9, A11: on a person's mark the person icon replaces the square, and takes its orange where the square was orange */
+.ka-pt.ka-p > i, .k-st.ka-p::before{ width:14px; height:14px; border:0; background:currentColor;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='4.75' r='3'/%3E%3Cpath d='M2 15v-1.5a6 4.75 0 0 1 12 0V15z'/%3E%3C/svg%3E") center/contain no-repeat; mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='4.75' r='3'/%3E%3Cpath d='M2 15v-1.5a6 4.75 0 0 1 12 0V15z'/%3E%3C/svg%3E") center/contain no-repeat; }
+.ka-pt.ka-p.hot > i, .k-st.ka-p.k-o::before{ background:var(--blaze); }
+html.k-js [data-k]:not(.k-done) .ka-pt.ka-p.hot.k-resolve > i, html.k-js [data-k]:not(.k-done) .k-st.ka-p.k-o.k-resolve::before{ background:var(--s500); }
+@media (max-width:640px){
+  .ka-stack .ka-pt.ka-p > i{ display:block; }
+  .ka-stack .ka-pt.ka-p::before{ background:var(--s1500); border-color:var(--s1500); }   /* the line's marker stays ink: one orange mark */
+}
+/* A11: the ledger's "learned from" cell and the readers' heading */
+.ka-learn .led .src .ax-ico-p{ white-space:nowrap; }
+/* replay button room on the phone: the award scenarios start below it */
+@media (max-width:640px){
+  .ka-awd .k-stage.ka-stack, .ka-pol .k-stage.ka-stack, .ka-wk .k-sto .k-stage{ padding-top:64px; }
+  .ka-awd .k-stage.ka-stack > .ka-vl, .ka-pol .k-stage.ka-stack > .ka-vl{ top:64px; }
+}
+/* replay button room (visual clarity, 2 Dec): the 44px button sits 4px inside each scene's top-right corner, so the card that
+   sat in that corner moves clear of it. Lines that end at a moved card's left edge now end under it. */
+@media (max-width:1100px){ .k-hobj.ai .ka-ch:has(.ka-wave){ top:14% !important; } }   /* the voice note (inline top 5%) sits below the button */
+@media (min-width:901px) and (max-width:1366px){ .ka-int .po{ left:68%; width:25.5%; } .ka-bid .sheet{ left:51%; width:42%; } }
+@media (min-width:901px) and (max-width:1100px){ .ka-dec .card{ top:calc(50% + 24px); } }
+.ka-ana .k-stage{ padding-top:60px; }
+@media (max-width:640px){
+  .ka-learn .k-stage, .ka-ana .k-stage, .ka-q .k-stage, .ka-loop .k-stage{ padding-top:60px; }
+}

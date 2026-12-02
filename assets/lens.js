@@ -167,10 +167,10 @@
       var ct = p.reduce(function (s, x) { return s + x.today * x.cost; }, 0), ca = p.reduce(function (s, x) { return s + x.after * x.cost; }, 0);
       var teams = ['Business', 'Procurement', 'Quality', 'Legal', 'Finance'].filter(function (tm) { return p.some(function (x) { return x.team === tm; }); });
       h = head(I, c, Math.round(t) + ' people’s time, ' + usd(ct) + ' a year. <span class="t3">' + Math.round(a) + ' with SpendOS.</span>', 'Who works on ' + esc(lcw(c.name)) + ' today, in full-time equivalents, and what agents take off them. Cost with SpendOS: ' + usd(ca) + '.') +
-        '<div class="ln-org"><div class="own"><span class="micro">Owner</span><b>Head of procurement</b></div><div class="teams">' + teams.map(function (tm) {
+        '<div class="ln-org"><div class="own"><span class="micro">Owner</span><b class="ax-ico-p">Head of procurement</b></div><div class="teams">' + teams.map(function (tm) {
           return '<div class="tm"><span class="micro">' + tm + '</span>' + p.filter(function (x) { return x.team === tm; }).map(function (x) {
-            return '<div class="rl"><b>' + esc(x.role) + '</b><span class="ft data">' + fte(x.today) + ' <span aria-hidden="true">→</span><span class="sr">to</span> <strong>' + fte(x.after) + '</strong> FTE</span>' +
-              '<span class="bs">' + Math.round(x.share * 100) + '% of the work · ~' + usd(x.cost) + ' each</span><span class="bs tk"><span>Agents take:</span> ' + esc(lc(x.agentsTake)) + '</span></div>';
+            return '<div class="rl"><b class="ax-ico-p">' + esc(x.role) + '</b><span class="ft data">' + fte(x.today) + ' <span aria-hidden="true">→</span><span class="sr">to</span> <strong>' + fte(x.after) + '</strong> FTE</span>' +
+              '<span class="bs">' + Math.round(x.share * 100) + '% of the work, about ' + usd(x.cost) + ' each</span><span class="bs tk"><span class="ax-ico-a">Agents take:</span> ' + esc(lc(x.agentsTake)) + '</span></div>';
           }).join('') + '</div>';
         }).join('') + '</div></div>' +
         '<p class="bs ft-n">Full-time equivalents: the share of each person’s year spent on this category. Costs are fully loaded annual costs.</p>';

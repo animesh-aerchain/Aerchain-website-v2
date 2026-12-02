@@ -93,5 +93,21 @@
       so.observe(stage);
     } else { inView = true; start(); }
     render(false);
+
+    // visual clarity A13 (2 Dec): one replay button on the scene (parts.js AER.replay). It goes back to step 1, plays the
+    // walkthrough again from there and replays the scene's own motion (kit.js AER.kplay). It never scrolls the page.
+    // walk.js runs before kit.js on lab.html, so this call owns the button; if kit.js ever runs first, its button also restarts the steps.
+    function restart() {
+      clearInterval(timer); timer = null;
+      i = 0; playing = true; hold = false;
+      render(false);
+      if (window.AER && window.AER.kplay && stageEl.hasAttribute("data-k")) window.AER.kplay(stageEl);
+      start();
+    }
+    var stageEl = w.querySelector(".k-stage");
+    if (stageEl && window.AER) {
+      if (stageEl._axrp) stageEl._axrp.addEventListener("click", function () { clearInterval(timer); timer = null; i = 0; playing = true; hold = false; render(false); start(); });
+      else if (window.AER.replay) window.AER.replay(stageEl, restart);
+    }
   });
 })();

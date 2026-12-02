@@ -377,3 +377,49 @@ html.k-js .ki-ways:not(.k-done) .ki-wl .you.hot i{ background:var(--s50); border
 
 /* ---- text cuts (2 Dec): one link to the pack under the three lanes */
 .ki-ways .ki-more{ margin-top:28px; }
+
+/* ---- visual clarity (2 Dec): industry pages and cg-pack (plan I5, I8, I10, I11, I12, I13) */
+/* I5: the hero decision line is a 15px sentence with the person icon; the icon takes the orange the square had, when the scene settles */
+.ki-call{ font:400 15px/1.4 var(--display); letter-spacing:0; text-transform:none; color:var(--s900); gap:4px 6px; }
+.ki-call span + span{ color:var(--s1500); font-weight:500; }
+.ki-call.ax-ico-p::before{ margin-right:2px; background:var(--blaze); transition:background-color .4s var(--ease); }
+html.k-js [data-k]:not(.k-done) .ki-call.ax-ico-p::before{ background:var(--s900); }
+/* I8: the four notes stand straight, in one row of equal height, bottoms aligned; the help line under each is one size and one colour */
+.ki-clips .k-stage{ grid-template-columns:repeat(4,minmax(0,1fr)); align-items:stretch; }
+.ki-clip, .ki-clip:nth-child(n){ margin-top:0; grid-template-rows:1fr auto; align-content:stretch; }
+.ki-paper{ rotate:0deg; display:flex; flex-direction:column; }
+.ki-paper .ki-src{ margin-top:auto; }
+.ki-paper .ki-big{ align-self:flex-start; }
+.ki-clip .ki-pin, .ki-clip:nth-child(n) .ki-pin{ rotate:-2deg; left:50%; }
+.ki-help, .ki-help b{ font-size:var(--fs-small); font-weight:400; color:var(--s900); }
+@media (max-width:1100px){ .ki-clips .k-stage{ grid-template-columns:1fr 1fr; } .ki-clip:nth-child(2n){ margin-top:0; } }
+@media (max-width:640px){ .ki-clips .k-stage{ grid-template-columns:1fr; } .ki-clip:nth-child(odd) .ki-paper, .ki-clip:nth-child(even) .ki-paper{ margin-left:0; margin-right:0; } }
+/* I10: agent and person icons on the three lines and in the key (the icon replaces the square) */
+.ki-wl i, .ki-wl .you i{ display:grid; place-items:center; width:16px; height:16px; margin-top:-1px; background:var(--s50); border:0; box-shadow:0 0 0 3px var(--s50); color:var(--s1500); }
+.ki-wl i .ax-ico{ width:15px; height:15px; }
+.ki-wl .you.hot i{ background:var(--s50); color:var(--blaze); transition:color .4s var(--ease); }
+html.k-js .ki-ways:not(.k-done) .ki-wl .you.hot i{ background:var(--s50); color:var(--s1500); }
+.ki-key{ color:var(--s900); }
+.ki-key span{ gap:0; }
+.ki-key span::before{ color:var(--s1500); }
+.ki-cats{ color:var(--s900); }
+/* I11: the flow steps say who acts in sentence case, with an agent or person icon on the rail */
+.pk-fs .tg{ font:500 var(--fs-small)/1.3 var(--display); letter-spacing:0; text-transform:none; color:var(--s300); }
+.pk-fs .nd.nd-a, .pk-fs .nd.nd-p{ display:grid; place-items:center; width:16px; height:16px; margin:0 0 0 -2px; border:0; background:#1B1B19; color:var(--s500); transition:color .3s; }
+.pk-fs .nd .ax-ico{ width:15px; height:15px; }
+.pk-fs{ grid-template-columns:12px 1fr; }
+.pk-flow[data-step="1"] .pk-fs:nth-of-type(-n+1) .nd, .pk-flow[data-step="2"] .pk-fs:nth-of-type(-n+2) .nd, .pk-flow[data-step="3"] .pk-fs:nth-of-type(-n+3) .nd, .pk-flow[data-step="4"] .pk-fs .nd{ color:var(--s50); }
+.pk-flow[data-step="4"] .pk-fs.last .nd.nd-a, .pk-flow[data-step="4"] .pk-fs.last .nd.nd-p{ background:#1B1B19; color:#FF6D2E; }
+.pk-flow[data-step="4"] .pk-fs.last .tg{ color:var(--s50); }
+.ki-pk .pk-flow .nd.nd-a, .ki-pk .pk-flow .nd.nd-p{ background:#161615; }
+/* I12: the replay sits bottom-left of the drawing; the pull slider moves to its right */
+.ki-pk .pk-stage.pk-has-rp .pk-pull{ left:64px; }
+@media (max-width:640px){ .ki-pk .pk-stage.pk-has-rp .pk-pull{ left:56px; } }
+/* I13: the three ways as names with their share; the picked way lists its parts underneath */
+.ki-pk #pk-lanes{ display:block; padding:14px 16px 16px; }
+.pk-ways{ display:flex; flex-wrap:wrap; gap:4px 22px; margin:0 0 12px; border-bottom:1px solid var(--s100); }
+.pk-ways .pk-lh{ display:inline-block; width:auto; min-height:44px; padding:10px 0 9px; margin-bottom:-1px; border-bottom:2px solid transparent; font:400 var(--fs-small)/1.35 var(--display); color:var(--s800); text-align:left; }
+.pk-ways .pk-lh b{ font:500 var(--fs-small)/1.35 var(--display); color:var(--s1500); }
+.pk-ways .pk-lh:hover{ color:var(--s1500); }
+.pk-ways .pk-lh.on{ color:var(--s1500); border-bottom-color:var(--s1500); }
+@media (max-width:640px){ .pk-ways{ flex-direction:column; gap:0; border-bottom:0; } .pk-ways .pk-lh{ border-bottom:1px solid var(--s100); padding-left:10px; margin:0; } .pk-ways .pk-lh.on{ border-bottom-color:var(--s100); box-shadow:inset 2px 0 0 var(--s1500); } }

@@ -11,20 +11,18 @@
 .pm-note.end{ fill:var(--s50); font-weight:500; }
 .pm-note.st{ fill:var(--s300); font-size:14px; }
 .pm-note.st.ag{ fill:var(--s50); font-size:15px; font-weight:600; }
-.pm-replay{ position:absolute; top:16px; right:16px; width:36px; height:36px; display:grid; place-items:center; border-radius:999px; color:var(--s400); box-shadow:inset 0 0 0 1px rgba(255,255,255,.18); transition:color .25s var(--ease), box-shadow .25s var(--ease), transform .5s var(--ease); z-index:2; }
-.pm-replay svg{ width:18px; height:18px; }
-.pm-replay:hover, .pm-replay:focus-visible{ color:var(--s50); box-shadow:inset 0 0 0 1px rgba(255,255,255,.5); }
-.pm-replay:active{ transform:rotate(-120deg); }
-@media (max-width:700px){ .pm-replay{ top:10px; right:10px; width:32px; height:32px; } }
 
 /* Three changes: Freedom, Judgment, Foresight */
 .chg-i button{ grid-template-columns:12px minmax(0,1fr) auto; }
-.chg-i .kw{ font:500 12px/1 var(--mono); letter-spacing:.1em; text-transform:uppercase; color:var(--s800); padding:6px 8px; box-shadow:inset 0 0 0 1px var(--s300); align-self:center; transition:color .3s var(--ease), background .3s var(--ease), box-shadow .3s var(--ease); }
-.chg-i.on .kw{ background:var(--s1500); color:var(--s50); box-shadow:none; }
 
 /* Mock decision cards on Home: options shown as a static line, not buttons */
-.dec .opts{ font:500 12px/1.4 var(--mono); letter-spacing:.08em; text-transform:uppercase; color:var(--s400); }
+/* visual clarity (2 Dec, C3): the card's lines are sentences in the body font; "You decide" is a 15px line with the person icon */
+.dec .opts{ font:400 var(--fs-small)/1.45 var(--display); letter-spacing:0; text-transform:none; color:var(--s300); }
 .dec .opts b{ color:var(--s50); font-weight:500; }
+.asks .dec .vc-top{ font:500 var(--fs-small)/1.4 var(--display); letter-spacing:0; text-transform:none; }
+.asks .dec .vc-top span:first-child{ align-items:flex-start; }
+.asks .dec .vc-top .sq{ margin-top:6px; }
+.asks .dec .vc-ev{ font:400 var(--fs-small)/1.45 var(--display); letter-spacing:0; }
 
 /* Industry picker: icons that open into their name on hover, focus or selection */
 .iw-inds{ gap:10px; max-width:none; }
@@ -51,3 +49,38 @@
 /* iPad and tablets (1 Dec): the hero signal tag sizes to its text, so it can be kept inside the screen */
 .hero .htag{ width:max-content; max-width:calc(100% - 32px); }
 .hero .htag em{ white-space:normal; }
+
+/* ---- visual clarity (2 Dec): Home, reviews/visual-clarity-plan.md package core ---- */
+/* C2: Knowledge Hub feed: three cards (two on phones), the Foresight tag beside the feed heading */
+#kh .kh-list{ min-height:0; }
+#kh .kh-fh{ display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px; margin-bottom:16px; }
+#kh .kh-fh .kh-h{ margin-bottom:0; }
+@media (max-width:640px){ #kh .kh-card:nth-child(n+3){ display:none; } }
+/* C1: the actor lines' icons sit in the line's own colour; the actor's name stays bold */
+#kh .kh-card .nx span{ line-height:1.4; }
+/* C10: the industry card is the headline and the button, centred, with no picture */
+.iw-go.vc-go{ grid-template-rows:none; grid-template-columns:minmax(0,1fr); align-content:center; }
+.iw-go.vc-go .in{ align-content:center; padding:32px 28px; }
+@media (max-width:1100px){ .iw-grid .iw-go.vc-go{ grid-template-columns:minmax(0,1fr); } }
+/* C11: every industry shows its name under its icon, 12px; two rows on phones */
+#iw .iw-inds{ display:grid; grid-template-columns:repeat(11, minmax(0,1fr)); gap:4px; max-width:none; flex:1 1 100%; overflow:visible; margin:0; padding:0; }
+#iw .iw-inds button, #iw .iw-inds button:hover{ display:grid; justify-items:center; align-content:start; gap:8px; width:auto; min-width:0; height:auto; min-height:44px;
+  padding:4px 2px 6px; border-radius:0; background:none; box-shadow:none; color:var(--s400); white-space:normal; }
+#iw .iw-inds button svg, #iw .iw-inds button:hover svg, #iw .iw-inds button[aria-checked=true] svg{ width:20px; height:20px; margin:0; padding:12px; box-sizing:content-box; border-radius:999px;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.16); transition:background .25s var(--ease), box-shadow .25s var(--ease), color .25s var(--ease); }
+#iw .iw-inds button .nm, #iw .iw-inds button:hover .nm, #iw .iw-inds button[aria-checked=true] .nm{ display:block; max-width:none; opacity:1; padding:0; font-size:12px; line-height:1.25; font-weight:500; text-align:center; overflow-wrap:normal; }
+#iw .iw-inds button:hover{ color:var(--s50); }
+#iw .iw-inds button:hover svg{ box-shadow:inset 0 0 0 1px rgba(255,255,255,.4); }
+#iw .iw-inds button[aria-checked=true]{ color:var(--s50); background:none; }
+#iw .iw-inds button[aria-checked=true] svg{ background:var(--s50); color:var(--s1500); box-shadow:none; }
+#iw .iw-inds button:focus-visible{ outline:2px solid var(--s50); outline-offset:2px; }
+#iw .iw-inds button .nm{ white-space:normal; }
+@media (max-width:1100px){ #iw .iw-inds{ grid-template-columns:repeat(6, minmax(0,1fr)); row-gap:12px; } }
+/* phones: two rows that scroll sideways, each name whole */
+@media (max-width:700px){
+  #iw .iw-inds{ grid-template-columns:none; grid-template-rows:repeat(2, auto); grid-auto-flow:column; grid-auto-columns:92px; gap:12px 2px;
+    overflow-x:auto; margin:0 calc(-1 * var(--gutter)); padding:0 var(--gutter) 4px; scrollbar-width:none; overscroll-behavior-x:contain; }
+  #iw .iw-inds::-webkit-scrollbar{ display:none; }
+}
+/* C7: on phones and tablets the decision card ends the agents block, so the thread's replay control sits under it, not on it */
+@media (max-width:1000px){ .kp-agw{ padding-bottom:56px; } }

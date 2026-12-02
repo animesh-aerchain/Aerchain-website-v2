@@ -23,16 +23,11 @@
     var WAIT = [10, 15, 2];
     var STEPS = ['Request read', 'Matched to the contract', 'Policy and budget checked', 'Supplier confirmed', 'Ordered on day 1'];
     var chart = PM.querySelector('.pm-chart'), svg = chart.querySelector('svg'), played = false, raf = 0;
-    if (!reduce) {
-      var rb = document.createElement('button');
-      rb.type = 'button'; rb.className = 'pm-replay'; rb.setAttribute('aria-label', 'Replay the animation'); rb.title = 'Replay';
-      rb.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3"/><path d="M4.5 4.5v4h4"/></svg>';
-      chart.appendChild(rb);
-      rb.addEventListener('click', function () { cancelAnimationFrame(raf); played = false; PM._at(0); play(); });
-    }
+    // replay: the shared control from parts.js (visual clarity plan S6)
+    if (!reduce && window.AER && AER.replay) AER.replay(chart, function () { cancelAnimationFrame(raf); played = false; PM._at(0); play(); }, { dark: true });
     function build() {
       var W = Math.max(300, chart.clientWidth - (innerWidth < 900 ? 24 : 64)), mob = W < 620, vs = W < 1000;
-      var lx = mob ? 84 : 132, x1 = W - (mob ? 4 : 8), gap = mob ? 40 : 46, top = mob ? 52 : 48;
+      var lx = mob ? 100 : 132, x1 = W - (mob ? 4 : 8), gap = mob ? 40 : 46, top = mob ? 52 : 48;
       var X = function (d) { return lx + (x1 - lx) * d / 18; };
       var tight = (x1 - lx) * 2 / 18 < 125;
       var Y = function (i) { return top + i * gap; };
@@ -47,20 +42,27 @@
         txt(g, X(d), top - 36, d === 0 ? (mob ? '0' : 'Day 0') : d === 18 ? (mob ? '18' : 'Day 18') : '' + d, 'pm-ax', d === 0 ? 'start' : d === 18 ? 'end' : 'middle');
       });
       txt(g, 0, top - 36, 'Today', 'pm-grp');
+      /* visual clarity (2 Dec, C13): a person icon before each person's lane, the agent icon before SpendOS (12px, the label's colour) */
+      function who(y, agent, cls) {
+        var ic = el('g', { 'class': cls, transform: 'translate(0 ' + (y - 6) + ') scale(.75)', 'aria-hidden': 'true' }, g);
+        if (agent) el('path', { 'fill-rule': 'evenodd', d: 'M1.5 1.5h13v13h-13zM3 3v10h10V3zM6 6h4v4H6z' }, ic);
+        else { el('circle', { cx: 8, cy: 4.75, r: 3 }, ic); el('path', { d: 'M2 15v-1.5a6 4.75 0 0 1 12 0V15z' }, ic); }
+      }
       LANES.forEach(function (n, i) {
         el('line', { x1: lx, x2: x1, y1: Y(i), y2: Y(i), stroke: 'rgba(255,255,255,.08)' }, g);
-        txt(g, 0, Y(i) + 5, n, 'pm-lane-l');
+        who(Y(i), false, 'pm-lane-l'); txt(g, 18, Y(i) + 5, n, 'pm-lane-l');
       });
       el('line', { x1: 0, x2: x1, y1: yS, y2: yS, stroke: 'rgba(255,255,255,.14)' }, g);
       /* the SpendOS lane: a lit band, so it reads as clearly as the five lanes above */
       el('rect', { x: lx, y: yA - 18, width: x1 - lx, height: 36, fill: 'rgba(255,255,255,.035)' }, g);
-      txt(g, 0, yA + 6, 'SpendOS', 'pm-lane-l sp');
+      who(yA, true, 'pm-lane-l sp'); txt(g, 18, yA + 6, 'SpendOS', 'pm-lane-l sp');
       /* the old path: horizontal = sitting with someone, vertical = a hand-off */
       var d = 'M' + X(E[0][0]) + ' ' + Y(E[0][1]), pts = [[X(E[0][0]), Y(E[0][1])]];
       for (var i = 1; i < E.length; i++) { d += ' H' + X(E[i][0]); pts.push([X(E[i][0]), Y(E[i - 1][1])]); if (E[i][1] !== E[i - 1][1]) { d += ' V' + Y(E[i][1]); pts.push([X(E[i][0]), Y(E[i][1])]); } }
       var path = el('path', { d: d, fill: 'none', stroke: 'var(--s400)', 'stroke-width': 1.5, 'stroke-linejoin': 'round' }, g);
       var wait = el('line', { x1: X(WAIT[0]), x2: X(WAIT[1]), y1: Y(WAIT[2]), y2: Y(WAIT[2]), stroke: 'var(--hot)', 'stroke-width': 3, opacity: 0 }, g);
-      var waitT = txt(g, X((WAIT[0] + WAIT[1]) / 2), Y(WAIT[2]) - 12, mob ? '5 days waiting' : 'Waiting on a second approver, 5 days', 'pm-note sig', 'middle'); waitT.style.opacity = 0;
+      /* visual clarity (2 Dec, C9): on phones the wait note sits under its orange segment, clear of "Ordered" */
+      var waitT = txt(g, X((WAIT[0] + WAIT[1]) / 2), Y(WAIT[2]) + (mob ? 16 : -12), mob ? '5 days waiting' : 'Waiting on a second approver, 5 days', 'pm-note sig', 'middle'); waitT.style.opacity = 0;
       var nodes = [], notes = [];
       E.forEach(function (e, i) {
         var n = el('rect', { x: X(e[0]) - 4, y: Y(e[1]) - 4, width: 8, height: 8, fill: 'var(--s1400)', stroke: 'var(--s50)', 'stroke-width': 1 }, g); n.style.opacity = 0; nodes.push(n);
@@ -171,20 +173,23 @@
     var list = KH.querySelector('.kh-list'), n = 0, clock = 9 * 60 + 2;
     function card(s, isNew) {
       var hh = Math.floor(clock / 60), mm = clock % 60; clock += 7 + (n * 5) % 13;
-      return '<article class="kh-card' + (isNew ? ' new' : '') + '"><div class="top"><span class="kind"><i></i>' + esc(s[0]) + '</span><span class="t">' + (hh < 10 ? '0' : '') + hh + ':' + (mm < 10 ? '0' : '') + mm + '</span></div>' +
-        '<p>' + esc(s[1]) + '</p><div class="nx"><span><b>Agent</b> ' + esc(s[2]) + '</span><span><b>' + esc(s[3]) + '</b> ' + esc(s[4]) + '</span></div></article>';
+      /* visual clarity (2 Dec, C1, C2): no clock time on the card; the agent icon and the person icon start the two actor lines */
+      return '<article class="kh-card' + (isNew ? ' new' : '') + '"><div class="top"><span class="kind"><i></i>' + esc(s[0]) + '</span></div>' +
+        '<p>' + esc(s[1]) + '</p><div class="nx"><span class="ax-ico-a"><b>Agent</b> ' + esc(s[2]) + '</span><span class="ax-ico-p"><b>' + esc(s[3]) + '</b> ' + esc(s[4]) + '</span></div></article>';
     }
-    var init = '';
-    for (var i = 3; i >= 0; i--) { n = i; init = card(S[i], false) + init; }
-    clock = 9 * 60 + 2; list.innerHTML = ''; [3, 2, 1, 0].forEach(function (k) { n = k; list.insertAdjacentHTML('afterbegin', card(S[k], false)); });
-    n = 4; list.firstElementChild.classList.add('new');
+    /* visual clarity (2 Dec, C2): three cards on show, not four (two on phones, home3.css) */
+    function seed() {
+      clock = 9 * 60 + 2; list.innerHTML = ''; [2, 1, 0].forEach(function (k) { n = k; list.insertAdjacentHTML('afterbegin', card(S[k], false)); });
+      n = 3; list.firstElementChild.classList.add('new');
+      var c2 = list.querySelectorAll('.kh-card')[2]; if (c2) c2.classList.add('old');
+    }
+    seed();
     function push() {
       list.querySelectorAll('.kh-card.new').forEach(function (c) { c.classList.remove('new'); });
       list.insertAdjacentHTML('afterbegin', card(S[n % S.length], true)); n++;
-      var cs = list.querySelectorAll('.kh-card'); if (cs.length > 4) cs[cs.length - 1].remove();
-      cs = list.querySelectorAll('.kh-card'); cs.forEach(function (c, i) { c.classList.toggle('old', i === 3); });
+      var cs = list.querySelectorAll('.kh-card'); if (cs.length > 3) cs[cs.length - 1].remove();
+      cs = list.querySelectorAll('.kh-card'); cs.forEach(function (c, i) { c.classList.toggle('old', i === 2); });
     }
-    list.querySelectorAll('.kh-card')[3] && list.querySelectorAll('.kh-card')[3].classList.add('old');
     /* launch (2 Dec): every card is as tall as the tallest signal at this width, so the list never changes height */
     function fitCards() {
       var c0 = list.querySelector('.kh-card'); if (!c0) return; list.style.removeProperty('--kh-min');
@@ -199,7 +204,13 @@
     }
     fitCards(); addEventListener('resize', fitCards); document.fonts && document.fonts.ready.then(fitCards);
     /* launch (2 Dec): slower, and six pushes only, then the list rests */
-    if (!reduce) { var tm = 0, pushes = 0; onView(KH, function (v) { clearInterval(tm); if (v && pushes < 6) tm = setInterval(function () { push(); if (++pushes >= 6) clearInterval(tm); }, 7000); }, .25); }
+    if (!reduce) {
+      var tm = 0, pushes = 0, khVis = false;
+      var run = function () { clearInterval(tm); if (khVis && pushes < 6) tm = setInterval(function () { push(); if (++pushes >= 6) clearInterval(tm); }, 7000); };
+      onView(KH, function (v) { khVis = v; run(); }, .25);
+      /* visual clarity (2 Dec, C6): replay puts the list back on its first three cards and restarts the feed */
+      if (window.AER && AER.replay) AER.replay(KH, function () { clearInterval(tm); seed(); fitCards(); pushes = 0; khVis = true; run(); }, { dark: true });
+    }
   })();
 
   /* ---------------- 6 · Testimonials ---------------- */
@@ -312,8 +323,8 @@
       /* text cuts (2 Dec): the "Agents take ..." line under each role is gone; role and FTE stay */
       IW.querySelector('.iw-roles').innerHTML = m.roles.map(function (r) { return '<div><b>' + esc(r.role) + '</b><em>' + Math.round(r.freed) + ' FTE</em></div>'; }).join('');
       var go = IW.querySelector('.iw-go'); go.href = pg;
-      var img = go.querySelector('img'), src = 'assets/thumbs/home-' + PAGE[I.id] + '.jpg'; if (img.getAttribute('src') !== src) img.setAttribute('src', src);
-      img.alt = 'The ' + nm.toLowerCase() + ' page on this site';
+      var img = go.querySelector('img'), src = 'assets/thumbs/home-' + PAGE[I.id] + '.jpg';
+      if (img) { if (img.getAttribute('src') !== src) img.setAttribute('src', src); img.alt = 'The ' + nm.toLowerCase() + ' page on this site'; }
       go.querySelector('h3').textContent = 'See how SpendOS works in ' + nm.toLowerCase() + '.';
       /* text cuts (2 Dec): the card's two bullets are gone (the <ul> left the page in build/depth_polish.py) */
       go.querySelector('.btn').innerHTML = 'Explore ' + esc(nm.toLowerCase()) + ' <span class="ar">→</span>';

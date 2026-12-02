@@ -54,11 +54,17 @@
     scenes.forEach(function (s) { io.observe(s); });
   }
 
-  // replay button (scenes longer than 4s)
-  [].forEach.call(document.querySelectorAll('.k-replay'), function (b) {
-    b.addEventListener('click', function () {
-      var s = b.closest('[data-k]'); if (!s) return;
-      reset(s); requestAnimationFrame(function () { play(s); });
+  // replay (visual clarity plan S5, 2 Dec): every kit scene that moves gets the shared control from parts.js.
+  // data-rp on a scene: "bl" puts it bottom-left; "dark" or "light" forces its look (for example data-rp="bl dark").
+  window.AER = window.AER || {};
+  window.AER.kplay = function (s) { reset(s); requestAnimationFrame(function () { play(s); }); };
+  if (!RM && window.AER.replay) scenes.forEach(function (s) {
+    if (s.matches('a, button, .k-figs')) return;                                       // links, filter chips, figure rows
+    if (!s.querySelector('.k-rise, .k-draw, .k-settle, .k-resolve, .k-fade')) return;  // nothing moves
+    var rp = (s.getAttribute('data-rp') || '').split(/\s+/);
+    window.AER.replay(s, function () { window.AER.kplay(s); }, {
+      pos: rp.indexOf('bl') > -1 ? 'bl' : '',
+      dark: rp.indexOf('dark') > -1 ? true : rp.indexOf('light') > -1 ? false : null
     });
   });
 

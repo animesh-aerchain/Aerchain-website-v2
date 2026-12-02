@@ -300,36 +300,22 @@ html.k-js .k-cst [data-k]:not(.k-on) .k-mark{ opacity:0; }
 .k-hobj.in .k-plate.steel{ box-shadow:inset 1px 1px 0 rgba(255,255,255,.22); filter:drop-shadow(2px 4px 4px rgba(0,0,0,.35)) drop-shadow(10px 30px 26px rgba(0,0,0,.5)); }
 @media (max-width:640px){ .k-hobj.in{ --k-hh-m:360px; } .k-hobj.in .k-plate{ height:60px; } }
 
-/* section 2: seven systems land on one SpendOS layer; your ERP lies under it */
+/* section 2: one SpendOS layer; your ERP lies under it (visual clarity P7, 2 Dec: the floating connector labels went; the list below names them) */
 .k-layer{ display:grid; gap:40px; }
-.k-layer .k-stage{ --k-h:520px; }
-.k-layer .k-plate.sp{ --px:4%; --pw:86%; --py:37%; }
-.k-layer .k-plate.erp{ --px:9%; --pw:86%; --py:80%; }
-.k-taps{ position:absolute; left:8%; right:13%; top:40px; height:calc(37% - 62px); margin:0; padding:0; list-style:none; display:flex; justify-content:space-between; z-index:1; }
-.k-taps li{ position:relative; display:flex; flex-direction:column; align-items:center; gap:0; width:0; }
-.k-taps li span{ white-space:nowrap; font-size:var(--fs-small); color:var(--s900); display:inline-flex; align-items:center; gap:8px; }
-.k-taps li span::before{ content:""; width:8px; height:8px; border:1px solid var(--s900); background:var(--s100); flex:none; }
-.k-taps li::after{ content:""; flex:1; width:1.5px; margin-top:8px; background:var(--s400); transform-origin:50% 0; transition:transform .8s var(--ease); transition-delay:calc(var(--i,0) * 80ms + .2s); }
-.k-taps li:nth-child(even){ padding-top:30px; }
-html.k-js [data-k]:not(.k-on) .k-taps li::after{ transform:scaleY(0); }
+.k-layer .k-stage{ --k-h:400px; }
+.k-layer .k-plate.sp{ --px:4%; --pw:86%; --py:16%; }
+.k-layer .k-plate.erp{ --px:9%; --pw:86%; --py:72%; }
 .k-layer .k-side.wide{ display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:24px; align-items:start; }
 .k-layer .k-side.wide .k-sys{ grid-column:1 / span 8; display:grid; grid-template-columns:1fr 1fr; column-gap:32px; border-top:0; }
 .k-layer .k-side.wide .k-sys li{ border-top:1px solid var(--s300); border-bottom:0; }
 .k-layer .k-side.wide .k-trust{ grid-column:10 / span 3; display:grid; gap:14px; padding-top:16px; border-top:1px solid var(--s300); }
 .k-layer .k-side.wide .k-trust p{ color:var(--s900); }
-@media (max-width:1100px){ .k-taps li span{ font-size:var(--fs-mono); font-family:var(--mono); letter-spacing:.02em; } }
 @media (max-width:900px){
   .k-layer .k-side.wide .k-sys{ grid-column:1 / -1; } .k-layer .k-side.wide .k-trust{ grid-column:1 / -1; }
-  .k-taps{ left:11%; right:14%; }
-  .k-taps li:nth-child(odd) span{ translate:0 0; }
 }
 @media (max-width:640px){
-  .k-layer .k-stage{ --k-h-m:460px; }
-  .k-taps{ left:20px; right:20px; top:24px; height:auto; display:grid; grid-template-columns:1fr 1fr; gap:10px 12px; }
-  .k-taps li{ width:auto; align-items:flex-start; padding-top:0 !important; }
-  .k-taps li::after{ display:none; }
-  .k-layer .k-plate.sp{ --py:36%; --px:4%; --pw:84%; }
-  .k-layer .k-plate.erp{ --py:82%; }
+  .k-layer .k-stage{ --k-h-m:340px; }
+  .k-layer .k-plate.sp{ --px:4%; --pw:84%; }
   .k-layer .k-side.wide .k-sys{ grid-template-columns:1fr; }
 }
 
@@ -488,3 +474,34 @@ html.k-js .k-gates.deep [data-k]:not(.k-on) .k-gate{ opacity:0; }
 
 /* text cuts (2 Dec): agent rows lost their description, so the name takes the full row instead of a narrow first column */
 .agents-in .rows .row:not(:has(> p)){ grid-template-columns:1fr; }
+
+/* ---- visual clarity (2 Dec): reviews/visual-clarity-plan.md, package products ---- */
+:root{ --k-person:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='4.75' r='3'/%3E%3Cpath d='M2 15v-1.5a6 4.75 0 0 1 12 0V15z'/%3E%3C/svg%3E"); }
+/* P1: breadcrumb and its Freedom / Judgment tag share one row; the tag ends the row (kept beside the crumb, so it never runs onto the hero photo) */
+.k-crumbrow{ display:flex; align-items:center; gap:12px 24px; flex-wrap:wrap; }
+/* P3: a person's mark in a scene is the person icon, in the orange the square had (grey until the scene resolves, as before) */
+.k-tob .award .k-sig .k-st::before, .k-rnd .k-node.ho::before{ width:14px; height:14px; border:0;
+  -webkit-mask:var(--k-person) center/contain no-repeat; mask:var(--k-person) center/contain no-repeat; }
+.k-rnd .k-node.ho::before{ left:-7px; top:-7px; }
+/* "You close" names the reader: the person icon in the text colour */
+.k-ax li:last-child::before{ content:""; display:inline-block; width:14px; height:14px; margin-right:6px; vertical-align:-2px; background:currentColor;
+  -webkit-mask:var(--k-person) center/contain no-repeat; mask:var(--k-person) center/contain no-repeat; }
+/* P2: implementation's gates are joint work with no single actor: no agent or person icon on those steps */
+ol.k-steps.k-noact > li > h3::before, ol.k-steps.k-noact > li > .k-h::before, ol.k-steps.k-noact > li > .k-sh::before{ content:none; display:none; }
+/* P10, P11: implementation, one table of roles: your role, our counterpart, the hours */
+.rows.k-roles .row{ grid-template-columns:minmax(0,3fr) minmax(0,5fr) minmax(0,4fr); }
+.rows.k-roles .row .hrs{ color:var(--s800); }
+@media (max-width:900px){ .rows.k-roles .row{ grid-template-columns:minmax(0,4fr) minmax(0,8fr); } .rows.k-roles .row .hrs{ grid-column:2; } }
+@media (max-width:640px){ .rows.k-roles .row{ grid-template-columns:1fr; } .rows.k-roles .row .hrs{ grid-column:auto; } }
+/* replay on a phone: the pulled-out certificate (suppliers) and the last gate (integrations) move clear of the button's corner */
+@media (max-width:640px){
+  .k-drawer .d2{ width:80%; }
+  .k-gates.flat5 .k-stage{ --k-h-m:240px; }
+  .k-gates.flat5 .k-gate{ top:56px; }
+}
+@media (max-width:640px){
+  .k-rnd .k-node.ho > b{ white-space:normal; width:92px; line-height:1.25; }
+  .k-ax li:last-child{ width:auto; white-space:nowrap; }
+}
+/* replay on a tablet: the sourcing hero's spreadsheet sits lower, clear of the button */
+@media (min-width:641px) and (max-width:1200px){ .k-hobj.so .sheet{ top:56px; } }

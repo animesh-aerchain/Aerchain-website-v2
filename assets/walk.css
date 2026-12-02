@@ -31,11 +31,11 @@
 .wk-js .panel-rows > li{ transition:opacity .4s var(--ease); }
 .wk-js .panel-rows > li.wk-later{ opacity:.34; }   /* launch fix B14e (2 Dec): was .28. Lab scene parts: kit-agents.css */
 
-.wk-close{ font-weight:500; font-size:var(--fs-body); padding-left:18px; position:relative; max-width:46ch; }
-.wk-close::before{ content:""; position:absolute; left:0; top:.55em; width:8px; height:8px; background:var(--s1500); }
+/* visual clarity A14 (2 Dec): the closing line starts with the person icon (parts.css .ax-ico-p), not a square */
+.wk-close{ font-weight:500; font-size:var(--fs-body); max-width:46ch; }
 
 .wk-ctl{ display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
-.wk-ctl .btn{ min-width:84px; }
+.wk-ctl .btn{ min-width:84px; height:44px; }   /* visual clarity A13 (2 Dec): a 44px touch target (btn-s is 40px) */
 .wk-pos{ font-size:var(--fs-small); color:var(--s800); margin-left:8px; }
 
 @media (max-width:900px){

@@ -1,7 +1,7 @@
 /* Home, 1 Dec 2026, round 3: Freedom, Judgment and Foresight as short product scenes.
    Each scene is an Aiera conversation in front of the SpendOS record it changes, with a result card at the end.
    Sample data throughout. The scene plays when its tab is open and the section is in view; the tabs then move on
-   by themselves until someone picks one. */
+   by themselves for one pass, until someone picks one. A replay control plays the open scene again. */
 (function () {
   var C = document.getElementById('chg'); if (!C) return;
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -67,7 +67,7 @@
   var scns = [].slice.call(C.querySelectorAll('.stage .scn'));
   scns.forEach(function (s, i) { if (SC[i]) { build(s, SC[i]); finalState(s); } });
 
-  var timers = [], cur = -1, live = false, auto = true;
+  var timers = [], cur = -1, live = false, auto = true, adv = 0;   /* adv: tabs moved on by themselves (visual clarity, C5) */
   function clear() { timers.forEach(clearTimeout); timers = []; }
   function at(ms, fn) { timers.push(setTimeout(fn, ms)); }
   function finalState(s) {
@@ -95,10 +95,13 @@
     });
     at(t + 200, function () { mg.classList.add('done'); s.querySelector('.mg-rec .st em').textContent = d.rec.st[1]; });
     at(t + 5200, function () {
-      if (!auto || !live) return;
+      /* visual clarity (2 Dec, C5): the tabs move on by themselves for one pass only (scene one, two, three), then rest */
+      if (!auto || !live || adv >= scns.length - 1) return; adv++;
       var b = C.querySelectorAll('.chg-i button')[(i + 1) % scns.length]; if (b) { b._auto = true; b.click(); }
     });
   }
+  /* visual clarity (2 Dec, C5): replay plays the open scene again from its first message; the tabs then stay where they are */
+  if (!reduce && window.AER && AER.replay) AER.replay(C.querySelector('.stage'), function () { auto = false; var i = scns.findIndex(function (s) { return s.classList.contains('on'); }); play(i < 0 ? 0 : i); });
   /* follow the tabs */
   var mo = new MutationObserver(function () { var i = scns.findIndex(function (s) { return s.classList.contains('on'); }); if (i >= 0 && i !== cur && live) play(i); });
   scns.forEach(function (s) { mo.observe(s, { attributes: true, attributeFilter: ['class'] }); });

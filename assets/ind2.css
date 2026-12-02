@@ -117,7 +117,6 @@
 .lk-proc li.lk i{ background:var(--blaze); border-color:var(--blaze); }
 .lk-proc li.lk.fx i{ box-shadow:0 0 0 4px var(--paper),0 0 0 5.5px var(--s1500); }
 .lk-proc li.lk span, .lk-proc li.fx span{ color:var(--s1500); font-weight:600; }
-@media (max-width:560px){ .lk-proc li:nth-child(even) span{ margin-top:18px; } }   /* phones: labels on two staggered rows so neighbours never touch */
 .lk-pc{ display:flex; flex-wrap:wrap; align-items:center; gap:6px 16px; margin:12px 0 0; font:400 var(--fs-small)/1.35 var(--display); color:var(--s900); }
 .lk-pc .k{ display:inline-flex; align-items:center; gap:6px; color:var(--s800); }
 .lk-pc .k i{ width:9px; height:9px; }
@@ -330,3 +329,39 @@
 .bm-row .go{ grid-row:2; font-size:var(--fs-body); }
 /* the pop-up footer keeps only Previous / Next */
 .lk-ft{ justify-content:flex-end; }
+
+/* ---- visual clarity (2 Dec): the leak pop-up, calmer (plan I1 to I3) */
+/* I3a: the arrows between the columns and the loop line are Shark 300; the only orange left is "Money leaks here" */
+.lk-flow > div + div::before{ background:var(--s300); }
+.lk-flow > div + div::after{ border-left-color:var(--s300); }
+.lk-loop{ border-color:var(--s300); }
+.lk-loop::before{ border-bottom-color:var(--s300); }
+.lk-loop::after{ display:none; }
+/* I1, I2: the Freedom / Judgment / Foresight tag, then the line with its agent or person icon */
+.lk-flow .ax-tag{ display:flex; width:max-content; align-self:flex-start; }
+.lk-flow .ax-tag + em{ margin-top:10px; }
+/* I3b: the three checks are one sentence */
+.lk-flow .jd .ck{ display:block; margin:0; font:400 var(--fs-small)/1.45 var(--display); color:var(--s900); }
+/* I3d: on phones, two named steps in place of the eight-step line */
+.lk-ps{ display:none; margin:0; font:400 var(--fs-body)/1.45 var(--display); color:var(--s900); }
+.lk-ps b{ font-weight:600; color:var(--s1500); }
+@media (max-width:560px){ .lk-proc ol, .lk-proc .lk-pc{ display:none; } .lk-ps{ display:block; } }
+/* I3c: the loop sentence is plain text under the columns on smaller screens (no box) */
+@media (max-width:1000px){
+  .lk-flow > div + div::before{ background:var(--s300); }
+  .lk-loop span{ padding:0; background:none; border-left:0; color:var(--s900); }
+}
+/* below 1200px the sentence is wider than the loop line: plain text under the columns, no line */
+@media (max-width:1200px){
+  .lk-loop{ margin:14px 0 0; width:100%; height:auto; border:0; border-radius:0; }
+  .lk-loop::before, .lk-loop::after{ display:none; }
+  .lk-loop span{ position:static; transform:none; white-space:normal; display:block; padding:0; background:none; border-left:0; color:var(--s900); }
+}
+/* I15: season markers carry a 44px hit area; the visible square keeps its size */
+.sz .mk .hit{ fill:transparent; stroke:none; }
+/* the replay icon keeps its own size inside the seasons scene (.sz svg is the chart rule) */
+.sz .ax-rp svg{ width:18px; height:18px; overflow:visible; }
+/* I6: on smaller screens the leak line is short, so it starts below the replay button instead of under it */
+@media (max-width:979px){ .beam-s [data-beam] > .bm-stage{ padding-top:44px; } }
+/* I9: in one column the scene ends with the note, so the bottom-left replay gets its own row under it */
+@media (max-width:900px){ .sz.ki-sz{ padding-bottom:52px; } }

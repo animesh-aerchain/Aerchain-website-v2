@@ -203,5 +203,6 @@ if (typeof module !== "undefined" && module.exports) module.exports = AERNAV;
     f.insertAdjacentHTML("beforeend", '<input type="hidden" name="from" value="' + SLUG + '">');
   }, true);
 
-  window.AER = { reduce: window.matchMedia("(prefers-reduced-motion: reduce)").matches };
+  // keep what parts.js put on AER (AER.replay); only set the reduced-motion flag
+  window.AER = window.AER || {}; window.AER.reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 })();
