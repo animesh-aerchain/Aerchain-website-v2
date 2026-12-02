@@ -28,6 +28,8 @@ var AERNAV = (function () {
   var ALL = { products: "See all products", agents: "See all agents", industries: "See all industries", resources: "See all resources" };
   var FEAT = { products: "story-reliance.html", agents: "lab.html#negotiation", industries: "industries.html#lens", resources: "why-spendos.html" };
   var MARK = '<svg viewBox="0 0 132 144" aria-hidden="true"><path fill="#F55A00" d="M93.125 72.5439L63.5273 144H0L58.7432 52.6934L93.125 72.5439ZM93.166 72.6396L131.928 95.0195V144H93.125V72.5439L93.166 72.6396ZM93.127 72.543L64.6387 44.0527L93.127 0V72.543Z"/></svg>';
+  /* The Aerchain logo (mark + wordmark, from the original brand file). The wordmark takes the text colour of its bar. */
+  var LOGO = '<svg class="logo" viewBox="0 0 540 98" aria-hidden="true"><path fill="#F55A00" d="M62.85 48.96 42.876 97.186H0l39.647-61.624zm.028.065L89.039 64.13v33.057H62.851V48.96zm-.026-.065L43.625 29.731 62.852 0z"/><path fill="currentColor" d="M492.487 87.718V32.63h30.465q16.902 0 16.902 16.902v38.186h-14.398V48.489q0-3.339-3.339-3.339h-15.232v42.568zm-29.139-64.165V9.468h15.024v14.085zm.313 64.165V32.63h14.398v55.088zm-42.763 0q-16.902 0-16.902-16.589 0-16.59 16.902-16.589h14.398v-6.05q0-3.339-3.338-3.339h-22.119v-7.824l6.26-4.696h16.693q16.902 0 16.902 16.902v38.186zm-2.504-15.859q0 3.34 3.339 3.34h13.563v-9.6h-13.563q-3.339 0-3.339 3.34zM345.59 87.718V10.512h14.398V32.63h16.067q16.902 0 16.902 16.902v38.186h-14.398v-39.23q0-3.338-3.339-3.338h-15.232v42.568zm-54.216-16.902V49.532q0-16.901 16.902-16.901h19.406l6.26 4.694v7.825h-24.831q-3.339 0-3.339 3.339v23.37q0 3.34 3.339 3.34h24.831v7.824l-6.26 4.695h-19.406q-16.902 0-16.902-16.902m-41.145 16.902V39.725q3.86-7.095 14.815-7.095h11.268l6.26 4.695v7.825h-13.667q-3.13 0-4.278 1.565v41.003zm-60.522-16.902V49.532q0-16.901 16.902-16.901h13.563q16.902 0 16.902 16.901v15.963h-32.969v6.364q0 3.34 3.338 3.34h27.544v7.824l-6.26 4.695h-22.118q-16.902 0-16.902-16.902m14.398-16.38h18.571v-5.947q0-3.339-3.339-3.339h-11.894q-3.338 0-3.338 3.339zm-88.066 30.465 21.388-69.172h22.954L181.769 84.9l-1.878 2.817h-12.52l-4.382-14.606h-28.17l-4.382 14.606h-12.52zm22.849-25.353h20.032l-9.181-30.256h-1.67z"/></svg>';
   var CHEV = '<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg>';
   var DRAWERS = {
     products: { title: "Five products run on one Knowledge Hub.", text: "What you can buy. Each one runs on the same Knowledge Hub and the same agents.",
@@ -78,7 +80,7 @@ var AERNAV = (function () {
     var cur = function (k) { return page === k ? ' aria-current="page"' : ""; };
     var dd = function (k, l) { return '<button class="nl" type="button" data-dw="' + k + '" aria-expanded="false" aria-controls="dw-' + k + '"' + cur(k) + ">" + l + CHEV + "</button>"; };
     return '<div class="nav-in">' +
-      '<a class="mark" href="./" aria-label="Aerchain home">' + MARK + "<span>Aerchain</span></a>" +
+      '<a class="mark" href="./" aria-label="Aerchain home">' + LOGO + "</a>" +
       '<nav class="nav-links" aria-label="Main">' +
         '<a class="nl" href="spendos.html"' + cur("spendos") + ">SpendOS</a>" +
         dd("products", "Products") + dd("agents", "Agents") + dd("industries", "Industries") + dd("resources", "Resources") +
@@ -108,7 +110,7 @@ var AERNAV = (function () {
   function chrome(page, slug) { return '<header class="nav" data-stamped>' + nav(page, slug) + "</header>" + Object.keys(DRAWERS).map(function (k) { return drawer(k, slug); }).join("") + mob(slug); }
   function foot(slug) {
     return '<div class="wrap"><div class="foot-cols">' +
-      '<div class="foot-brand">' + MARK.replace("<svg ", '<svg width="28" height="31" ') + "<p>" + THESIS + "</p></div>" +
+      '<div class="foot-brand">' + LOGO + "<p>" + THESIS + "</p></div>" +
       FOOT.map(function (c) { return '<div><p class="foot-h micro">' + c[0] + "</p><ul>" + c[1].map(function (i) { return '<li><a href="' + href(i, slug) + '">' + esc(i) + "</a></li>"; }).join("") + "</ul></div>"; }).join("") +
       '</div><div class="foot-word" aria-hidden="true"><div class="fw"></div></div>' +
       '<div class="foot-legal"><span>© 2026 Aerchain. All rights reserved.</span>' + (function (l) { return l ? '<nav aria-label="Legal">' + l + "</nav>" : ""; })(legal()) + "</div></div>";
