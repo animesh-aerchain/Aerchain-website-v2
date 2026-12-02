@@ -107,9 +107,9 @@ Audit slip Sourcing Mid-size AI models do the drafting. Every extracted price is
 
 15,600 +
 
-sourcing events at Reliance
+sourcing events at a customer
 
-Reliance, published on aerchain.io.
+A customer, published on aerchain.io.
 
 ## Questions buyers ask about sourcing agents.
 

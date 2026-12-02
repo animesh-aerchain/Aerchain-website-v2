@@ -37,8 +37,6 @@ Send your revenue and top categories, and we come back with the same breakdown f
 
 Experience SpendOS
 
-Back to consumer goods Read the JDE Peet’s story
-
 ---
 
 This is a plain Markdown copy of https://www.aerchain.io/cg-pack.html. The short fact sheet about Aerchain is at https://www.aerchain.io/facts.md.

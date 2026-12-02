@@ -69,7 +69,7 @@ Events per buyer at month six over the month before go-live. A global food and b
 
 sourcing events run on SpendOS
 
-Completed events from SAP requisition to PO, at Reliance.
+Completed events from SAP requisition to PO, at a customer.
 
 ## Sourcing writes back to your ERP, which stays the record.
 
@@ -110,8 +110,6 @@ Always a person. Agents model the scenarios and write the note; the award is sig
 A live session on your own spend takes about 45 minutes.
 
 Experience SpendOS
-
-See how agents negotiate Read the Reliance story
 
 ---
 

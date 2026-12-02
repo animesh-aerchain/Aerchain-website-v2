@@ -81,7 +81,7 @@ Final against opening bids on the same lots. Industrial conglomerate.
 
 4.5 %
 
-hard cash savings at Manjushree
+hard cash savings at a customer
 
 Against last price paid. Published on aerchain.io.
 
@@ -89,11 +89,9 @@ Against last price paid. Published on aerchain.io.
 
 vendor participation in auctions
 
-Manjushree, published on aerchain.io.
+A customer, published on aerchain.io.
 
 “Aerchain dramatically increased our auction efficiency, with 87% vendor participation.”
-
-Ayanish Sen Head of Purchase, Manjushree
 
 ## Questions manufacturing procurement teams ask.
 
@@ -119,7 +117,7 @@ Send your revenue and top categories, and we come back with your manufacturing l
 
 Experience SpendOS
 
-Read how Manjushree runs e-auctions on SpendOS
+Read how a customer runs e-auctions on SpendOS
 
 ---
 

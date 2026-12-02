@@ -127,8 +127,6 @@ A live session on your own spend takes about 45 minutes.
 
 Experience SpendOS
 
-See how agents run a sourcing event Read the JDE Peet’s story
-
 ---
 
 This is a plain Markdown copy of https://www.aerchain.io/buying.html. The short fact sheet about Aerchain is at https://www.aerchain.io/facts.md.

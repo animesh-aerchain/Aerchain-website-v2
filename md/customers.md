@@ -17,7 +17,7 @@ Illustration: A measured sheet from one deployment at month six: €606M managed
 
 97 %
 
-### AB InBev processes invoices 97% faster.
+### A customer processes invoices 97% faster.
 
 Consumer goods, invoices
 
@@ -29,25 +29,25 @@ Consumer goods, sourcing
 
 15,600 +
 
-### Reliance runs 15,600+ sourcing events on SpendOS.
+### A customer runs 15,600+ sourcing events on SpendOS.
 
 Conglomerates and infrastructure, sourcing
 
 SAP ECC
 
-### JDE Peet’s runs guided buying into SAP ECC.
+### A customer runs guided buying into SAP ECC.
 
 Consumer goods, guided buying
 
 99 %
 
-### Cars24 reached 99% adoption.
+### A customer reached 99% adoption.
 
 Retail, e-commerce and logistics, procure-to-pay
 
 4.5 %
 
-### Manjushree records 4.5% hard cash savings.
+### A customer records 4.5% hard cash savings.
 
 Industrial manufacturing, sourcing and e-auctions
 

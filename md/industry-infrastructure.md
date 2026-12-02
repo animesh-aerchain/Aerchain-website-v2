@@ -75,7 +75,7 @@ The chart shows a typical year for the sector in Asia , not your own calendar.
 
 15,600 +
 
-sourcing events at Reliance
+sourcing events at a customer
 
 SAP requisition to PO.
 
@@ -115,7 +115,7 @@ Send your revenue and top categories, and we come back with your infrastructure 
 
 Experience SpendOS
 
-Read how Reliance runs sourcing on SpendOS
+Read how a customer runs sourcing on SpendOS
 
 ---
 

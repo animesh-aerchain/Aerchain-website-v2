@@ -93,7 +93,7 @@ Final price against opening bids, same lots and volumes. An industrial conglomer
 
 hard cash savings
 
-Against last price paid on the same items. Manjushree, published on aerchain.io.
+Against last price paid on the same items. A customer, published on aerchain.io.
 
 ## E-auction rooms run reverse auctions, and results go to your ERP.
 
@@ -130,8 +130,6 @@ Yes. Every message is signed by the agent and names the buyer who owns the negot
 A live session on your own spend takes about 45 minutes.
 
 Experience SpendOS
-
-See what the price should be Read the Manjushree story
 
 ---
 

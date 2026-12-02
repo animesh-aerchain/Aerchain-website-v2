@@ -97,7 +97,7 @@ Final against opening bids on the same lots and volumes.
 
 vendor participation
 
-Manjushree, published on aerchain.io.
+A customer, published on aerchain.io.
 
 ## Questions buyers ask about e-auction agents.
 

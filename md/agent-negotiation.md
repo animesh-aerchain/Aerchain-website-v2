@@ -97,7 +97,7 @@ A global brewer, over all RFQs in the period.
 
 hard cash savings
 
-Manjushree, against last price paid.
+A customer, against last price paid.
 
 ## Questions buyers ask about negotiation agents.
 

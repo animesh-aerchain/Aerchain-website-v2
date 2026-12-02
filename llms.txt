@@ -66,11 +66,6 @@ Every page listed below also has a plain Markdown copy in the md folder, under t
 
 - [Procurement Case Studies and Customer Stories](https://www.aerchain.io/customers.html): Procurement case studies from enterprises running spend on SpendOS, covering sourcing, guided buying, e-auctions and invoices, each with how it is measured.
 - [Sourcing Case Study: A Food and Beverage Group](https://www.aerchain.io/story-food-beverage.html): How a global food and beverage group brought €606M of spend across 76 plants under management on SpendOS in six months, with each figure and its baseline.
-- [E-Sourcing Case Study: Reliance Runs on SpendOS](https://www.aerchain.io/story-reliance.html): How Reliance runs sourcing on SpendOS from SAP requisition to purchase order, with more than 15,600 sourcing events on one flow and SAP as the record.
-- [Invoice Matching Case Study: AB InBev on SpendOS](https://www.aerchain.io/story-ab-inbev.html): How AB InBev processes invoices on SpendOS in minutes instead of days, with each invoice matched to its order, receipt and contract terms before payment.
-- [Guided Buying Case Study: JDE Peet's on SpendOS](https://www.aerchain.io/story-jde-peets.html): How JDE Peet's runs guided buying on SpendOS into SAP ECC, so requesters ask in their own words and each order lands in the ERP with its checks intact.
-- [E-Auction Case Study: Manjushree Runs on SpendOS](https://www.aerchain.io/story-manjushree.html): How Manjushree runs sourcing events and e-auctions on SpendOS with 87% supplier participation and 4.5% hard cash savings, measured against an agreed baseline.
-- [Procure-to-Pay Case Study: Cars24 Runs on SpendOS](https://www.aerchain.io/story-cars24.html): How Cars24 moved procure-to-pay onto SpendOS and reached 99% adoption, with requests, approvals and orders running in one flow that people actually use.
 - [Procurement Resources: Briefings and Glossary](https://www.aerchain.io/resources.html): Procurement resources from Aerchain: customer stories, briefings for the CPO, CFO and CIO, narrated walkthroughs, a plain-word glossary and the 1% Community.
 - [Procurement AI Briefings and Whitepapers](https://www.aerchain.io/guides.html): Six short briefings on agentic procurement, each written for one reader on the buying committee: the CPO, the CFO, the CIO, security, category leads and IT.
 
