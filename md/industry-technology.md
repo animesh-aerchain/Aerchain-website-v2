@@ -85,19 +85,19 @@ Share of RFQs created and run end to end by agents, live deployment.
 
 ## Questions technology procurement teams ask.
 
-Can SpendOS see our SaaS usage?
+### Can SpendOS see our SaaS usage?
 
 Yes, once your identity and license systems are connected in the first phase. Usage then sits beside every renewal.
 
-Can it manage cloud commitments?
+### Can it manage cloud commitments?
 
 It compares committed spend with actual use, so you renew with the numbers in front of you. Connecting your cloud billing is part of setup.
 
-Can engineers still buy fast?
+### Can engineers still buy fast?
 
 Yes. They ask in Slack or Teams, and standard items are ordered from the catalog with no buyer involved.
 
-How do we start?
+### How do we start?
 
 Most technology customers start with one team or one category, such as software renewals, then add more once it runs well. The implementation page shows each step.
 

@@ -107,11 +107,11 @@ This count comes from the sample tender above.
 
 ## Questions buyers ask about bid analysis agents.
 
-Does it work in other languages?
+### Does it work in other languages?
 
 Yes. Bids in 23 languages are read and normalized.
 
-Can we change the weights?
+### Can we change the weights?
 
 Yes, per event. The rubric is yours and is logged with the event.
 

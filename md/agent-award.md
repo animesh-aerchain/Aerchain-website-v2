@@ -95,11 +95,11 @@ This count comes from the sample award above.
 
 ## Questions buyers ask about award agents.
 
-Why a solver and not a language model?
+### Why a solver and not a language model?
 
 Because an award split must be exact. Language models write the note; math decides the split.
 
-Can we see the alternatives?
+### Can we see the alternatives?
 
 Yes. Every scenario is kept with its cost and the rules it meets.
 

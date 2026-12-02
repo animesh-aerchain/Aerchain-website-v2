@@ -121,15 +121,15 @@ Audit slip Intake Fast, low-cost AI models do the reading and routing. A low-con
 
 ## Questions buyers ask about intake agents.
 
-What if the request is vague?
+### What if the request is vague?
 
 The Clarifier asks the one question that matters, in the same channel. It never sends a form.
 
-Can it read a quote or a spreadsheet?
+### Can it read a quote or a spreadsheet?
 
 Yes. Files, photos and emails are read like text, and each line is matched.
 
-Who sets the touchless limit?
+### Who sets the touchless limit?
 
 You, per category. It can be changed at any time and every change is logged.
 

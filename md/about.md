@@ -111,15 +111,15 @@ We hold SOC 2 Type II and ISO 27001 certification, run a penetration test every 
 
 ## Questions people ask about Aerchain.
 
-Why an operating system, not a tool?
+### Why an operating system, not a tool?
 
 Because the work spans every step from request to payment. One system with one memory can do the work; a set of tools hands it between people.
 
-Who has invested in Aerchain?
+### Who has invested in Aerchain?
 
 Infosys, Pavestone, IndiaMART and Season Two Ventures. $16M raised in total.
 
-Which certifications do you hold?
+### Which certifications do you hold?
 
 SOC 2 Type II and ISO 27001, with annual penetration testing. Reports are shared under NDA.
 

@@ -113,15 +113,15 @@ Read how your data is held
 
 ## Questions buyers ask about agent-run negotiation and e-auctions .
 
-Who sets the target and walk-away?
+### Who sets the target and walk-away?
 
 The Target setter proposes them from should-cost, index moves, last buys and alternate quotes. A buyer approves them before the first round.
 
-When does the agent hand over?
+### When does the agent hand over?
 
 When a supplier’s best and final offer is above target, when a supplier asks for a person, or when terms outside the playbook come up.
 
-Can a supplier tell it is an agent?
+### Can a supplier tell it is an agent?
 
 Yes. Every message is signed by the agent and names the buyer who owns the negotiation.
 

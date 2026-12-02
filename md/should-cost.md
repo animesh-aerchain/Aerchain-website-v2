@@ -83,19 +83,19 @@ Read how your data is held
 
 ## Questions buyers ask about should-cost analysis.
 
-What is should-cost analysis?
+### What is should-cost analysis?
 
 It works out what an item should cost from its material, conversion, freight and a fair margin, so every quote can be checked line by line.
 
-Which categories can be modeled?
+### Which categories can be modeled?
 
 Any category with a spec: packaging, metals, chemicals, components, logistics. Services are modeled from rate cards.
 
-Which indices do you use?
+### Which indices do you use?
 
 The ones you choose and license. Common ones cover metals, polymers, board, energy and freight.
 
-Does the supplier see our model?
+### Does the supplier see our model?
 
 No. Suppliers see the index move and the gap, never your full model.
 

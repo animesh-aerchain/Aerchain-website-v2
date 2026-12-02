@@ -85,19 +85,19 @@ Share of RFQs created and run end to end by agents, live deployment.
 
 ## Questions financial services procurement teams ask.
 
-Can SpendOS support our outsourcing risk process?
+### Can SpendOS support our outsourcing risk process?
 
 Yes. Vendor onboarding, documents and expiry alerts run in SpendOS. Your risk method and due-diligence provider stay in place; SpendOS routes the work and keeps the record.
 
-Can it stop silent auto-renewals?
+### Can it stop silent auto-renewals?
 
 Yes. Every renewal date is tracked, and the contract owner gets the usage and price history before the notice period ends, so they decide in time.
 
-Can it find unused licenses and market data seats?
+### Can it find unused licenses and market data seats?
 
 Yes, once your identity and license systems are connected. Unused seats, and seats still paid for people who have left, are flagged before renewal.
 
-Where is our data held?
+### Where is our data held?
 
 The security pack, which you can request on the Trust page, covers data residency, security and legal terms.
 

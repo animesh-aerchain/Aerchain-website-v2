@@ -109,11 +109,11 @@ Champions run the first orders with our change manager.
 
 ## Questions leaders ask about implementing SpendOS.
 
-How much of our time does it take?
+### How much of our time does it take?
 
 It peaks in design: a few workshops per category owner and half a day a week from the head of procurement. It drops once the first business is live.
 
-How is adoption measured?
+### How is adoption measured?
 
 Active users over invited users at day 90, and the share of orders raised through SpendOS.
 

@@ -85,19 +85,19 @@ Share of RFQs created and run end to end by agents, live deployment.
 
 ## Questions healthcare procurement teams ask.
 
-Will clinicians have to change how they order?
+### Will clinicians have to change how they order?
 
 No. They ask in words or pick from the catalog, and SpendOS shows the contracted equivalent and its price at the moment they ask.
 
-Can it work across a hospital group?
+### Can it work across a hospital group?
 
 Yes. One policy for the group, with local limits for each hospital, and demand pooled so the group buys with one voice.
 
-Can it track rebates and the formulary?
+### Can it track rebates and the formulary?
 
 Yes. Formulary rules are checked when a drug is ordered, and rebates and credits are tracked against what was bought, so they are claimed.
 
-How do we start?
+### How do we start?
 
 Most hospital groups start with one hospital or one category, such as medical consumables, then add more once it runs well. The implementation page shows each step.
 

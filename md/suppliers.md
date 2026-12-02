@@ -93,19 +93,19 @@ Read how your data is held
 
 ## Questions buyers ask about supplier management and contracts.
 
-What is a three-way match?
+### What is a three-way match?
 
 Each invoice is checked against its purchase order and goods receipt before payment. SpendOS also checks it against the contract’s price and rebate terms.
 
-How are duplicate vendors caught?
+### How are duplicate vendors caught?
 
 By tax ID, bank account, address and name matching at registration, before a vendor code is created.
 
-What happens when a certificate expires?
+### What happens when a certificate expires?
 
 The supplier is asked to renew weeks before. If it lapses, your policy decides whether new orders are held.
 
-Can suppliers check payment status themselves?
+### Can suppliers check payment status themselves?
 
 Yes. They ask the supplier assistant by email or chat. It reads the status from your ERP.
 

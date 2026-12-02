@@ -97,19 +97,19 @@ Ayanish Sen Head of Purchase, Manjushree
 
 ## Questions manufacturing procurement teams ask.
 
-We are moving to S/4HANA. Should we wait?
+### We are moving to S/4HANA. Should we wait?
 
 No. SpendOS sits above the ERP and keeps running through a migration. Many customers use it to simplify what moves.
 
-Can plants keep their own approval limits?
+### Can plants keep their own approval limits?
 
 Yes. One policy, turned into routing rules, with local limits where plants differ.
 
-Can it show what each plant pays for the same item?
+### Can it show what each plant pays for the same item?
 
 Yes. Prices for the same part, spare or material are compared across plants, and gaps go to the category lead to close.
 
-How do we start?
+### How do we start?
 
 Most manufacturers start with one plant or one category, such as MRO or freight, then add more once it runs well. The implementation page shows each step.
 

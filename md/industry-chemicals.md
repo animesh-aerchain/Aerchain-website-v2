@@ -85,19 +85,19 @@ Share of RFQs created and run end to end by agents, live deployment.
 
 ## Questions chemicals procurement teams ask.
 
-Can SpendOS read our formula-priced contracts?
+### Can SpendOS read our formula-priced contracts?
 
 It brings the published index into every price comparison today. Checking each formula-priced invoice against the contract formula is being rolled out now.
 
-Can it catch demurrage and detention charges?
+### Can it catch demurrage and detention charges?
 
 Yes. It compares terminal and tanker time with the terms you agreed and flags charges to dispute before they are paid. A person decides whether to raise the claim.
 
-Do you connect to ICIS or ChemAnalyst?
+### Do you connect to ICIS or ChemAnalyst?
 
 Yes. Third-party price feeds are connected for each customer, licensed by you or through Aerchain.
 
-How do we start?
+### How do we start?
 
 Most chemicals customers start with one site or one category, such as plant services or packaging, then add more once it runs well. The implementation page shows each step.
 

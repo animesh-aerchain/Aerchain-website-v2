@@ -93,15 +93,15 @@ Illustration: Your suite lies as one long plate holding contracts, orders, invoi
 
 ## Questions IT teams ask about connecting SpendOS to an ERP.
 
-Does SpendOS replace our ERP?
+### Does SpendOS replace our ERP?
 
 No. Your ERP stays the system of record. SpendOS proposes requisitions, orders and invoices, and your ERP validates, numbers and pays them.
 
-Which ERPs do you work with?
+### Which ERPs do you work with?
 
 SAP S/4HANA, ECC and Business One; Oracle; Microsoft Dynamics; and others through the same adapter method.
 
-Can the agent change production on its own?
+### Can the agent change production on its own?
 
 No. Mapping changes go to a test system first, and production changes need IT approval.
 

@@ -101,15 +101,15 @@ Manjushree, against last price paid.
 
 ## Questions buyers ask about negotiation agents.
 
-Who sets the target?
+### Who sets the target?
 
 The Target setter proposes it; a buyer approves it before round one.
 
-When does it hand over?
+### When does it hand over?
 
 When the best and final is above target, when terms fall outside the playbook, or when a supplier asks for a person.
 
-Can I watch it negotiate?
+### Can I watch it negotiate?
 
 Yes. The negotiation walkthrough shows each round and the point where the agent hands over.
 

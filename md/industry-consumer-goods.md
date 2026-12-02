@@ -151,19 +151,19 @@ Principal category manager Global food and beverage group
 
 ## Questions consumer goods procurement teams ask.
 
-Can SpendOS help us time commodity buys?
+### Can SpendOS help us time commodity buys?
 
 Yes. It watches commodity prices and how much you have already bought ahead, and prepares the buy when prices move. Your buyer decides when to commit.
 
-Can it track rebates and volume terms?
+### Can it track rebates and volume terms?
 
 Yes. Rebate terms are read from the contract, volumes are tracked from orders and receipts, and claims are raised when thresholds are passed.
 
-Does it work with SAP and our co-packers?
+### Does it work with SAP and our co-packers?
 
 Yes. SAP or your other ERP stays the system of record. Co-packers quote, confirm and invoice through the same flow as other suppliers.
 
-How do we start?
+### How do we start?
 
 Most consumer goods customers start with one business and a few categories, such as packaging or marketing, then add more once it runs well. The implementation page shows each step.
 

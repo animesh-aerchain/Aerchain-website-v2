@@ -105,19 +105,19 @@ Read how your data is held
 
 ## Questions buyers ask about guided buying.
 
-What is guided buying?
+### What is guided buying?
 
 People ask for what they need in their own words. Agents match each line to a catalog, a contract or a quick quote, and only the exceptions reach a buyer.
 
-Does the requester need training?
+### Does the requester need training?
 
 No. They ask in Teams, Slack, email or the web, in their own words. Aiera asks for anything missing. Adoption is usually above 95% within 90 days.
 
-What is the touchless limit?
+### What is the touchless limit?
 
 The order value up to which an on-contract, in-budget line becomes a PO with no person involved. You set it per category and can change it at any time.
 
-Does it replace our catalog or our ERP?
+### Does it replace our catalog or our ERP?
 
 No. It reads your catalogs, contracts and frameworks and writes the PO to the ERP you already run.
 

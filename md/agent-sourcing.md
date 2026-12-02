@@ -113,15 +113,15 @@ Reliance, published on aerchain.io.
 
 ## Questions buyers ask about sourcing agents.
 
-Can we use our own templates?
+### Can we use our own templates?
 
 Yes. The RFx author starts from your templates and clauses.
 
-How are new suppliers checked?
+### How are new suppliers checked?
 
 Through the same onboarding and risk checks as any supplier, before they can bid.
 
-Does it read scanned quotes?
+### Does it read scanned quotes?
 
 Yes. Scans, PDFs, spreadsheets and emails are read, and every figure is traced to its source.
 

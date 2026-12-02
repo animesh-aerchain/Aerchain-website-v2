@@ -201,15 +201,15 @@ For Aerchain For your company
 
 Each answer comes from the commitments on this page.
 
-Is our data used to train AI models?
+### Is our data used to train AI models?
 
 No. Your data is never used to train, fine-tune or improve any model. Only masked fragments reach an external model, on enterprise terms.
 
-Where is our data stored?
+### Where is our data stored?
 
 Your data, documents and backups stay in your region. The application and data tiers sit in private subnets with no route to the internet, and documents sit on storage paths keyed to your tenant.
 
-Who approves what an agent does?
+### Who approves what an agent does?
 
 You do. You set how far agents go, category by category, and you can pull autonomy back at any time. Agents use only allowed tools, as the signed-in user, and no one can raise and approve the same request.
 

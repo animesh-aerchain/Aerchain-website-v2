@@ -121,11 +121,11 @@ We show these films in a working session.
 
 ## Questions people ask about the walkthroughs.
 
-Are these walkthroughs real?
+### Are these walkthroughs real?
 
 They show the steps SpendOS takes, on sample data. To see it on your own spend, ask for a working session.
 
-Which walkthrough should I watch first?
+### Which walkthrough should I watch first?
 
 The request walkthrough if you run buying. The negotiation walkthrough if you run sourcing.
 

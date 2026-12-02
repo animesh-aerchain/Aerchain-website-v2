@@ -53,15 +53,15 @@ Each agent runs on the smallest AI model that does its job well.
 
 ## Questions buyers ask about AI agents in procurement.
 
-What does an agent do without asking?
+### What does an agent do without asking?
 
 Only what your policy lets it do in that category, at the autonomy level you set. Everything else is prepared for a person.
 
-Can we switch an agent off?
+### Can we switch an agent off?
 
 Yes, per category, in one click. Work goes back to people with everything the agent prepared.
 
-Are the agents trained on our data?
+### Are the agents trained on our data?
 
 No shared model is trained on your data. Your Knowledge Hub learns from your decisions, inside your tenant.
 

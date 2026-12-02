@@ -85,19 +85,19 @@ Share of RFQs created and run end to end by agents, live deployment.
 
 ## Questions pharma procurement teams ask.
 
-Does SpendOS fit a GxP environment?
+### Does SpendOS fit a GxP environment?
 
 Every decision, approval and document is kept with its audit trail. Ask for the security pack and our validation approach to see how it fits your quality system.
 
-Can it track supplier qualification per material?
+### Can it track supplier qualification per material?
 
 Certificates and audits are tracked for each supplier. Making approval per material, plant and market a hard gate is being rolled out now.
 
-Can it control clinical study change orders?
+### Can it control clinical study change orders?
 
 Yes. Each change order is checked against the study budget and the original scope, and anything beyond the limits you set goes to a person.
 
-How do we start?
+### How do we start?
 
 Most pharma customers start with one site or one category, such as lab consumables, then add more once it runs well. The implementation page shows each step.
 

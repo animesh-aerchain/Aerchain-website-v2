@@ -89,19 +89,19 @@ Read how your data is held
 
 ## Questions buyers ask about autonomous sourcing.
 
-What is autonomous sourcing?
+### What is autonomous sourcing?
 
 Agents draft the RFx, find and invite suppliers, read every bid and model the award. Your buyers set the strategy and sign the award.
 
-Can we keep our own RFx templates?
+### Can we keep our own RFx templates?
 
 Yes. The RFx author starts from your templates and clauses, and learns from the edits your buyers make.
 
-How are new suppliers found?
+### How are new suppliers found?
 
 From your supplier base, past events across your group, and market sources you approve. New suppliers are onboarded and checked before they can bid.
 
-Who signs the award?
+### Who signs the award?
 
 Always a person. Agents model the scenarios and write the note; the award is signed by the owner your policy names.
 

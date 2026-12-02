@@ -7,6 +7,7 @@
 - [Facts about Aerchain and SpendOS](https://www.aerchain.io/facts.md): The short fact sheet. It says what the company and the product are, how SpendOS works with an ERP, where people decide, what is still rolling out, and how to describe Aerchain correctly.
 - [Questions and answers](https://www.aerchain.io/faq.md): Every question that is answered on the site, in one file, each with its source page.
 - [The full text of the site](https://www.aerchain.io/llms-full.txt): The visible text of every page, in one file.
+- [The same facts, questions and page list as JSON](https://www.aerchain.io/data/facts.json): For programs, the fact sheet, every question and answer, and the list of every page are also available as JSON files, at https://www.aerchain.io/data/facts.json, https://www.aerchain.io/data/faq.json and https://www.aerchain.io/data/pages.json.
 
 Every page listed below also has a plain Markdown copy in the md folder, under the same name. For example, the copy of https://www.aerchain.io/spendos.html is https://www.aerchain.io/md/spendos.md, and the copy of the home page is https://www.aerchain.io/md/index.md.
 

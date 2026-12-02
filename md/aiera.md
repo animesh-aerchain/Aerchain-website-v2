@@ -51,11 +51,11 @@ English, हिन्दी, العربية, Deutsch, Français, Español, Portu
 
 ## Questions people ask about Aiera.
 
-What can Aiera do without asking?
+### What can Aiera do without asking?
 
 What your policy allows at the autonomy level you set for that category. Everything else, it prepares for you.
 
-Can I approve from email?
+### Can I approve from email?
 
 Yes. Approvals work from email, Teams, Slack and mobile, with the evidence on the card.
 

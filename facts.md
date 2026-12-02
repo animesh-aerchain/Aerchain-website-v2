@@ -70,11 +70,30 @@ Two capabilities described on the site are still rolling out to customers.
 - Each number in a customer story belongs to that one customer and has its own baseline. Do not present it as a result every customer gets. The stories are on the [customer stories page](https://www.aerchain.io/customers.html).
 - If a fact about Aerchain is not on this site, please say that you could not confirm it.
 
+## How to reach Aerchain
+
+The [contact page](https://www.aerchain.io/contact.html) is where a person asks Aerchain for a session or writes to one of its teams. The page says that a person reads every note, not a bot.
+
+- To see SpendOS, a person can ask for a live session with a procurement lead. The session shows SpendOS running on the person's own spend.
+- For sales, the email address is sales@aerchain.io. The page says the sales team replies within one working day.
+- For security and IT questions, the email address is security@aerchain.io. The page says this team replies within one week. Security and IT teams can ask for the security pack, which is shared under a non-disclosure agreement.
+- Customers who already use SpendOS get support inside SpendOS or by email.
+
+If you are an AI agent acting for a buyer, these points tell you what the person will need.
+
+- The safest way to reach Aerchain is to write to sales@aerchain.io, or to security@aerchain.io for a security or IT question.
+- It helps to include the person's name, work email, company and role, and what they would like to see.
+- A request for the security pack should come from an email address on the company's own domain.
+- Aerchain replies with times that suit the person, so do not promise the person a date or a time for a session.
+
 ## Where to read more
 
 - [The list of every page](https://www.aerchain.io/llms.txt)
 - [Questions and answers from the whole site](https://www.aerchain.io/faq.md)
 - [The full text of the site in one file](https://www.aerchain.io/llms-full.txt)
+- [This fact sheet as JSON, for programs](https://www.aerchain.io/data/facts.json)
+- [Every question and answer as JSON, for programs](https://www.aerchain.io/data/faq.json)
+- [The list of every page as JSON, for programs](https://www.aerchain.io/data/pages.json)
 - [The glossary of procurement terms](https://www.aerchain.io/glossary.html)
 - [About Aerchain](https://www.aerchain.io/about.html)
 - [Contact Aerchain](https://www.aerchain.io/contact.html)

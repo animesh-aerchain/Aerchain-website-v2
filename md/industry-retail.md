@@ -85,19 +85,19 @@ Share of RFQs created and run end to end by agents, live deployment.
 
 ## Questions retail procurement teams ask.
 
-Does SpendOS handle goods for resale?
+### Does SpendOS handle goods for resale?
 
 Yes. It reviews cost-price changes, tracks vendor allowances and checks invoices for goods for resale. Your merchandising system stays the record for range and price.
 
-Can it make sure vendor allowances are claimed?
+### Can it make sure vendor allowances are claimed?
 
 Yes. Allowance terms are read from each agreement, matched to what was bought and sold, and claims are prepared for a person to send.
 
-Can stores order without a buyer?
+### Can stores order without a buyer?
 
 Yes. Store supplies and repairs are called off contracts, within the limits you set.
 
-How do we start?
+### How do we start?
 
 Most retailers start with one region or one category, such as store supplies, then add more once it runs well. The implementation page shows each step.
 

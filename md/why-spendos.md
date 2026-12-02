@@ -95,19 +95,19 @@ If you only need e-invoicing or a single catalog, a point tool may be enough for
 
 ## Questions buyers ask when they compare procurement platforms.
 
-How is SpendOS different from a suite?
+### How is SpendOS different from a suite?
 
 A suite gives people screens to do the work. SpendOS has agents do the work and brings people the decisions.
 
-What is an AI-native procurement platform?
+### What is an AI-native procurement platform?
 
 One built from the start for agents to do the work, with people making the calls that matter, rather than a suite with AI features added on.
 
-Where do intake tools fit?
+### Where do intake tools fit?
 
 Intake tools route requests. SpendOS routes them and then does the buying, sourcing and negotiating.
 
-Do we have to replace our suite?
+### Do we have to replace our suite?
 
 No. Many customers keep their suite for contracts, orders and invoices.
 

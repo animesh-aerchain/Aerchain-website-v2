@@ -85,19 +85,19 @@ Share of RFQs created and run end to end by agents, live deployment.
 
 ## Questions automotive procurement teams ask.
 
-Can SpendOS handle index-linked part prices?
+### Can SpendOS handle index-linked part prices?
 
 Yes. It brings steel, aluminum and resin indices into every price comparison and flags each price that should have moved. Writing the formula into the contract, and checking each invoice against it, is being rolled out now.
 
-Can it show what is inside a piece price?
+### Can it show what is inside a piece price?
 
 Yes. Should-cost breaks a quote into material, process, tooling and margin, so buyers negotiate the part of the price that moved, and tooling buried in the piece price becomes visible.
 
-Does it work with SAP and our supplier portals?
+### Does it work with SAP and our supplier portals?
 
 Yes. SAP stays the system of record. SpendOS prepares the order or the award; SAP validates and pays. The connection is set up in the first phase.
 
-How do we start?
+### How do we start?
 
 Most automotive customers start with one plant or one category, such as MRO spares or freight, then add more once it runs well. The implementation page shows each step.
 

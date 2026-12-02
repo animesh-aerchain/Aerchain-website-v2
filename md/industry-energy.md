@@ -85,19 +85,19 @@ Share of RFQs created and run end to end by agents, live deployment.
 
 ## Questions energy procurement teams ask.
 
-Can SpendOS handle EPC tenders?
+### Can SpendOS handle EPC tenders?
 
 Yes. Package RFQs, two-envelope evaluation, bid leveling and award scenarios run in one flow, with the evaluation recorded for audit.
 
-Can it tie milestone payments to progress?
+### Can it tie milestone payments to progress?
 
 Yes. Each milestone is checked against the progress report and the contract before payment is released. A person signs off any exception.
 
-Can each site keep its own limits?
+### Can each site keep its own limits?
 
 Yes. One policy for the group, with local approval limits for each site and business.
 
-How do we start?
+### How do we start?
 
 Most energy customers start with one site or one category, such as field services or MRO, then add more once it runs well. The implementation page shows each step.
 

@@ -73,15 +73,15 @@ Illustration, with sample data.
 
 ## Questions data and IT teams ask about the Knowledge Hub.
 
-Do we need to clean our data first?
+### Do we need to clean our data first?
 
 No. The Knowledge Hub is built from the work, and every record is checked as it joins. We do not make a data cleanse a precondition.
 
-Is our data used to train AI models?
+### Is our data used to train AI models?
 
 No shared model is trained on your data. Your Knowledge Hub is yours and stays in your tenant.
 
-Does it replace our ERP or data lake?
+### Does it replace our ERP or data lake?
 
 No. Your ERP stays the record. The Knowledge Hub connects what the agents need to act.
 

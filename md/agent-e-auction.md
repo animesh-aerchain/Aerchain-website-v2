@@ -101,15 +101,15 @@ Manjushree, published on aerchain.io.
 
 ## Questions buyers ask about e-auction agents.
 
-What visibility do bidders get?
+### What visibility do bidders get?
 
 Rank only by default. You can choose price visibility per lot.
 
-What happens on a collusion flag?
+### What happens on a collusion flag?
 
 The lot is held for the committee. Other lots continue.
 
-Do suppliers need training?
+### Do suppliers need training?
 
 A short mock auction, run by the agent. No portal training.
 

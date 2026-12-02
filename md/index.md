@@ -129,21 +129,21 @@ Each figure is revenue × sector spend share × benchmark leak rates by spend ty
 
 ## Questions procurement leaders ask us first.
 
-What is Aerchain?
+### What is Aerchain?
 
 Aerchain makes SpendOS, the operating system for every dollar your enterprise spends. Most procurement software waits for you to act. SpendOS runs the operational work on its own, brings what your enterprise knows to every decision, and comes to you when a decision needs a person.
 
-What problem does Aerchain solve?
+### What problem does Aerchain solve?
 
 Every wave of procurement technology solved a data problem. Excel digitized information, RPA automated set steps and orchestrators connected systems. None of them put a decade of pricing history, negotiation outcomes and category trends to work on the next decision. SpendOS does.
 
-How does Aerchain work with our existing systems?
+### How does Aerchain work with our existing systems?
 
 Aerchain connects to your P2P, ERP, CLM, catalogs, supplier discovery and enterprise data systems, and adds an execution layer on top. Nothing is ripped out, and your ERP stays the system of record.
 
 See how SpendOS connects to your ERP
 
-Why does this matter now?
+### Why does this matter now?
 
 Skilled buyers still spend hours comparing three quotes in three formats. With SpendOS, agents do that work, and your people keep the negotiations, the category strategy and the calls only a person can make.
 

@@ -93,19 +93,19 @@ Count of top-50 APAC enterprises by revenue that are customers.
 
 ## Questions infrastructure procurement teams ask.
 
-Can each business keep its own ERP?
+### Can each business keep its own ERP?
 
 Yes. SpendOS works above every ERP in the group, with one method, and each ERP stays the system of record.
 
-Does it handle BOQ-based tenders?
+### Does it handle BOQ-based tenders?
 
 Yes. BOQ upload, two-envelope evaluation and configurable pre-qualification are supported, with bids compared on the same scope.
 
-Can it check running bills against measured work?
+### Can it check running bills against measured work?
 
 Yes. Each bill is checked against the measurement record and the contract rates before payment. A person signs off any difference.
 
-How do we start?
+### How do we start?
 
 Most infrastructure customers start with one business or one project, such as site MRO or equipment hire, then add more once it runs well. The implementation page shows each step.
 
