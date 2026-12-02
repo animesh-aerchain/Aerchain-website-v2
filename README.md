@@ -16,8 +16,12 @@ The public website for Aerchain SpendOS, an AI-native procurement platform. It i
 | `assets/` | Stylesheets, scripts, fonts (`assets/fonts/`), photos (`assets/img/`), share images (`assets/og/`), thumbnails, video |
 | `assets/site-config.js` | **The settings file**: contact inbox and footer legal links (see below) |
 | `favicon.ico`, `favicon.svg`, `apple-touch-icon.png` | Browser and home-screen icons |
-| `robots.txt`, `sitemap.xml` | For search engines. Both use the address `https://www.aerchain.io/` |
-| `llms.txt`, `llms-full.txt` | Plain-text summaries of the site for AI assistants |
+| `robots.txt`, `sitemap.xml` | For search engines and AI crawlers. Both use the address `https://www.aerchain.io/` |
+| `llms.txt`, `llms-full.txt` | The list of every page, and the full text of the site, for AI assistants |
+| `facts.md` | The short fact sheet for AI assistants: what Aerchain and SpendOS are, and how to describe them correctly |
+| `faq.md` | Every question and answer on the site in one file, each with its source page |
+| `md/` | A plain Markdown copy of every page (`md/index.md` is Home). Each page links to its copy from its `<head>` |
+| `data/` | The same facts, questions and page list as JSON files for programs: `data/facts.json`, `data/faq.json` and `data/pages.json` |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 
 ## Page families and what each loads
@@ -58,6 +62,21 @@ window.AER_CONFIG = {
 
 Change these in the **working copy** (`final2/assets/site-config.js`), then run `stamp.py` and `release.py` (below). The footers are written into each page at build time; the browser also redraws the legal links from this file, so a change shows even before a rebuild.
 
+## What AI assistants and AI agents read
+
+AI assistants such as ChatGPT, Claude, Gemini and Perplexity read this site in three ways: crawlers collect it for training, search crawlers index it, and agents fetch a page when a person asks a question. These files are for them.
+
+- `robots.txt` allows every crawler and names the AI crawlers one by one. It keeps the `md/` copies out of Google and Bing, so the copies never compete with the real pages.
+- `llms.txt` is the front door. Its "Start here" section points to `facts.md`, `faq.md`, `llms-full.txt` and the JSON files in `data/`.
+- `facts.md` is written by hand in `build/ai_facts.md`. **It must only hold facts the owner has confirmed.** The founding year, the team size and customer names stay out until they are confirmed.
+- `faq.md` and `md/` are generated from the pages, so they always say what the pages say.
+- `data/` holds the same information as JSON files for programs. `data/pages.json` lists every page with its address and its Markdown copy, `data/faq.json` holds every question and answer, and `data/facts.json` is `facts.md` turned into data, so the two never say different things.
+- Every page carries JSON-LD (schema.org) in its `<head>`: the company, the product, the page, its breadcrumb and its questions.
+
+`build/ai_layer.py` writes all of this. `build/release.py` runs it as its last step, so nothing extra is needed. To check a release by hand: `python3 build/ai_layer.py release --check`.
+
+**Moving to a new address.** The site address is set in two places: `base_url` in `build/seo.json` and `SITE` in `build/release.py`. Change both, rebuild and export. Every canonical link, share tag, JSON-LD id, sitemap entry and AI file follows.
+
 ## How to preview
 
 ```sh
@@ -92,7 +111,7 @@ Custom domain: not decided. When it is, add a file named CNAME with one line, th
 
 ## After it is live
 
-- Open `/`, `/products.html`, `/industry-automotive.html`, `/contact.html`, `/lab.html`, a made-up address (the 404 page), `/robots.txt`, `/sitemap.xml`, `/llms.txt`.
+- Open `/`, `/products.html`, `/industry-automotive.html`, `/contact.html`, `/lab.html`, a made-up address (the 404 page), `/robots.txt`, `/sitemap.xml`, `/llms.txt`, `/facts.md`, `/faq.md`, `/md/index.md`, `/data/pages.json`.
 - Check on a real iPhone and iPad (both orientations) in Safari; the automated checks run in Chromium only.
 - Send a real enquiry through the contact form and confirm it arrives.
 - Paste the home URL into LinkedIn's Post Inspector and Slack to confirm the preview image; submit the sitemap in Google Search Console and Bing Webmaster Tools; run PageSpeed Insights on `/` and `/industry-automotive.html` (mobile).

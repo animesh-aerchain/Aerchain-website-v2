@@ -1,0 +1,438 @@
+{
+ "site": "Aerchain",
+ "base": "https://www.aerchain.io/",
+ "pages": [
+  {
+   "slug": "index",
+   "title": "AI Procurement Software for All Enterprise Spend",
+   "description": "Aerchain SpendOS is AI procurement software for direct and indirect spend. Agents run the source-to-pay routine and your team makes the calls that matter.",
+   "section": "Platform",
+   "url": "https://www.aerchain.io/",
+   "markdown": "https://www.aerchain.io/md/index.md",
+   "markdown_path": "md/index.md"
+  },
+  {
+   "slug": "spendos",
+   "title": "SpendOS: The Agentic Procurement Platform",
+   "description": "SpendOS is an agentic procurement platform that sits above your ERP. It keeps the context behind every purchase and acts on it, with people on the big calls.",
+   "section": "Platform",
+   "url": "https://www.aerchain.io/spendos.html",
+   "markdown": "https://www.aerchain.io/md/spendos.md",
+   "markdown_path": "md/spendos.md"
+  },
+  {
+   "slug": "products",
+   "title": "Source-to-Pay Software Run by AI Agents",
+   "description": "SpendOS covers source-to-pay: guided buying, e-sourcing, negotiation, should-cost, contracts and invoice matching, with AI agents working on one knowledge base.",
+   "section": "Products",
+   "url": "https://www.aerchain.io/products.html",
+   "markdown": "https://www.aerchain.io/md/products.md",
+   "markdown_path": "md/products.md"
+  },
+  {
+   "slug": "buying",
+   "title": "Guided Buying and Intake Orchestration Software",
+   "description": "Guided buying with intake and orchestration built in. People ask in plain words, agents route each line to a catalog or contract, and exceptions reach a buyer.",
+   "section": "Products",
+   "url": "https://www.aerchain.io/buying.html",
+   "markdown": "https://www.aerchain.io/md/buying.md",
+   "markdown_path": "md/buying.md"
+  },
+  {
+   "slug": "sourcing",
+   "title": "Autonomous Sourcing and E-Sourcing RFx Software",
+   "description": "Autonomous sourcing for every RFQ, RFP and tender. Agents draft the RFx, find suppliers, compare bids and model award scenarios; your buyers sign the award.",
+   "section": "Products",
+   "url": "https://www.aerchain.io/sourcing.html",
+   "markdown": "https://www.aerchain.io/md/sourcing.md",
+   "markdown_path": "md/sourcing.md"
+  },
+  {
+   "slug": "negotiation",
+   "title": "Autonomous Negotiation and E-Auction Software",
+   "description": "Autonomous negotiation and e-auction software for procurement. Agents run rounds inside the limits you set, check bidding patterns and hand over at your line.",
+   "section": "Products",
+   "url": "https://www.aerchain.io/negotiation.html",
+   "markdown": "https://www.aerchain.io/md/negotiation.md",
+   "markdown_path": "md/negotiation.md"
+  },
+  {
+   "slug": "should-cost",
+   "title": "Should-Cost Analysis Software for Procurement",
+   "description": "Should-cost analysis for every quote. SpendOS builds the cost model from your price history and market indices, so buyers negotiate the margin, not the guess.",
+   "section": "Products",
+   "url": "https://www.aerchain.io/should-cost.html",
+   "markdown": "https://www.aerchain.io/md/should-cost.md",
+   "markdown_path": "md/should-cost.md"
+  },
+  {
+   "slug": "suppliers",
+   "title": "Supplier Management, CLM and Invoice Matching",
+   "description": "Supplier management software with contract lifecycle management and invoice matching on one record, from onboarding and risk to renewal. Your ERP still pays.",
+   "section": "Products",
+   "url": "https://www.aerchain.io/suppliers.html",
+   "markdown": "https://www.aerchain.io/md/suppliers.md",
+   "markdown_path": "md/suppliers.md"
+  },
+  {
+   "slug": "integrations",
+   "title": "Procurement ERP Integration for SAP and Oracle",
+   "description": "SpendOS integrates with SAP, Oracle and Microsoft Dynamics and works alongside the suite you already run. Your ERP stays the system of record for every order.",
+   "section": "Products",
+   "url": "https://www.aerchain.io/integrations.html",
+   "markdown": "https://www.aerchain.io/md/integrations.md",
+   "markdown_path": "md/integrations.md"
+  },
+  {
+   "slug": "implementation",
+   "title": "Procurement Software Implementation, Gate by Gate",
+   "description": "How a SpendOS implementation runs: four gates, named owners on both sides, one business first and then wave by wave, with people trained in their own work.",
+   "section": "Products",
+   "url": "https://www.aerchain.io/implementation.html",
+   "markdown": "https://www.aerchain.io/md/implementation.md",
+   "markdown_path": "md/implementation.md"
+  },
+  {
+   "slug": "why-spendos",
+   "title": "Procurement Software Compared: Suites and Agents",
+   "description": "A plain comparison of procurement software: enterprise suites, point tools, intake and orchestration layers and agentic platforms, and when each one fits.",
+   "section": "Platform",
+   "url": "https://www.aerchain.io/why-spendos.html",
+   "markdown": "https://www.aerchain.io/md/why-spendos.md",
+   "markdown_path": "md/why-spendos.md"
+  },
+  {
+   "slug": "agents",
+   "title": "AI Agents for Procurement: 60 Agents, One Team",
+   "description": "Meet the AI agents for procurement inside SpendOS. Sixty agents cover request to payment, and each one stops where your policy says a person should decide.",
+   "section": "Agents",
+   "url": "https://www.aerchain.io/agents.html",
+   "markdown": "https://www.aerchain.io/md/agents.md",
+   "markdown_path": "md/agents.md"
+  },
+  {
+   "slug": "agent-intake",
+   "title": "Procurement Intake Agents for Purchase Requests",
+   "description": "Procurement intake agents turn plain words, files and emails into structured lines, check them against policy and route each one to the right buying channel.",
+   "section": "Agents",
+   "url": "https://www.aerchain.io/agent-intake.html",
+   "markdown": "https://www.aerchain.io/md/agent-intake.md",
+   "markdown_path": "md/agent-intake.md"
+  },
+  {
+   "slug": "agent-sourcing",
+   "title": "AI Sourcing Agents for RFx and Supplier Discovery",
+   "description": "AI sourcing agents draft the RFx, find and invite suppliers, chase replies and read every quote, so the cost picture is ready before anyone negotiates.",
+   "section": "Agents",
+   "url": "https://www.aerchain.io/agent-sourcing.html",
+   "markdown": "https://www.aerchain.io/md/agent-sourcing.md",
+   "markdown_path": "md/agent-sourcing.md"
+  },
+  {
+   "slug": "agent-bid-analysis",
+   "title": "Bid Analysis Software for Like-for-Like Scoring",
+   "description": "Bid analysis agents check compliance, normalize bids in any language and score them on technical and commercial terms, with the reason for every score shown.",
+   "section": "Agents",
+   "url": "https://www.aerchain.io/agent-bid-analysis.html",
+   "markdown": "https://www.aerchain.io/md/agent-bid-analysis.md",
+   "markdown_path": "md/agent-bid-analysis.md"
+  },
+  {
+   "slug": "agent-negotiation",
+   "title": "AI Negotiation Agents for Supplier Negotiation",
+   "description": "AI negotiation agents set the target, pick the playbook and run rounds by email or chat inside the limits you set. Above your line, a buyer takes over.",
+   "section": "Agents",
+   "url": "https://www.aerchain.io/agent-negotiation.html",
+   "markdown": "https://www.aerchain.io/md/agent-negotiation.md",
+   "markdown_path": "md/agent-negotiation.md"
+  },
+  {
+   "slug": "agent-e-auction",
+   "title": "E-Auction Software with AI Agents and Bid Checks",
+   "description": "E-auction agents set up lots, rules and extensions, run the reverse auction with rank-only visibility and flag unusual bidding patterns for your committee.",
+   "section": "Agents",
+   "url": "https://www.aerchain.io/agent-e-auction.html",
+   "markdown": "https://www.aerchain.io/md/agent-e-auction.md",
+   "markdown_path": "md/agent-e-auction.md"
+  },
+  {
+   "slug": "agent-award",
+   "title": "Award Scenario Optimization for Sourcing Events",
+   "description": "Award agents apply your rules, build and check split-award options with an exact calculator and draft the award note. A person signs it, with the reasoning.",
+   "section": "Agents",
+   "url": "https://www.aerchain.io/agent-award.html",
+   "markdown": "https://www.aerchain.io/md/agent-award.md",
+   "markdown_path": "md/agent-award.md"
+  },
+  {
+   "slug": "aiera",
+   "title": "Aiera: Procurement AI Assistant for Every Channel",
+   "description": "Aiera is the procurement AI assistant in SpendOS. Ask in plain words by web, mobile, Teams, Slack, email or voice, and agents do the work behind the answer.",
+   "section": "Agents",
+   "url": "https://www.aerchain.io/aiera.html",
+   "markdown": "https://www.aerchain.io/md/aiera.md",
+   "markdown_path": "md/aiera.md"
+  },
+  {
+   "slug": "knowledge-graph",
+   "title": "Procurement Knowledge Hub and Spend Analytics",
+   "description": "The SpendOS Knowledge Hub connects suppliers, items, prices, contracts and decisions, so spend analytics and every agent read from the same checked record.",
+   "section": "Agents",
+   "url": "https://www.aerchain.io/knowledge-graph.html",
+   "markdown": "https://www.aerchain.io/md/knowledge-graph.md",
+   "markdown_path": "md/knowledge-graph.md"
+  },
+  {
+   "slug": "lab",
+   "title": "Agentic Procurement Walkthroughs: SpendOS at Work",
+   "description": "Narrated walkthroughs of SpendOS on sample data: a request becomes a purchase order, quotes are compared, a negotiation runs its rounds and an award is signed.",
+   "section": "Agents",
+   "url": "https://www.aerchain.io/lab.html",
+   "markdown": "https://www.aerchain.io/md/lab.md",
+   "markdown_path": "md/lab.md"
+  },
+  {
+   "slug": "industries",
+   "title": "Procurement Software by Industry for All Spend",
+   "description": "See how direct and indirect procurement differs across eleven industries, where spend tends to leak in each, and how SpendOS agents and your people close it.",
+   "section": "Industries",
+   "url": "https://www.aerchain.io/industries.html",
+   "markdown": "https://www.aerchain.io/md/industries.md",
+   "markdown_path": "md/industries.md"
+  },
+  {
+   "slug": "industry-automotive",
+   "title": "Automotive Procurement Software for All Spend",
+   "description": "AI procurement software for automotive spend: metals, chips, parts and plants. See where direct and indirect spend leaks, and how agents and people close it.",
+   "section": "Industries",
+   "url": "https://www.aerchain.io/industry-automotive.html",
+   "markdown": "https://www.aerchain.io/md/industry-automotive.md",
+   "markdown_path": "md/industry-automotive.md"
+  },
+  {
+   "slug": "industry-chemicals",
+   "title": "Chemicals Procurement Software for All Your Spend",
+   "description": "AI procurement software for chemicals spend: feedstocks, catalysts, plant services and freight. See where spend leaks, and how agents and people close it.",
+   "section": "Industries",
+   "url": "https://www.aerchain.io/industry-chemicals.html",
+   "markdown": "https://www.aerchain.io/md/industry-chemicals.md",
+   "markdown_path": "md/industry-chemicals.md"
+  },
+  {
+   "slug": "industry-consumer-goods",
+   "title": "Consumer Goods (CPG) Procurement Software",
+   "description": "AI procurement software for consumer goods spend: commodities, packaging, co-packers and marketing. See where spend leaks, and how agents and people close it.",
+   "section": "Industries",
+   "url": "https://www.aerchain.io/industry-consumer-goods.html",
+   "markdown": "https://www.aerchain.io/md/industry-consumer-goods.md",
+   "markdown_path": "md/industry-consumer-goods.md"
+  },
+  {
+   "slug": "industry-energy",
+   "title": "Energy and Utilities Procurement Software",
+   "description": "AI procurement software for energy and utilities spend: fuel, equipment, projects and field services. See where spend leaks, and how agents and people close it.",
+   "section": "Industries",
+   "url": "https://www.aerchain.io/industry-energy.html",
+   "markdown": "https://www.aerchain.io/md/industry-energy.md",
+   "markdown_path": "md/industry-energy.md"
+  },
+  {
+   "slug": "industry-financial-services",
+   "title": "Financial Services Procurement Software",
+   "description": "AI procurement software for banking and financial services: technology, services, outsourcing and facilities. See where spend leaks and how it is closed.",
+   "section": "Industries",
+   "url": "https://www.aerchain.io/industry-financial-services.html",
+   "markdown": "https://www.aerchain.io/md/industry-financial-services.md",
+   "markdown_path": "md/industry-financial-services.md"
+  },
+  {
+   "slug": "industry-healthcare",
+   "title": "Healthcare Procurement Software for Providers",
+   "description": "AI procurement software for healthcare providers: consumables, drugs, equipment and facilities. See where spend leaks, and how agents and people close it.",
+   "section": "Industries",
+   "url": "https://www.aerchain.io/industry-healthcare.html",
+   "markdown": "https://www.aerchain.io/md/industry-healthcare.md",
+   "markdown_path": "md/industry-healthcare.md"
+  },
+  {
+   "slug": "industry-infrastructure",
+   "title": "Infrastructure and Capex Procurement Software",
+   "description": "AI procurement software for conglomerates and infrastructure: steel, equipment, EPC packages and O&M. See where spend leaks, and how agents and people close it.",
+   "section": "Industries",
+   "url": "https://www.aerchain.io/industry-infrastructure.html",
+   "markdown": "https://www.aerchain.io/md/industry-infrastructure.md",
+   "markdown_path": "md/industry-infrastructure.md"
+  },
+  {
+   "slug": "industry-manufacturing",
+   "title": "Manufacturing Procurement Software for All Spend",
+   "description": "AI procurement software for industrial manufacturing: materials, components, spares and capex. See where spend leaks, and how agents and people close it.",
+   "section": "Industries",
+   "url": "https://www.aerchain.io/industry-manufacturing.html",
+   "markdown": "https://www.aerchain.io/md/industry-manufacturing.md",
+   "markdown_path": "md/industry-manufacturing.md"
+  },
+  {
+   "slug": "industry-pharma",
+   "title": "Pharma and Life Sciences Procurement Software",
+   "description": "AI procurement software for pharma and life sciences: APIs, packaging, labs and clinical services. See where spend leaks, and how agents and people close it.",
+   "section": "Industries",
+   "url": "https://www.aerchain.io/industry-pharma.html",
+   "markdown": "https://www.aerchain.io/md/industry-pharma.md",
+   "markdown_path": "md/industry-pharma.md"
+  },
+  {
+   "slug": "industry-retail",
+   "title": "Retail Procurement Software: GNFR and Logistics",
+   "description": "AI procurement software for retail spend: goods for resale, logistics, stores and fit-outs. See where spend leaks, and how agents and your people close it.",
+   "section": "Industries",
+   "url": "https://www.aerchain.io/industry-retail.html",
+   "markdown": "https://www.aerchain.io/md/industry-retail.md",
+   "markdown_path": "md/industry-retail.md"
+  },
+  {
+   "slug": "industry-technology",
+   "title": "Technology Procurement Software for IT and Cloud",
+   "description": "AI procurement software for technology companies: cloud, software, hardware and contractors. See where spend leaks, and how agents and your people close it.",
+   "section": "Industries",
+   "url": "https://www.aerchain.io/industry-technology.html",
+   "markdown": "https://www.aerchain.io/md/industry-technology.md",
+   "markdown_path": "md/industry-technology.md"
+  },
+  {
+   "slug": "cg-pack",
+   "title": "Consumer Goods Sourcing: One Pack, 11 Decisions",
+   "description": "Take one pack of biscuits apart to see eleven buying decisions across strategic sourcing, tactical sourcing and indirect buying, and how SpendOS helps on each.",
+   "section": "Industries",
+   "url": "https://www.aerchain.io/cg-pack.html",
+   "markdown": "https://www.aerchain.io/md/cg-pack.md",
+   "markdown_path": "md/cg-pack.md"
+  },
+  {
+   "slug": "trust",
+   "title": "Procurement AI Security, Privacy, Responsible AI",
+   "description": "How SpendOS keeps each customer's data apart, limits what any AI model sees, meters every AI call and leaves the decisions that matter with your people.",
+   "section": "Trust",
+   "url": "https://www.aerchain.io/trust.html",
+   "markdown": "https://www.aerchain.io/md/trust.md",
+   "markdown_path": "md/trust.md"
+  },
+  {
+   "slug": "customers",
+   "title": "Procurement Case Studies and Customer Stories",
+   "description": "Procurement case studies from enterprises running spend on SpendOS, covering sourcing, guided buying, e-auctions and invoices, each with how it is measured.",
+   "section": "Proof",
+   "url": "https://www.aerchain.io/customers.html",
+   "markdown": "https://www.aerchain.io/md/customers.md",
+   "markdown_path": "md/customers.md"
+  },
+  {
+   "slug": "story-food-beverage",
+   "title": "Sourcing Case Study: A Food and Beverage Group",
+   "description": "How a global food and beverage group brought €606M of spend across 76 plants under management on SpendOS in six months, with each figure and its baseline.",
+   "section": "Proof",
+   "url": "https://www.aerchain.io/story-food-beverage.html",
+   "markdown": "https://www.aerchain.io/md/story-food-beverage.md",
+   "markdown_path": "md/story-food-beverage.md"
+  },
+  {
+   "slug": "story-reliance",
+   "title": "E-Sourcing Case Study: Reliance Runs on SpendOS",
+   "description": "How Reliance runs sourcing on SpendOS from SAP requisition to purchase order, with more than 15,600 sourcing events on one flow and SAP as the record.",
+   "section": "Proof",
+   "url": "https://www.aerchain.io/story-reliance.html",
+   "markdown": "https://www.aerchain.io/md/story-reliance.md",
+   "markdown_path": "md/story-reliance.md"
+  },
+  {
+   "slug": "story-ab-inbev",
+   "title": "Invoice Matching Case Study: AB InBev on SpendOS",
+   "description": "How AB InBev processes invoices on SpendOS in minutes instead of days, with each invoice matched to its order, receipt and contract terms before payment.",
+   "section": "Proof",
+   "url": "https://www.aerchain.io/story-ab-inbev.html",
+   "markdown": "https://www.aerchain.io/md/story-ab-inbev.md",
+   "markdown_path": "md/story-ab-inbev.md"
+  },
+  {
+   "slug": "story-jde-peets",
+   "title": "Guided Buying Case Study: JDE Peet's on SpendOS",
+   "description": "How JDE Peet's runs guided buying on SpendOS into SAP ECC, so requesters ask in their own words and each order lands in the ERP with its checks intact.",
+   "section": "Proof",
+   "url": "https://www.aerchain.io/story-jde-peets.html",
+   "markdown": "https://www.aerchain.io/md/story-jde-peets.md",
+   "markdown_path": "md/story-jde-peets.md"
+  },
+  {
+   "slug": "story-manjushree",
+   "title": "E-Auction Case Study: Manjushree Runs on SpendOS",
+   "description": "How Manjushree runs sourcing events and e-auctions on SpendOS with 87% supplier participation and 4.5% hard cash savings, measured against an agreed baseline.",
+   "section": "Proof",
+   "url": "https://www.aerchain.io/story-manjushree.html",
+   "markdown": "https://www.aerchain.io/md/story-manjushree.md",
+   "markdown_path": "md/story-manjushree.md"
+  },
+  {
+   "slug": "story-cars24",
+   "title": "Procure-to-Pay Case Study: Cars24 Runs on SpendOS",
+   "description": "How Cars24 moved procure-to-pay onto SpendOS and reached 99% adoption, with requests, approvals and orders running in one flow that people actually use.",
+   "section": "Proof",
+   "url": "https://www.aerchain.io/story-cars24.html",
+   "markdown": "https://www.aerchain.io/md/story-cars24.md",
+   "markdown_path": "md/story-cars24.md"
+  },
+  {
+   "slug": "resources",
+   "title": "Procurement Resources: Briefings and Glossary",
+   "description": "Procurement resources from Aerchain: customer stories, briefings for the CPO, CFO and CIO, narrated walkthroughs, a plain-word glossary and the 1% Community.",
+   "section": "Proof",
+   "url": "https://www.aerchain.io/resources.html",
+   "markdown": "https://www.aerchain.io/md/resources.md",
+   "markdown_path": "md/resources.md"
+  },
+  {
+   "slug": "guides",
+   "title": "Procurement AI Briefings and Whitepapers",
+   "description": "Six short briefings on agentic procurement, each written for one reader on the buying committee: the CPO, the CFO, the CIO, security, category leads and IT.",
+   "section": "Proof",
+   "url": "https://www.aerchain.io/guides.html",
+   "markdown": "https://www.aerchain.io/md/guides.md",
+   "markdown_path": "md/guides.md"
+  },
+  {
+   "slug": "glossary",
+   "title": "Procurement Glossary: Source-to-Pay Terms Defined",
+   "description": "A plain-language procurement glossary: source-to-pay, procure-to-pay, RFx, e-auction, tail spend, should-cost, guided buying, agentic procurement and more.",
+   "section": "Platform",
+   "url": "https://www.aerchain.io/glossary.html",
+   "markdown": "https://www.aerchain.io/md/glossary.md",
+   "markdown_path": "md/glossary.md"
+  },
+  {
+   "slug": "about",
+   "title": "About Aerchain, the Company That Builds SpendOS",
+   "description": "Aerchain builds SpendOS, the AI-native procurement platform. Meet the founders, the investors and the beliefs every release has to keep, and see where we work.",
+   "section": "Company",
+   "url": "https://www.aerchain.io/about.html",
+   "markdown": "https://www.aerchain.io/md/about.md",
+   "markdown_path": "md/about.md"
+  },
+  {
+   "slug": "careers",
+   "title": "Careers at Aerchain: Build Agentic Procurement",
+   "description": "Careers at Aerchain. Join the engineering, product, delivery and go-to-market teams building AI agents that run procurement for some of the largest enterprises.",
+   "section": "Company",
+   "url": "https://www.aerchain.io/careers.html",
+   "markdown": "https://www.aerchain.io/md/careers.md",
+   "markdown_path": "md/careers.md"
+  },
+  {
+   "slug": "contact",
+   "title": "See SpendOS on Your Own Spend: Request a Session",
+   "description": "Ask for a working session and see SpendOS run on your own spend, categories and market. Every route on this page reaches a named team with a stated reply time.",
+   "section": "Company",
+   "url": "https://www.aerchain.io/contact.html",
+   "markdown": "https://www.aerchain.io/md/contact.md",
+   "markdown_path": "md/contact.md"
+  }
+ ]
+}

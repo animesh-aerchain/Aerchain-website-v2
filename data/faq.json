@@ -1,0 +1,654 @@
+{
+ "site": "Aerchain",
+ "base": "https://www.aerchain.io/",
+ "questions": [
+  {
+   "question": "What is Aerchain?",
+   "answer": "Aerchain makes SpendOS, the operating system for every dollar your enterprise spends. Most procurement software waits for you to act. SpendOS runs the operational work on its own, brings what your enterprise knows to every decision, and comes to you when a decision needs a person.",
+   "page_title": "AI Procurement Software for All Enterprise Spend",
+   "source": "https://www.aerchain.io/"
+  },
+  {
+   "question": "What problem does Aerchain solve?",
+   "answer": "Every wave of procurement technology solved a data problem. Excel digitized information, RPA automated set steps and orchestrators connected systems. None of them put a decade of pricing history, negotiation outcomes and category trends to work on the next decision. SpendOS does.",
+   "page_title": "AI Procurement Software for All Enterprise Spend",
+   "source": "https://www.aerchain.io/"
+  },
+  {
+   "question": "How does Aerchain work with our existing systems?",
+   "answer": "Aerchain connects to your P2P, ERP, CLM, catalogs, supplier discovery and enterprise data systems, and adds an execution layer on top. Nothing is ripped out, and your ERP stays the system of record. See how SpendOS connects to your ERP",
+   "page_title": "AI Procurement Software for All Enterprise Spend",
+   "source": "https://www.aerchain.io/"
+  },
+  {
+   "question": "Why does this matter now?",
+   "answer": "Skilled buyers still spend hours comparing three quotes in three formats. With SpendOS, agents do that work, and your people keep the negotiations, the category strategy and the calls only a person can make.",
+   "page_title": "AI Procurement Software for All Enterprise Spend",
+   "source": "https://www.aerchain.io/"
+  },
+  {
+   "question": "What is guided buying?",
+   "answer": "People ask for what they need in their own words. Agents match each line to a catalog, a contract or a quick quote, and only the exceptions reach a buyer.",
+   "page_title": "Guided Buying and Intake Orchestration Software",
+   "source": "https://www.aerchain.io/buying.html"
+  },
+  {
+   "question": "Does the requester need training?",
+   "answer": "No. They ask in Teams, Slack, email or the web, in their own words. Aiera asks for anything missing. Adoption is usually above 95% within 90 days.",
+   "page_title": "Guided Buying and Intake Orchestration Software",
+   "source": "https://www.aerchain.io/buying.html"
+  },
+  {
+   "question": "What is the touchless limit?",
+   "answer": "The order value up to which an on-contract, in-budget line becomes a PO with no person involved. You set it per category and can change it at any time.",
+   "page_title": "Guided Buying and Intake Orchestration Software",
+   "source": "https://www.aerchain.io/buying.html"
+  },
+  {
+   "question": "Does it replace our catalog or our ERP?",
+   "answer": "No. It reads your catalogs, contracts and frameworks and writes the PO to the ERP you already run.",
+   "page_title": "Guided Buying and Intake Orchestration Software",
+   "source": "https://www.aerchain.io/buying.html"
+  },
+  {
+   "question": "What is autonomous sourcing?",
+   "answer": "Agents draft the RFx, find and invite suppliers, read every bid and model the award. Your buyers set the strategy and sign the award.",
+   "page_title": "Autonomous Sourcing and E-Sourcing RFx Software",
+   "source": "https://www.aerchain.io/sourcing.html"
+  },
+  {
+   "question": "Can we keep our own RFx templates?",
+   "answer": "Yes. The RFx author starts from your templates and clauses, and learns from the edits your buyers make.",
+   "page_title": "Autonomous Sourcing and E-Sourcing RFx Software",
+   "source": "https://www.aerchain.io/sourcing.html"
+  },
+  {
+   "question": "How are new suppliers found?",
+   "answer": "From your supplier base, past events across your group, and market sources you approve. New suppliers are onboarded and checked before they can bid.",
+   "page_title": "Autonomous Sourcing and E-Sourcing RFx Software",
+   "source": "https://www.aerchain.io/sourcing.html"
+  },
+  {
+   "question": "Who signs the award?",
+   "answer": "Always a person. Agents model the scenarios and write the note; the award is signed by the owner your policy names.",
+   "page_title": "Autonomous Sourcing and E-Sourcing RFx Software",
+   "source": "https://www.aerchain.io/sourcing.html"
+  },
+  {
+   "question": "Who sets the target and walk-away?",
+   "answer": "The Target setter proposes them from should-cost, index moves, last buys and alternate quotes. A buyer approves them before the first round.",
+   "page_title": "Autonomous Negotiation and E-Auction Software",
+   "source": "https://www.aerchain.io/negotiation.html"
+  },
+  {
+   "question": "When does the agent hand over?",
+   "answer": "When a supplier’s best and final offer is above target, when a supplier asks for a person, or when terms outside the playbook come up.",
+   "page_title": "Autonomous Negotiation and E-Auction Software",
+   "source": "https://www.aerchain.io/negotiation.html"
+  },
+  {
+   "question": "Can a supplier tell it is an agent?",
+   "answer": "Yes. Every message is signed by the agent and names the buyer who owns the negotiation.",
+   "page_title": "Autonomous Negotiation and E-Auction Software",
+   "source": "https://www.aerchain.io/negotiation.html"
+  },
+  {
+   "question": "What is should-cost analysis?",
+   "answer": "It works out what an item should cost from its material, conversion, freight and a fair margin, so every quote can be checked line by line.",
+   "page_title": "Should-Cost Analysis Software for Procurement",
+   "source": "https://www.aerchain.io/should-cost.html"
+  },
+  {
+   "question": "Which categories can be modeled?",
+   "answer": "Any category with a spec: packaging, metals, chemicals, components, logistics. Services are modeled from rate cards.",
+   "page_title": "Should-Cost Analysis Software for Procurement",
+   "source": "https://www.aerchain.io/should-cost.html"
+  },
+  {
+   "question": "Which indices do you use?",
+   "answer": "The ones you choose and license. Common ones cover metals, polymers, board, energy and freight.",
+   "page_title": "Should-Cost Analysis Software for Procurement",
+   "source": "https://www.aerchain.io/should-cost.html"
+  },
+  {
+   "question": "Does the supplier see our model?",
+   "answer": "No. Suppliers see the index move and the gap, never your full model.",
+   "page_title": "Should-Cost Analysis Software for Procurement",
+   "source": "https://www.aerchain.io/should-cost.html"
+  },
+  {
+   "question": "What is a three-way match?",
+   "answer": "Each invoice is checked against its purchase order and goods receipt before payment. SpendOS also checks it against the contract’s price and rebate terms.",
+   "page_title": "Supplier Management, CLM and Invoice Matching",
+   "source": "https://www.aerchain.io/suppliers.html"
+  },
+  {
+   "question": "How are duplicate vendors caught?",
+   "answer": "By tax ID, bank account, address and name matching at registration, before a vendor code is created.",
+   "page_title": "Supplier Management, CLM and Invoice Matching",
+   "source": "https://www.aerchain.io/suppliers.html"
+  },
+  {
+   "question": "What happens when a certificate expires?",
+   "answer": "The supplier is asked to renew weeks before. If it lapses, your policy decides whether new orders are held.",
+   "page_title": "Supplier Management, CLM and Invoice Matching",
+   "source": "https://www.aerchain.io/suppliers.html"
+  },
+  {
+   "question": "Can suppliers check payment status themselves?",
+   "answer": "Yes. They ask the supplier assistant by email or chat. It reads the status from your ERP.",
+   "page_title": "Supplier Management, CLM and Invoice Matching",
+   "source": "https://www.aerchain.io/suppliers.html"
+  },
+  {
+   "question": "Does SpendOS replace our ERP?",
+   "answer": "No. Your ERP stays the system of record. SpendOS proposes requisitions, orders and invoices, and your ERP validates, numbers and pays them.",
+   "page_title": "Procurement ERP Integration for SAP and Oracle",
+   "source": "https://www.aerchain.io/integrations.html"
+  },
+  {
+   "question": "Which ERPs do you work with?",
+   "answer": "SAP S/4HANA, ECC and Business One; Oracle; Microsoft Dynamics; and others through the same adapter method.",
+   "page_title": "Procurement ERP Integration for SAP and Oracle",
+   "source": "https://www.aerchain.io/integrations.html"
+  },
+  {
+   "question": "Can the agent change production on its own?",
+   "answer": "No. Mapping changes go to a test system first, and production changes need IT approval.",
+   "page_title": "Procurement ERP Integration for SAP and Oracle",
+   "source": "https://www.aerchain.io/integrations.html"
+  },
+  {
+   "question": "How much of our time does it take?",
+   "answer": "It peaks in design: a few workshops per category owner and half a day a week from the head of procurement. It drops once the first business is live.",
+   "page_title": "Procurement Software Implementation, Gate by Gate",
+   "source": "https://www.aerchain.io/implementation.html"
+  },
+  {
+   "question": "How is adoption measured?",
+   "answer": "Active users over invited users at day 90, and the share of orders raised through SpendOS.",
+   "page_title": "Procurement Software Implementation, Gate by Gate",
+   "source": "https://www.aerchain.io/implementation.html"
+  },
+  {
+   "question": "How is SpendOS different from a suite?",
+   "answer": "A suite gives people screens to do the work. SpendOS has agents do the work and brings people the decisions.",
+   "page_title": "Procurement Software Compared: Suites and Agents",
+   "source": "https://www.aerchain.io/why-spendos.html"
+  },
+  {
+   "question": "What is an AI-native procurement platform?",
+   "answer": "One built from the start for agents to do the work, with people making the calls that matter, rather than a suite with AI features added on.",
+   "page_title": "Procurement Software Compared: Suites and Agents",
+   "source": "https://www.aerchain.io/why-spendos.html"
+  },
+  {
+   "question": "Where do intake tools fit?",
+   "answer": "Intake tools route requests. SpendOS routes them and then does the buying, sourcing and negotiating.",
+   "page_title": "Procurement Software Compared: Suites and Agents",
+   "source": "https://www.aerchain.io/why-spendos.html"
+  },
+  {
+   "question": "Do we have to replace our suite?",
+   "answer": "No. Many customers keep their suite for contracts, orders and invoices.",
+   "page_title": "Procurement Software Compared: Suites and Agents",
+   "source": "https://www.aerchain.io/why-spendos.html"
+  },
+  {
+   "question": "What does an agent do without asking?",
+   "answer": "Only what your policy lets it do in that category, at the autonomy level you set. Everything else is prepared for a person.",
+   "page_title": "AI Agents for Procurement: 60 Agents, One Team",
+   "source": "https://www.aerchain.io/agents.html"
+  },
+  {
+   "question": "Can we switch an agent off?",
+   "answer": "Yes, per category, in one click. Work goes back to people with everything the agent prepared.",
+   "page_title": "AI Agents for Procurement: 60 Agents, One Team",
+   "source": "https://www.aerchain.io/agents.html"
+  },
+  {
+   "question": "Are the agents trained on our data?",
+   "answer": "No shared model is trained on your data. Your Knowledge Hub learns from your decisions, inside your tenant.",
+   "page_title": "AI Agents for Procurement: 60 Agents, One Team",
+   "source": "https://www.aerchain.io/agents.html"
+  },
+  {
+   "question": "What if the request is vague?",
+   "answer": "The Clarifier asks the one question that matters, in the same channel. It never sends a form.",
+   "page_title": "Procurement Intake Agents for Purchase Requests",
+   "source": "https://www.aerchain.io/agent-intake.html"
+  },
+  {
+   "question": "Can it read a quote or a spreadsheet?",
+   "answer": "Yes. Files, photos and emails are read like text, and each line is matched.",
+   "page_title": "Procurement Intake Agents for Purchase Requests",
+   "source": "https://www.aerchain.io/agent-intake.html"
+  },
+  {
+   "question": "Who sets the touchless limit?",
+   "answer": "You, per category. It can be changed at any time and every change is logged.",
+   "page_title": "Procurement Intake Agents for Purchase Requests",
+   "source": "https://www.aerchain.io/agent-intake.html"
+  },
+  {
+   "question": "Can we use our own templates?",
+   "answer": "Yes. The RFx author starts from your templates and clauses.",
+   "page_title": "AI Sourcing Agents for RFx and Supplier Discovery",
+   "source": "https://www.aerchain.io/agent-sourcing.html"
+  },
+  {
+   "question": "How are new suppliers checked?",
+   "answer": "Through the same onboarding and risk checks as any supplier, before they can bid.",
+   "page_title": "AI Sourcing Agents for RFx and Supplier Discovery",
+   "source": "https://www.aerchain.io/agent-sourcing.html"
+  },
+  {
+   "question": "Does it read scanned quotes?",
+   "answer": "Yes. Scans, PDFs, spreadsheets and emails are read, and every figure is traced to its source.",
+   "page_title": "AI Sourcing Agents for RFx and Supplier Discovery",
+   "source": "https://www.aerchain.io/agent-sourcing.html"
+  },
+  {
+   "question": "Does it work in other languages?",
+   "answer": "Yes. Bids in 23 languages are read and normalized.",
+   "page_title": "Bid Analysis Software for Like-for-Like Scoring",
+   "source": "https://www.aerchain.io/agent-bid-analysis.html"
+  },
+  {
+   "question": "Can we change the weights?",
+   "answer": "Yes, per event. The rubric is yours and is logged with the event.",
+   "page_title": "Bid Analysis Software for Like-for-Like Scoring",
+   "source": "https://www.aerchain.io/agent-bid-analysis.html"
+  },
+  {
+   "question": "Who sets the target?",
+   "answer": "The Target setter proposes it; a buyer approves it before round one.",
+   "page_title": "AI Negotiation Agents for Supplier Negotiation",
+   "source": "https://www.aerchain.io/agent-negotiation.html"
+  },
+  {
+   "question": "When does it hand over?",
+   "answer": "When the best and final is above target, when terms fall outside the playbook, or when a supplier asks for a person.",
+   "page_title": "AI Negotiation Agents for Supplier Negotiation",
+   "source": "https://www.aerchain.io/agent-negotiation.html"
+  },
+  {
+   "question": "Can I watch it negotiate?",
+   "answer": "Yes. The negotiation walkthrough shows each round and the point where the agent hands over.",
+   "page_title": "AI Negotiation Agents for Supplier Negotiation",
+   "source": "https://www.aerchain.io/agent-negotiation.html"
+  },
+  {
+   "question": "What visibility do bidders get?",
+   "answer": "Rank only by default. You can choose price visibility per lot.",
+   "page_title": "E-Auction Software with AI Agents and Bid Checks",
+   "source": "https://www.aerchain.io/agent-e-auction.html"
+  },
+  {
+   "question": "What happens on a collusion flag?",
+   "answer": "The lot is held for the committee. Other lots continue.",
+   "page_title": "E-Auction Software with AI Agents and Bid Checks",
+   "source": "https://www.aerchain.io/agent-e-auction.html"
+  },
+  {
+   "question": "Do suppliers need training?",
+   "answer": "A short mock auction, run by the agent. No portal training.",
+   "page_title": "E-Auction Software with AI Agents and Bid Checks",
+   "source": "https://www.aerchain.io/agent-e-auction.html"
+  },
+  {
+   "question": "Why a solver and not a language model?",
+   "answer": "Because an award split must be exact. Language models write the note; math decides the split.",
+   "page_title": "Award Scenario Optimization for Sourcing Events",
+   "source": "https://www.aerchain.io/agent-award.html"
+  },
+  {
+   "question": "Can we see the alternatives?",
+   "answer": "Yes. Every scenario is kept with its cost and the rules it meets.",
+   "page_title": "Award Scenario Optimization for Sourcing Events",
+   "source": "https://www.aerchain.io/agent-award.html"
+  },
+  {
+   "question": "What can Aiera do without asking?",
+   "answer": "What your policy allows at the autonomy level you set for that category. Everything else, it prepares for you.",
+   "page_title": "Aiera: Procurement AI Assistant for Every Channel",
+   "source": "https://www.aerchain.io/aiera.html"
+  },
+  {
+   "question": "Can I approve from email?",
+   "answer": "Yes. Approvals work from email, Teams, Slack and mobile, with the evidence on the card.",
+   "page_title": "Aiera: Procurement AI Assistant for Every Channel",
+   "source": "https://www.aerchain.io/aiera.html"
+  },
+  {
+   "question": "Do we need to clean our data first?",
+   "answer": "No. The Knowledge Hub is built from the work, and every record is checked as it joins. We do not make a data cleanse a precondition.",
+   "page_title": "Procurement Knowledge Hub and Spend Analytics",
+   "source": "https://www.aerchain.io/knowledge-graph.html"
+  },
+  {
+   "question": "Is our data used to train AI models?",
+   "answer": "No shared model is trained on your data. Your Knowledge Hub is yours and stays in your tenant.",
+   "page_title": "Procurement Knowledge Hub and Spend Analytics",
+   "source": "https://www.aerchain.io/knowledge-graph.html"
+  },
+  {
+   "question": "Does it replace our ERP or data lake?",
+   "answer": "No. Your ERP stays the record. The Knowledge Hub connects what the agents need to act.",
+   "page_title": "Procurement Knowledge Hub and Spend Analytics",
+   "source": "https://www.aerchain.io/knowledge-graph.html"
+  },
+  {
+   "question": "Are these walkthroughs real?",
+   "answer": "They show the steps SpendOS takes, on sample data. To see it on your own spend, ask for a working session.",
+   "page_title": "Agentic Procurement Walkthroughs: SpendOS at Work",
+   "source": "https://www.aerchain.io/lab.html"
+  },
+  {
+   "question": "Which walkthrough should I watch first?",
+   "answer": "The request walkthrough if you run buying. The negotiation walkthrough if you run sourcing.",
+   "page_title": "Agentic Procurement Walkthroughs: SpendOS at Work",
+   "source": "https://www.aerchain.io/lab.html"
+  },
+  {
+   "question": "Can SpendOS handle index-linked part prices?",
+   "answer": "Yes. It brings steel, aluminum and resin indices into every price comparison and flags each price that should have moved. Writing the formula into the contract, and checking each invoice against it, is being rolled out now.",
+   "page_title": "Automotive Procurement Software for All Spend",
+   "source": "https://www.aerchain.io/industry-automotive.html"
+  },
+  {
+   "question": "Can it show what is inside a piece price?",
+   "answer": "Yes. Should-cost breaks a quote into material, process, tooling and margin, so buyers negotiate the part of the price that moved, and tooling buried in the piece price becomes visible.",
+   "page_title": "Automotive Procurement Software for All Spend",
+   "source": "https://www.aerchain.io/industry-automotive.html"
+  },
+  {
+   "question": "Does it work with SAP and our supplier portals?",
+   "answer": "Yes. SAP stays the system of record. SpendOS prepares the order or the award; SAP validates and pays. The connection is set up in the first phase.",
+   "page_title": "Automotive Procurement Software for All Spend",
+   "source": "https://www.aerchain.io/industry-automotive.html"
+  },
+  {
+   "question": "How do we start?",
+   "answer": "Most automotive customers start with one plant or one category, such as MRO spares or freight, then add more once it runs well. The implementation page shows each step.",
+   "page_title": "Automotive Procurement Software for All Spend",
+   "source": "https://www.aerchain.io/industry-automotive.html"
+  },
+  {
+   "question": "Can SpendOS read our formula-priced contracts?",
+   "answer": "It brings the published index into every price comparison today. Checking each formula-priced invoice against the contract formula is being rolled out now.",
+   "page_title": "Chemicals Procurement Software for All Your Spend",
+   "source": "https://www.aerchain.io/industry-chemicals.html"
+  },
+  {
+   "question": "Can it catch demurrage and detention charges?",
+   "answer": "Yes. It compares terminal and tanker time with the terms you agreed and flags charges to dispute before they are paid. A person decides whether to raise the claim.",
+   "page_title": "Chemicals Procurement Software for All Your Spend",
+   "source": "https://www.aerchain.io/industry-chemicals.html"
+  },
+  {
+   "question": "Do you connect to ICIS or ChemAnalyst?",
+   "answer": "Yes. Third-party price feeds are connected for each customer, licensed by you or through Aerchain.",
+   "page_title": "Chemicals Procurement Software for All Your Spend",
+   "source": "https://www.aerchain.io/industry-chemicals.html"
+  },
+  {
+   "question": "How do we start?",
+   "answer": "Most chemicals customers start with one site or one category, such as plant services or packaging, then add more once it runs well. The implementation page shows each step.",
+   "page_title": "Chemicals Procurement Software for All Your Spend",
+   "source": "https://www.aerchain.io/industry-chemicals.html"
+  },
+  {
+   "question": "Can SpendOS help us time commodity buys?",
+   "answer": "Yes. It watches commodity prices and how much you have already bought ahead, and prepares the buy when prices move. Your buyer decides when to commit.",
+   "page_title": "Consumer Goods (CPG) Procurement Software",
+   "source": "https://www.aerchain.io/industry-consumer-goods.html"
+  },
+  {
+   "question": "Can it track rebates and volume terms?",
+   "answer": "Yes. Rebate terms are read from the contract, volumes are tracked from orders and receipts, and claims are raised when thresholds are passed.",
+   "page_title": "Consumer Goods (CPG) Procurement Software",
+   "source": "https://www.aerchain.io/industry-consumer-goods.html"
+  },
+  {
+   "question": "Does it work with SAP and our co-packers?",
+   "answer": "Yes. SAP or your other ERP stays the system of record. Co-packers quote, confirm and invoice through the same flow as other suppliers.",
+   "page_title": "Consumer Goods (CPG) Procurement Software",
+   "source": "https://www.aerchain.io/industry-consumer-goods.html"
+  },
+  {
+   "question": "How do we start?",
+   "answer": "Most consumer goods customers start with one business and a few categories, such as packaging or marketing, then add more once it runs well. The implementation page shows each step.",
+   "page_title": "Consumer Goods (CPG) Procurement Software",
+   "source": "https://www.aerchain.io/industry-consumer-goods.html"
+  },
+  {
+   "question": "Can SpendOS handle EPC tenders?",
+   "answer": "Yes. Package RFQs, two-envelope evaluation, bid leveling and award scenarios run in one flow, with the evaluation recorded for audit.",
+   "page_title": "Energy and Utilities Procurement Software",
+   "source": "https://www.aerchain.io/industry-energy.html"
+  },
+  {
+   "question": "Can it tie milestone payments to progress?",
+   "answer": "Yes. Each milestone is checked against the progress report and the contract before payment is released. A person signs off any exception.",
+   "page_title": "Energy and Utilities Procurement Software",
+   "source": "https://www.aerchain.io/industry-energy.html"
+  },
+  {
+   "question": "Can each site keep its own limits?",
+   "answer": "Yes. One policy for the group, with local approval limits for each site and business.",
+   "page_title": "Energy and Utilities Procurement Software",
+   "source": "https://www.aerchain.io/industry-energy.html"
+  },
+  {
+   "question": "How do we start?",
+   "answer": "Most energy customers start with one site or one category, such as field services or MRO, then add more once it runs well. The implementation page shows each step.",
+   "page_title": "Energy and Utilities Procurement Software",
+   "source": "https://www.aerchain.io/industry-energy.html"
+  },
+  {
+   "question": "Can SpendOS support our outsourcing risk process?",
+   "answer": "Yes. Vendor onboarding, documents and expiry alerts run in SpendOS. Your risk method and due-diligence provider stay in place; SpendOS routes the work and keeps the record.",
+   "page_title": "Financial Services Procurement Software",
+   "source": "https://www.aerchain.io/industry-financial-services.html"
+  },
+  {
+   "question": "Can it stop silent auto-renewals?",
+   "answer": "Yes. Every renewal date is tracked, and the contract owner gets the usage and price history before the notice period ends, so they decide in time.",
+   "page_title": "Financial Services Procurement Software",
+   "source": "https://www.aerchain.io/industry-financial-services.html"
+  },
+  {
+   "question": "Can it find unused licenses and market data seats?",
+   "answer": "Yes, once your identity and license systems are connected. Unused seats, and seats still paid for people who have left, are flagged before renewal.",
+   "page_title": "Financial Services Procurement Software",
+   "source": "https://www.aerchain.io/industry-financial-services.html"
+  },
+  {
+   "question": "Where is our data held?",
+   "answer": "The security pack, which you can request on the Trust page, covers data residency, security and legal terms.",
+   "page_title": "Financial Services Procurement Software",
+   "source": "https://www.aerchain.io/industry-financial-services.html"
+  },
+  {
+   "question": "Will clinicians have to change how they order?",
+   "answer": "No. They ask in words or pick from the catalog, and SpendOS shows the contracted equivalent and its price at the moment they ask.",
+   "page_title": "Healthcare Procurement Software for Providers",
+   "source": "https://www.aerchain.io/industry-healthcare.html"
+  },
+  {
+   "question": "Can it work across a hospital group?",
+   "answer": "Yes. One policy for the group, with local limits for each hospital, and demand pooled so the group buys with one voice.",
+   "page_title": "Healthcare Procurement Software for Providers",
+   "source": "https://www.aerchain.io/industry-healthcare.html"
+  },
+  {
+   "question": "Can it track rebates and the formulary?",
+   "answer": "Yes. Formulary rules are checked when a drug is ordered, and rebates and credits are tracked against what was bought, so they are claimed.",
+   "page_title": "Healthcare Procurement Software for Providers",
+   "source": "https://www.aerchain.io/industry-healthcare.html"
+  },
+  {
+   "question": "How do we start?",
+   "answer": "Most hospital groups start with one hospital or one category, such as medical consumables, then add more once it runs well. The implementation page shows each step.",
+   "page_title": "Healthcare Procurement Software for Providers",
+   "source": "https://www.aerchain.io/industry-healthcare.html"
+  },
+  {
+   "question": "Can each business keep its own ERP?",
+   "answer": "Yes. SpendOS works above every ERP in the group, with one method, and each ERP stays the system of record.",
+   "page_title": "Infrastructure and Capex Procurement Software",
+   "source": "https://www.aerchain.io/industry-infrastructure.html"
+  },
+  {
+   "question": "Does it handle BOQ-based tenders?",
+   "answer": "Yes. BOQ upload, two-envelope evaluation and configurable pre-qualification are supported, with bids compared on the same scope.",
+   "page_title": "Infrastructure and Capex Procurement Software",
+   "source": "https://www.aerchain.io/industry-infrastructure.html"
+  },
+  {
+   "question": "Can it check running bills against measured work?",
+   "answer": "Yes. Each bill is checked against the measurement record and the contract rates before payment. A person signs off any difference.",
+   "page_title": "Infrastructure and Capex Procurement Software",
+   "source": "https://www.aerchain.io/industry-infrastructure.html"
+  },
+  {
+   "question": "How do we start?",
+   "answer": "Most infrastructure customers start with one business or one project, such as site MRO or equipment hire, then add more once it runs well. The implementation page shows each step.",
+   "page_title": "Infrastructure and Capex Procurement Software",
+   "source": "https://www.aerchain.io/industry-infrastructure.html"
+  },
+  {
+   "question": "We are moving to S/4HANA. Should we wait?",
+   "answer": "No. SpendOS sits above the ERP and keeps running through a migration. Many customers use it to simplify what moves.",
+   "page_title": "Manufacturing Procurement Software for All Spend",
+   "source": "https://www.aerchain.io/industry-manufacturing.html"
+  },
+  {
+   "question": "Can plants keep their own approval limits?",
+   "answer": "Yes. One policy, turned into routing rules, with local limits where plants differ.",
+   "page_title": "Manufacturing Procurement Software for All Spend",
+   "source": "https://www.aerchain.io/industry-manufacturing.html"
+  },
+  {
+   "question": "Can it show what each plant pays for the same item?",
+   "answer": "Yes. Prices for the same part, spare or material are compared across plants, and gaps go to the category lead to close.",
+   "page_title": "Manufacturing Procurement Software for All Spend",
+   "source": "https://www.aerchain.io/industry-manufacturing.html"
+  },
+  {
+   "question": "How do we start?",
+   "answer": "Most manufacturers start with one plant or one category, such as MRO or freight, then add more once it runs well. The implementation page shows each step.",
+   "page_title": "Manufacturing Procurement Software for All Spend",
+   "source": "https://www.aerchain.io/industry-manufacturing.html"
+  },
+  {
+   "question": "Does SpendOS fit a GxP environment?",
+   "answer": "Every decision, approval and document is kept with its audit trail. Ask for the security pack and our validation approach to see how it fits your quality system.",
+   "page_title": "Pharma and Life Sciences Procurement Software",
+   "source": "https://www.aerchain.io/industry-pharma.html"
+  },
+  {
+   "question": "Can it track supplier qualification per material?",
+   "answer": "Certificates and audits are tracked for each supplier. Making approval per material, plant and market a hard gate is being rolled out now.",
+   "page_title": "Pharma and Life Sciences Procurement Software",
+   "source": "https://www.aerchain.io/industry-pharma.html"
+  },
+  {
+   "question": "Can it control clinical study change orders?",
+   "answer": "Yes. Each change order is checked against the study budget and the original scope, and anything beyond the limits you set goes to a person.",
+   "page_title": "Pharma and Life Sciences Procurement Software",
+   "source": "https://www.aerchain.io/industry-pharma.html"
+  },
+  {
+   "question": "How do we start?",
+   "answer": "Most pharma customers start with one site or one category, such as lab consumables, then add more once it runs well. The implementation page shows each step.",
+   "page_title": "Pharma and Life Sciences Procurement Software",
+   "source": "https://www.aerchain.io/industry-pharma.html"
+  },
+  {
+   "question": "Does SpendOS handle goods for resale?",
+   "answer": "Yes. It reviews cost-price changes, tracks vendor allowances and checks invoices for goods for resale. Your merchandising system stays the record for range and price.",
+   "page_title": "Retail Procurement Software: GNFR and Logistics",
+   "source": "https://www.aerchain.io/industry-retail.html"
+  },
+  {
+   "question": "Can it make sure vendor allowances are claimed?",
+   "answer": "Yes. Allowance terms are read from each agreement, matched to what was bought and sold, and claims are prepared for a person to send.",
+   "page_title": "Retail Procurement Software: GNFR and Logistics",
+   "source": "https://www.aerchain.io/industry-retail.html"
+  },
+  {
+   "question": "Can stores order without a buyer?",
+   "answer": "Yes. Store supplies and repairs are called off contracts, within the limits you set.",
+   "page_title": "Retail Procurement Software: GNFR and Logistics",
+   "source": "https://www.aerchain.io/industry-retail.html"
+  },
+  {
+   "question": "How do we start?",
+   "answer": "Most retailers start with one region or one category, such as store supplies, then add more once it runs well. The implementation page shows each step.",
+   "page_title": "Retail Procurement Software: GNFR and Logistics",
+   "source": "https://www.aerchain.io/industry-retail.html"
+  },
+  {
+   "question": "Can SpendOS see our SaaS usage?",
+   "answer": "Yes, once your identity and license systems are connected in the first phase. Usage then sits beside every renewal.",
+   "page_title": "Technology Procurement Software for IT and Cloud",
+   "source": "https://www.aerchain.io/industry-technology.html"
+  },
+  {
+   "question": "Can it manage cloud commitments?",
+   "answer": "It compares committed spend with actual use, so you renew with the numbers in front of you. Connecting your cloud billing is part of setup.",
+   "page_title": "Technology Procurement Software for IT and Cloud",
+   "source": "https://www.aerchain.io/industry-technology.html"
+  },
+  {
+   "question": "Can engineers still buy fast?",
+   "answer": "Yes. They ask in Slack or Teams, and standard items are ordered from the catalog with no buyer involved.",
+   "page_title": "Technology Procurement Software for IT and Cloud",
+   "source": "https://www.aerchain.io/industry-technology.html"
+  },
+  {
+   "question": "How do we start?",
+   "answer": "Most technology customers start with one team or one category, such as software renewals, then add more once it runs well. The implementation page shows each step.",
+   "page_title": "Technology Procurement Software for IT and Cloud",
+   "source": "https://www.aerchain.io/industry-technology.html"
+  },
+  {
+   "question": "Is our data used to train AI models?",
+   "answer": "No. Your data is never used to train, fine-tune or improve any model. Only masked fragments reach an external model, on enterprise terms.",
+   "page_title": "Procurement AI Security, Privacy, Responsible AI",
+   "source": "https://www.aerchain.io/trust.html"
+  },
+  {
+   "question": "Where is our data stored?",
+   "answer": "Your data, documents and backups stay in your region. The application and data tiers sit in private subnets with no route to the internet, and documents sit on storage paths keyed to your tenant.",
+   "page_title": "Procurement AI Security, Privacy, Responsible AI",
+   "source": "https://www.aerchain.io/trust.html"
+  },
+  {
+   "question": "Who approves what an agent does?",
+   "answer": "You do. You set how far agents go, category by category, and you can pull autonomy back at any time. Agents use only allowed tools, as the signed-in user, and no one can raise and approve the same request.",
+   "page_title": "Procurement AI Security, Privacy, Responsible AI",
+   "source": "https://www.aerchain.io/trust.html"
+  },
+  {
+   "question": "Why an operating system, not a tool?",
+   "answer": "Because the work spans every step from request to payment. One system with one memory can do the work; a set of tools hands it between people.",
+   "page_title": "About Aerchain, the Company That Builds SpendOS",
+   "source": "https://www.aerchain.io/about.html"
+  },
+  {
+   "question": "Who has invested in Aerchain?",
+   "answer": "Infosys, Pavestone, IndiaMART and Season Two Ventures. $16M raised in total.",
+   "page_title": "About Aerchain, the Company That Builds SpendOS",
+   "source": "https://www.aerchain.io/about.html"
+  },
+  {
+   "question": "Which certifications do you hold?",
+   "answer": "SOC 2 Type II and ISO 27001, with annual penetration testing. Reports are shared under NDA.",
+   "page_title": "About Aerchain, the Company That Builds SpendOS",
+   "source": "https://www.aerchain.io/about.html"
+  }
+ ]
+}
