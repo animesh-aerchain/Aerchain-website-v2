@@ -1512,7 +1512,7 @@ URL: https://www.aerchain.io/industries.html
 # Every industry buys differently. One system learns how you do.
 SpendOS keeps your categories, indices, approvals and suppliers in one Knowledge Hub, so agents follow your rules from day one.
 Find your industry → All customer stories →
-Savings lost a year At $10B revenue · directional $0 M Direct spend $0M Indirect spend $0M Tap an industry to see its leaks. Explore
+Savings lost a year Directional, for $10B revenue. $0 M Direct spend $0M Indirect spend $0M Tap an industry to see its leaks. Explore
 ## See where your industry’s spend leaks.
 The way your industry buys lives in your people’s heads: which index a contract follows, which supplier gets the rush order, which charge nobody questions.
 Search your industry
@@ -1567,7 +1567,7 @@ Every business in the group sources on one policy, with agents preparing events 
 Read the infrastructure story →
 ## Your ERP stays the record, and your rules stay yours.
 SpendOS sits on top of the systems you already run.
-EVERY BUSINESS · EVERY COUNTRY SpendOS PREPARES · PROPOSES Agents Policy Knowledge Hub PROPOSES PO, award, claim VALIDATES · PAYS your rules, your ledger Your ERP SYSTEM OF RECORD Vendor master Purchase order Goods receipt Invoice and pay START GATE GATE THEN WAVE BY WAVE FIRST BUSINESS LIVE A B C A Your ERP validates and pays, as it does today. SpendOS proposes the PO, award or claim. Integrations → B One policy and one Knowledge Hub The same rules and the same supplier, item and contract knowledge across every business and country. Knowledge Hub → C One business goes live first, behind agreed gates Implementation →
+The same in every business and country. SpendOS It prepares and proposes. Agents Policy Knowledge Hub SpendOS proposes a PO, award or claim. Your ERP validates and pays with your rules and ledger. Your ERP It stays the system of record. Vendor master Purchase order Goods receipt Invoice and pay Start Gate Gate Then wave by wave. First business goes live. A B C A Your ERP validates and pays, as it does today. SpendOS proposes the PO, award or claim. Integrations → B One policy and one Knowledge Hub The same rules and the same supplier, item and contract knowledge across every business and country. Knowledge Hub → C One business goes live first, behind agreed gates Implementation →
 ## See it in your industry.
 Pick your industry and size, and every number rebuilds around you.
 Experience SpendOS →

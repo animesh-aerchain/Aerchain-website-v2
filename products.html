@@ -152,6 +152,7 @@ a:hover .ar{transform:translateX(3px)}
 .sp-body .micro{color:var(--s400)}
 .sp-body .ax-tag{justify-self:start}
 #cy .cy-hd{padding-right:44px}
+#cyStep{text-transform:none;letter-spacing:.02em}
 .sp-how{color:var(--s200);font-size:15.5px;line-height:1.55;text-wrap:pretty}
 .art{display:grid;gap:6px;padding:14px 16px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.04)}
 .art .r1{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
@@ -293,7 +294,7 @@ a:hover .ar{transform:translateX(3px)}
 .rq{grid-column:1 / span 3;display:grid;gap:8px;align-content:start}
 .rqb{display:grid;gap:4px;text-align:left;padding:16px 18px;border:1px solid rgba(255,255,255,.12);background:transparent;cursor:pointer;color:var(--s300);transition:background .3s var(--ease),color .3s var(--ease),border-color .3s}
 .rqb b{font-weight:500;font-size:16px;line-height:1.3;color:inherit}
-.rqb span{font-family:var(--fm);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--s500)}
+.rqb span{font-family:var(--fm);font-size:12px;letter-spacing:.02em;text-transform:none;color:var(--s500)}
 .rqb:hover{border-color:rgba(255,255,255,.3);color:var(--s50)}
 .rqb[aria-selected="true"]{background:var(--s50);color:var(--s1500);border-color:var(--s50)}
 .rqb[aria-selected="true"] span{color:var(--s800)}
@@ -312,7 +313,7 @@ a:hover .ar{transform:translateX(3px)}
 .lanes{grid-column:8 / span 5;display:flex;align-items:center}
 .lanes svg{width:100%;height:auto;display:block;overflow:visible}
 .ln-t{font-family:var(--ff);font-size:15px;font-weight:500;fill:#DCDAD2;transition:fill .4s}
-.ln-p{font-family:var(--fm);font-size:12px;letter-spacing:.12em;fill:#9C9B95}
+.ln-p{font-family:var(--fm);font-size:14px;letter-spacing:.02em;fill:#9C9B95}
 .ln-on .ln-t{fill:#FFFFFF}
 .ln-on .ln-p{fill:#DCDAD2}
 .ln-base{stroke:#383735;stroke-width:6;stroke-dasharray:8 4}
@@ -433,9 +434,9 @@ a:hover .ar{transform:translateX(3px)}
 .cy-st.on .cy-gl.or{opacity:1}
 .cy-band{fill:none;stroke:#DCDAD2;stroke-width:22;stroke-linecap:butt}
 .cy-band-e{fill:none;stroke:#AFADA7;stroke-width:1;stroke-dasharray:2 3}
-.cy-bt{font-family:var(--fm);font-size:13.6px;letter-spacing:.16em;fill:#2E2E2C}
+.cy-bt{font-family:var(--fm);font-size:16px;letter-spacing:.06em;fill:#2E2E2C}
 .cy-hub-t{font-family:var(--ff);font-size:21px;font-weight:500;fill:#F2F1ED;text-anchor:middle;letter-spacing:-.01em}
-.cy-hub-m{font-family:var(--fm);font-size:9px;letter-spacing:.14em;fill:#AFADA7;text-anchor:middle}
+.cy-hub-m{font-family:var(--fm);font-size:14.6px;letter-spacing:0;fill:#AFADA7;text-anchor:middle}
 .cy-node{fill:#111110;stroke:#AFADA7;stroke-width:1}
 @media (prefers-reduced-motion:reduce){.cy-ring.flow,.cy-spoke.on{animation:none}}
 
@@ -498,7 +499,7 @@ a:hover .ar{transform:translateX(3px)}
   .ph{padding-top:calc(72px + 40px);padding-bottom:64px}
   .hero-facts{gap:20px}.hero-facts div{max-width:96px}.hero-facts b{font-size:28px}
   .cy{padding:16px 14px 20px}
-  .cy-n{font-size:25px}.cy-c{display:none}.cy-bt{font-size:16px;letter-spacing:.08em}
+  .cy-n{font-size:25px}.cy-c{display:none}.cy-bt{font-size:24px;letter-spacing:0}
   .cy-hub-t{font-size:24px}.cy-hub-m{display:none}
   .mode-h p{min-height:0}
   .cy-rd{grid-template-columns:1fr}
@@ -849,11 +850,11 @@ function scene(c){
    ========================================================= */
 var NS='http://www.w3.org/2000/svg',cy=$('#cySvg'),CX=320,CYY=312,CR=200,BR=276;
 var STG=[
- {n:'Sourcing',c:'RFX TO AWARD',a:-126,g:'cart',no:'01',t:'Next year’s RFQ for the bearing starts from $4.10 and its cost model.'},
- {n:'Negotiation',c:'ROUNDS · E-AUCTIONS',a:-54,g:'talk',no:'02',t:'Agents close the bearing deal at $4.10 a unit, inside your target.',you:'You award it'},
- {n:'Contract',c:'TERMS BECOME RULES',a:18,g:'doc',no:'03',t:'The price becomes a contract term. Nobody retypes it.'},
- {n:'Buying',c:'GUIDED, ON CONTRACT',a:90,g:'bag',no:'04',t:'Requesters see $4.10 in the catalog and order on contract.'},
- {n:'Invoice check',c:'MATCHED BEFORE PAYMENT',a:162,g:'rcpt',no:'05',t:'An invoice billed at $4.45 is held. The contract says $4.10.',you:'AP sees only this one'}
+ {n:'Sourcing',s:'Sourcing, step 1 of 5, runs from RFx to award.',a:-126,g:'cart',no:'01',t:'Next year’s RFQ for the bearing starts from $4.10 and its cost model.'},
+ {n:'Negotiation',s:'Negotiation, step 2 of 5, runs in rounds and e-auctions.',a:-54,g:'talk',no:'02',t:'Agents close the bearing deal at $4.10 a unit, inside your target.',you:'You award it'},
+ {n:'Contract',s:'Contract, step 3 of 5, turns terms into rules.',a:18,g:'doc',no:'03',t:'The price becomes a contract term. Nobody retypes it.'},
+ {n:'Buying',s:'Buying, step 4 of 5, is guided and on contract.',a:90,g:'bag',no:'04',t:'Requesters see $4.10 in the catalog and order on contract.'},
+ {n:'Invoice check',s:'Invoice check, step 5 of 5, matches invoices before payment.',a:162,g:'rcpt',no:'05',t:'An invoice billed at $4.45 is held. The contract says $4.10.',you:'AP sees only this one'}
 ];
 var GL={
  cart:'<path d="M-21,-15 h8 l3,7 h31 l-6,17 h-24 z"/><rect x="-14" y="12" width="26" height="3.5"/><circle cx="-10" cy="19" r="4.2"/><circle cx="8" cy="19" r="4.2"/>',
@@ -874,7 +875,7 @@ function arc(a0,a1,r){var p0=pol(a0,r),p1=pol(a1,r);return 'M'+p0[0].toFixed(1)+
   s+='<path id="bandPath" d="'+arc(-126,10,BR)+'"/></defs>';
   /* strategic spend track */
   s+='<path class="cy-band" d="'+arc(-126,10,BR)+'"/><path class="cy-band-e" d="'+arc(-126,10,BR-11)+'"/><path class="cy-band-e" d="'+arc(-126,10,BR+11)+'"/>';
-  s+='<text class="cy-bt" dy="4"><textPath href="#bandPath" startOffset="50%" text-anchor="middle">STRATEGIC SPEND · YOU LEAD, AGENTS PREPARE</textPath></text>';
+  s+='<text class="cy-bt" dy="6"><textPath href="#bandPath" startOffset="50%" text-anchor="middle">You lead strategic spend. Agents prepare.</textPath></text>';
   var bp=pol(-134,BR);s+='<g transform="translate('+bp[0].toFixed(1)+' '+bp[1].toFixed(1)+')"><circle r="17" fill="#111110"/><g transform="scale(.55)" fill="#F2F1ED">'+GL.person+'</g></g>';
   /* ring and spokes */
   s+='<circle class="cy-ring flow" cx="'+CX+'" cy="'+CYY+'" r="'+CR+'"/>';
@@ -882,23 +883,23 @@ function arc(a0,a1,r){var p0=pol(a0,r),p1=pol(a1,r);return 'M'+p0[0].toFixed(1)+
   /* hub */
   s+='<circle cx="'+CX+'" cy="'+CYY+'" r="96" fill="#111110"/><rect x="'+(CX-96)+'" y="'+(CYY-96)+'" width="192" height="192" fill="url(#sHub)" clip-path="url(#hubClip)"/>';
   for(var n=0;n<12;n++){var q=pol(n*30+15,112);s+='<rect class="cy-node" x="'+(q[0]-3).toFixed(1)+'" y="'+(q[1]-3).toFixed(1)+'" width="6" height="6"/>';}
-  s+='<text class="cy-hub-t" x="'+CX+'" y="'+(CYY-2)+'">Knowledge Hub</text><text class="cy-hub-m" x="'+CX+'" y="'+(CYY+20)+'">WHAT YOUR COMPANY KNOWS</text><text class="cy-hub-m" x="'+CX+'" y="'+(CYY+35)+'">READ BY 60 AGENTS</text>';
+  s+='<text class="cy-hub-t" x="'+CX+'" y="'+(CYY-2)+'">Knowledge Hub</text><text class="cy-hub-m" x="'+CX+'" y="'+(CYY+20)+'">60 agents read what</text><text class="cy-hub-m" x="'+CX+'" y="'+(CYY+37)+'">your company knows.</text>';
   /* stages */
   STG.forEach(function(st,i){var p=pol(st.a,CR),h=38,c=12;
     s+='<g class="cy-st" id="st'+i+'" tabindex="0" role="button" aria-label="'+st.n+'" transform="translate('+p[0].toFixed(1)+' '+p[1].toFixed(1)+')">'+
      '<path class="cy-tile" d="M-'+h+',-'+h+' H'+h+' V'+(h-c)+' L'+(h-c)+','+h+' H-'+h+' Z"/>'+
      '<g transform="scale(1.12)"><rect class="cy-gl" x="-26" y="-26" width="52" height="52" fill="url(#sInk)" mask="url(#gm-'+st.g+')"/><rect class="cy-gl or" x="-26" y="-26" width="52" height="52" fill="url(#sOr)" mask="url(#gm-'+st.g+')"/></g>'+
-     '<text class="cy-n" y="'+(h+24)+'">'+st.n+'</text><text class="cy-c" y="'+(h+40)+'">'+st.c+'</text></g>';});
+     '<text class="cy-n" y="'+(h+24)+'">'+st.n+'</text></g>';});
   s+='<rect id="cyPulse" x="-6" y="-6" width="12" height="12" fill="#F55A00"/>';
   cy.innerHTML=s;
 })();
 var cyI=1,cyPh='dwell',cyT=0,cyLast=0,cyHover=false,cyPause=0,cyVis=true,cyPulse=$('#cyPulse');
 var cySts=STG.map(function(_,i){return $('#st'+i);}),cySps=STG.map(function(_,i){return $('#sp'+i);});
 function cyArrive(i){cySts.forEach(function(g,k){g.classList.toggle('on',k===i);});cySps.forEach(function(l,k){l.classList.toggle('on',k===i);});
-  var st=STG[i];$('#cyStep').textContent=st.no+' of 05 · '+st.n.toUpperCase();$('#cyTxt').textContent=st.t;
+  var st=STG[i];$('#cyStep').textContent=st.s;$('#cyTxt').textContent=st.t;
   var y=$('#cyYou');y.classList.toggle('on',!!st.you);y.querySelector('span').textContent=st.you||'';}
 /* launch (2 Dec): caption keeps the height of its tallest step at this width */
-function cyFit(){var cap=document.querySelector('.cy-rd'),a=$('#cyStep'),b=$('#cyTxt'),y=$('#cyYou'),ys=y.querySelector('span'),ka=a.textContent,kb=b.textContent,kc=y.className,kd=ys.textContent,mx=0;cap.style.minHeight='';STG.forEach(function(st){a.textContent=st.no+' of 05 · '+st.n.toUpperCase();b.textContent=st.t;y.classList.toggle('on',!!st.you);ys.textContent=st.you||'';mx=Math.max(mx,cap.getBoundingClientRect().height);});a.textContent=ka;b.textContent=kb;y.className=kc;ys.textContent=kd;cap.style.minHeight=Math.ceil(mx)+'px';}
+function cyFit(){var cap=document.querySelector('.cy-rd'),a=$('#cyStep'),b=$('#cyTxt'),y=$('#cyYou'),ys=y.querySelector('span'),ka=a.textContent,kb=b.textContent,kc=y.className,kd=ys.textContent,mx=0;cap.style.minHeight='';STG.forEach(function(st){a.textContent=st.s;b.textContent=st.t;y.classList.toggle('on',!!st.you);ys.textContent=st.you||'';mx=Math.max(mx,cap.getBoundingClientRect().height);});a.textContent=ka;b.textContent=kb;y.className=kc;ys.textContent=kd;cap.style.minHeight=Math.ceil(mx)+'px';}
 cyFit();window.addEventListener('resize',cyFit);if(document.fonts)document.fonts.ready.then(cyFit);
 function cyPlace(a){var p=pol(a,CR);cyPulse.setAttribute('x',(p[0]-6).toFixed(1));cyPulse.setAttribute('y',(p[1]-6).toFixed(1));}
 function cyFrame(t){var dt=Math.min(60,t-(cyLast||t));cyLast=t;
@@ -954,12 +955,12 @@ gset(0,false);
 /* =========================================================
    PATHS: every request takes its own path
    ========================================================= */
-var LN=[{t:'Straight to purchase order',p:'YOUR PART · NONE'},{t:'An approver signs off',p:'YOUR PART · ONE APPROVAL'},{t:'Agents source and negotiate',p:'YOUR PART · THE AWARD'},{t:'You lead, agents prepare',p:'YOUR PART · EVERY CALL'}];
+var LN=[{t:'Straight to purchase order',p:'You don\u2019t need to do anything.'},{t:'An approver signs off',p:'You give one approval.'},{t:'Agents source and negotiate',p:'You make the award.'},{t:'You lead, agents prepare',p:'You make every call.'}];
 var RT=[
- {n:'Safety gloves, 400 pairs',m:'Plant stores · $190',r:[['On a rate contract',1],['Under your approval limit'],['Within budget']],l:0,o:'The PO was raised by itself.',need:false},
- {n:'Laptops for 12 new joiners',m:'IT · $14,400',r:[['Catalog item at a fixed price'],['Over the quarter’s IT budget',1],['Preferred supplier']],l:1,o:'You give one approval.',need:true},
- {n:'Annual freight lane, Chicago to Dallas',m:'Logistics · no contract yet',r:[['No contract in place',1],['Four approved carriers'],['Inside your negotiation guardrails']],l:2,o:'Final offers are in. You award.',need:true},
- {n:'Substation EPC tender',m:'Capex · strategic tier',r:[['Strategic spend tier',1],['New suppliers to qualify'],['Legal review required']],l:3,o:'You lead with bids and should-cost.',need:true}
+ {n:'Safety gloves, 400 pairs',m:'Plant stores ask to spend $190.',r:[['On a rate contract',1],['Under your approval limit'],['Within budget']],l:0,o:'The PO was raised by itself.',need:false},
+ {n:'Laptops for 12 new joiners',m:'IT asks to spend $14,400.',r:[['Catalog item at a fixed price'],['Over the quarter’s IT budget',1],['Preferred supplier']],l:1,o:'You give one approval.',need:true},
+ {n:'Annual freight lane, Chicago to Dallas',m:'Logistics has no contract yet.',r:[['No contract in place',1],['Four approved carriers'],['Inside your negotiation guardrails']],l:2,o:'Final offers are in. You award.',need:true},
+ {n:'Substation EPC tender',m:'This is strategic-tier capex.',r:[['Strategic spend tier',1],['New suppliers to qualify'],['Legal review required']],l:3,o:'You lead with bids and should-cost.',need:true}
 ];
 var svgNS='http://www.w3.org/2000/svg',lsv=$('#lanes'),LY=[70,170,270,370],X0=0,XL=170,XE=500,YM=220;
 function el(t,a,p){var e=document.createElementNS(svgNS,t);for(var k in a)e.setAttribute(k,a[k]);(p||lsv).appendChild(e);return e;}
@@ -976,8 +977,8 @@ LY.forEach(function(y,i){
 });
 el('rect',{x:-6,y:YM-6,width:12,height:12,fill:'#1B1B19',stroke:'#DCDAD2'});
 var tok=el('rect',{x:-5,y:-5,width:10,height:10,fill:'#F2F1ED',opacity:0});
-var outG=el('g',{opacity:0}),outR=el('rect',{x:0,y:0,width:10,height:34,fill:'#FFFFFF'},outG),outT=el('text',{x:0,y:0,'font-family':'Geist Mono, ui-monospace, monospace','font-size':'12','letter-spacing':'1.2'},outG);
-var lnList=$('#lnList');lnList.innerHTML=LN.map(function(l,i){return '<li><b class="'+(i%2?'ax-ico-p':'ax-ico-a')+'">'+l.t+'</b><span>'+l.p.replace('YOUR PART · ','Your part: ').toLowerCase().replace('your part:','Your part:')+'</span><em></em></li>';}).join('');var lnLis=[].slice.call(lnList.children);
+var outG=el('g',{opacity:0}),outR=el('rect',{x:0,y:0,width:10,height:34,fill:'#FFFFFF'},outG),outT=el('text',{x:0,y:0,'font-family':'Geist Mono, ui-monospace, monospace','font-size':'13.5','letter-spacing':'1'},outG);
+var lnList=$('#lnList');lnList.innerHTML=LN.map(function(l,i){return '<li><b class="'+(i%2?'ax-ico-p':'ax-ico-a')+'">'+l.t+'</b><span>'+l.p+'</span><em></em></li>';}).join('');var lnLis=[].slice.call(lnList.children);
 var rqEl=$('#rq'),pckL=$('#pckL'),pckPath=$('#pckPath'),ri=-1,rTimer=null,rAnim=null,rHover=false,rPause=0;
 rqEl.innerHTML=RT.map(function(r,i){return '<button type="button" class="rqb" role="tab" aria-selected="false" data-i="'+i+'"><b>'+r.n+'</b><span>'+r.m+'</span></button>';}).join('');
 var rqbs=[].slice.call(rqEl.children);
