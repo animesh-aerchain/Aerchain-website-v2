@@ -336,51 +336,6 @@
    "markdown_path": "md/story-food-beverage.md"
   },
   {
-   "slug": "story-reliance",
-   "title": "E-Sourcing Case Study: Reliance Runs on SpendOS",
-   "description": "How Reliance runs sourcing on SpendOS from SAP requisition to purchase order, with more than 15,600 sourcing events on one flow and SAP as the record.",
-   "section": "Proof",
-   "url": "https://www.aerchain.io/story-reliance.html",
-   "markdown": "https://www.aerchain.io/md/story-reliance.md",
-   "markdown_path": "md/story-reliance.md"
-  },
-  {
-   "slug": "story-ab-inbev",
-   "title": "Invoice Matching Case Study: AB InBev on SpendOS",
-   "description": "How AB InBev processes invoices on SpendOS in minutes instead of days, with each invoice matched to its order, receipt and contract terms before payment.",
-   "section": "Proof",
-   "url": "https://www.aerchain.io/story-ab-inbev.html",
-   "markdown": "https://www.aerchain.io/md/story-ab-inbev.md",
-   "markdown_path": "md/story-ab-inbev.md"
-  },
-  {
-   "slug": "story-jde-peets",
-   "title": "Guided Buying Case Study: JDE Peet's on SpendOS",
-   "description": "How JDE Peet's runs guided buying on SpendOS into SAP ECC, so requesters ask in their own words and each order lands in the ERP with its checks intact.",
-   "section": "Proof",
-   "url": "https://www.aerchain.io/story-jde-peets.html",
-   "markdown": "https://www.aerchain.io/md/story-jde-peets.md",
-   "markdown_path": "md/story-jde-peets.md"
-  },
-  {
-   "slug": "story-manjushree",
-   "title": "E-Auction Case Study: Manjushree Runs on SpendOS",
-   "description": "How Manjushree runs sourcing events and e-auctions on SpendOS with 87% supplier participation and 4.5% hard cash savings, measured against an agreed baseline.",
-   "section": "Proof",
-   "url": "https://www.aerchain.io/story-manjushree.html",
-   "markdown": "https://www.aerchain.io/md/story-manjushree.md",
-   "markdown_path": "md/story-manjushree.md"
-  },
-  {
-   "slug": "story-cars24",
-   "title": "Procure-to-Pay Case Study: Cars24 Runs on SpendOS",
-   "description": "How Cars24 moved procure-to-pay onto SpendOS and reached 99% adoption, with requests, approvals and orders running in one flow that people actually use.",
-   "section": "Proof",
-   "url": "https://www.aerchain.io/story-cars24.html",
-   "markdown": "https://www.aerchain.io/md/story-cars24.md",
-   "markdown_path": "md/story-cars24.md"
-  },
-  {
    "slug": "resources",
    "title": "Procurement Resources: Briefings and Glossary",
    "description": "Procurement resources from Aerchain: customer stories, briefings for the CPO, CFO and CIO, narrated walkthroughs, a plain-word glossary and the 1% Community.",

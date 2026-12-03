@@ -97,7 +97,7 @@ We measure this across all our customers.
 
 99 %
 
-adoption at Cars24
+adoption at a customer
 
 Published on aerchain.io.
 
@@ -122,8 +122,6 @@ Active users over invited users at day 90, and the share of orders raised throug
 Walk through a plan for your first business with the delivery lead.
 
 Experience SpendOS
-
-Read the Cars24 story
 
 ---
 

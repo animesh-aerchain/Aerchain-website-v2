@@ -282,7 +282,6 @@ No. It reads your catalogs, contracts and frameworks and writes the PO to the ER
 ## See guided buying run on your own spend.
 A live session on your own spend takes about 45 minutes.
 Experience SpendOS →
-See how agents run a sourcing event → Read the JDE Peet’s story →
 
 ## Autonomous Sourcing and E-Sourcing RFx Software
 
@@ -338,7 +337,7 @@ more sourcing events per buyer in six months
 Events per buyer at month six over the month before go-live. A global food and beverage group.
 15,600 +
 sourcing events run on SpendOS
-Completed events from SAP requisition to PO, at Reliance.
+Completed events from SAP requisition to PO, at a customer.
 ## Sourcing writes back to your ERP, which stays the record.
 Supplier bids Market indices SpendOS Runs the event Signed award A 60 · C 40 PO 4500318 Your ERP Requisitions in, POs out
 SAP requisitions in Events start from the PR and its cost center
@@ -359,7 +358,6 @@ Always a person. Agents model the scenarios and write the note; the award is sig
 ## See autonomous sourcing run on your own spend.
 A live session on your own spend takes about 45 minutes.
 Experience SpendOS →
-See how agents negotiate → Read the Reliance story →
 
 ## Autonomous Negotiation and E-Auction Software
 
@@ -424,7 +422,7 @@ below opening bids on a $150M auction
 Final price against opening bids, same lots and volumes. An industrial conglomerate.
 4.5 %
 hard cash savings
-Against last price paid on the same items. Manjushree, published on aerchain.io.
+Against last price paid on the same items. A customer, published on aerchain.io.
 ## E-auction rooms run reverse auctions, and results go to your ERP.
 Email and chat Should-cost models SpendOS Runs the rounds Agreed price $1.86 / kg Contract 4600127 Your ERP Contract and PO terms
 Email and chat Suppliers negotiate without a new portal
@@ -443,7 +441,6 @@ Yes. Every message is signed by the agent and names the buyer who owns the negot
 ## See agent-run negotiation on your own spend.
 A live session on your own spend takes about 45 minutes.
 Experience SpendOS →
-See what the price should be → Read the Manjushree story →
 
 ## Should-Cost Analysis Software for Procurement
 
@@ -550,7 +547,7 @@ to process an invoice, down from about 10 days
 Median time from invoice arrival to approval for payment. A global brewer.
 97 %
 cycle time reduction on invoices
-AB InBev, published on aerchain.io.
+A customer, published on aerchain.io.
 ## Contract lifecycle management keeps every term on one record.
 Registries and sanctions Contracts SpendOS Keeps the record Vendor form Supplier A V-204417 Your ERP Vendor master, payments
 Vendor master Codes created and updated in your ERP
@@ -571,7 +568,6 @@ Yes. They ask the supplier assistant by email or chat. It reads the status from 
 ## See supplier management run on your own suppliers.
 A live session on your own spend takes about 45 minutes.
 Experience SpendOS →
-See how SpendOS connects to your ERP → Read the AB InBev story →
 
 ## Procurement ERP Integration for SAP and Oracle
 
@@ -696,7 +692,7 @@ Buyers get training sessions built for their role.
 user adoption within 90 days
 We measure this across all our customers.
 99 %
-adoption at Cars24
+adoption at a customer
 Published on aerchain.io.
 4 weeks
 head start for champions before go-live
@@ -709,7 +705,6 @@ Active users over invited users at day 90, and the share of orders raised throug
 ## Start with one business, then go wave by wave.
 Walk through a plan for your first business with the delivery lead.
 Experience SpendOS →
-Read the Cars24 story →
 
 ## Procurement Software Compared: Suites and Agents
 
@@ -987,8 +982,8 @@ You decide: release it or edit it first .
 Audit slip Sourcing Mid-size AI models do the drafting. Every extracted price is traced to its page. The agents never show one bid to another supplier. Every step logged
 ## Sourcing agents are measured on preparation time and supplier response.
 15,600 +
-sourcing events at Reliance
-Reliance, published on aerchain.io.
+sourcing events at a customer
+A customer, published on aerchain.io.
 ## Questions buyers ask about sourcing agents.
 Can we use our own templates?
 Yes. The RFx author starts from your templates and clauses.
@@ -1141,7 +1136,7 @@ of RFQs negotiated by agents
 A global brewer, over all RFQs in the period.
 4.5 %
 hard cash savings
-Manjushree, against last price paid.
+A customer, against last price paid.
 ## Questions buyers ask about negotiation agents.
 Who sets the target?
 The Target setter proposes it; a buyer approves it before round one.
@@ -1208,7 +1203,7 @@ saved on a $150M auction
 Final against opening bids on the same lots and volumes.
 87 %
 vendor participation
-Manjushree, published on aerchain.io.
+A customer, published on aerchain.io.
 ## Questions buyers ask about e-auction agents.
 What visibility do bidders get?
 Rank only by default. You can choose price visibility per lot.
@@ -2022,7 +2017,7 @@ Asia Gulf Europe US
 The chart shows a typical year for the sector in Asia , not your own calendar.
 ## Conglomerates already run their sourcing on SpendOS.
 15,600 +
-sourcing events at Reliance
+sourcing events at a customer
 SAP requisition to PO.
 $15 M
 saved in three weeks on a $150M auction
@@ -2042,7 +2037,7 @@ Most infrastructure customers start with one business or one project, such as si
 ## See it on your own spend.
 Send your revenue and top categories, and we come back with your infrastructure lens and a first-year case.
 Experience SpendOS →
-Read how Reliance runs sourcing on SpendOS →
+Read how a customer runs sourcing on SpendOS →
 
 ## Manufacturing Procurement Software for All Spend
 
@@ -2089,13 +2084,12 @@ $15 M
 saved in three weeks on a $150M auction
 Final against opening bids on the same lots. Industrial conglomerate.
 4.5 %
-hard cash savings at Manjushree
+hard cash savings at a customer
 Against last price paid. Published on aerchain.io.
 87 %
 vendor participation in auctions
-Manjushree, published on aerchain.io.
+A customer, published on aerchain.io.
 “Aerchain dramatically increased our auction efficiency, with 87% vendor participation.”
-Ayanish Sen Head of Purchase, Manjushree
 ## Questions manufacturing procurement teams ask.
 We are moving to S/4HANA. Should we wait?
 No. SpendOS sits above the ERP and keeps running through a migration. Many customers use it to simplify what moves.
@@ -2108,7 +2102,7 @@ Most manufacturers start with one plant or one category, such as MRO or freight,
 ## See it on your own spend.
 Send your revenue and top categories, and we come back with your manufacturing lens and a first-year case.
 Experience SpendOS →
-Read how Manjushree runs e-auctions on SpendOS →
+Read how a customer runs e-auctions on SpendOS →
 
 ## Pharma and Life Sciences Procurement Software
 
@@ -2310,7 +2304,6 @@ Shares are a directional planning model for a typical biscuit maker, not your da
 ## See it on your own spend.
 Send your revenue and top categories, and we come back with the same breakdown for your company.
 Experience SpendOS →
-Back to consumer goods → Read the JDE Peet’s story →
 
 ## Procurement AI Security, Privacy, Responsible AI
 
@@ -2444,7 +2437,7 @@ Experience SpendOS → What customers measure →
 One customer’s results at month 6 €606 M managed spend +35 % events per buyer Month before go-live Month 6
 ## Each customer vouches for the products it uses.
 97 %
-### AB InBev processes invoices 97% faster.
+### A customer processes invoices 97% faster.
 Consumer goods, invoices
 →
 €606 M
@@ -2452,19 +2445,19 @@ Consumer goods, invoices
 Consumer goods, sourcing
 →
 15,600 +
-### Reliance runs 15,600+ sourcing events on SpendOS.
+### A customer runs 15,600+ sourcing events on SpendOS.
 Conglomerates and infrastructure, sourcing
 →
 SAP ECC
-### JDE Peet’s runs guided buying into SAP ECC.
+### A customer runs guided buying into SAP ECC.
 Consumer goods, guided buying
 →
 99 %
-### Cars24 reached 99% adoption.
+### A customer reached 99% adoption.
 Retail, e-commerce and logistics, procure-to-pay
 →
 4.5 %
-### Manjushree records 4.5% hard cash savings.
+### A customer records 4.5% hard cash savings.
 Industrial manufacturing, sourcing and e-auctions
 →
 ## These are the definitions customers agree before go-live.
@@ -2524,185 +2517,6 @@ Savings are counted against a baseline finance agreed for each category: last pr
 We will show the same flow on your spend, with your baselines.
 Experience SpendOS →
 See the sourcing product they use → See the consumer goods page →
-
-## E-Sourcing Case Study: Reliance Runs on SpendOS
-
-URL: https://www.aerchain.io/story-reliance.html
-
-# Reliance runs sourcing on SpendOS, from SAP requisition to purchase order.
-Conglomerates and infrastructure, with more than 15,600 sourcing events on one flow and SAP as the record.
-Experience SpendOS → See where your industry leaks →
-PR 1000482 SAP requisition
-Transformer spares, one site
-The buyer signs.
-PO 4500918 Purchase order Transformer spares 1 lot Written back to SAP
-Illustration with sample data.
-## Here is what changed, with each figure and its baseline.
-15,600 + sourcing events These are completed events, from SAP requisition to purchase order, as counted in SpendOS. SAP stays the record Requisitions in, POs back, with SAP checks.
-## This is how they bought before SpendOS.
-The highlighted stages now run on SpendOS.
-Before SpendOS
-Requisitions were raised in SAP and sourced through separate tools and email, with the event history spread across teams.
-On SpendOS
-Request
-Sourcing
-Contract
-Purchase order
-Receipt
-Invoice
-Freedom
-Requisitions arrive from SAP and are structured on arrival.
-Judgment
-Every sourcing event runs in one flow, with evaluation and award on record.
-## Could this work for you?
-We will show the same flow on your spend, with your baselines.
-Experience SpendOS →
-See the sourcing product they use → See the infrastructure page →
-
-## Invoice Matching Case Study: AB InBev on SpendOS
-
-URL: https://www.aerchain.io/story-ab-inbev.html
-
-# AB InBev now processes invoices in minutes instead of days.
-Consumer goods, with each invoice matched to its order, receipt and contract terms before the ERP pays.
-Experience SpendOS → See where your industry leaks →
-PO 4500377 Purchase order
-GR 5000214 Goods receipt
-INV-77120 Supplier invoice
-Packaging film, 12 lines
-Total $48,210
-PO Receipt Contract
-Illustration with sample data.
-## Here is what changed, with each figure and its baseline.
-97 % Before After cycle time reduction We measure the time from invoice arrival to approval for payment, before and after go-live.
-30 min
-30 min About 10 days
-to process an invoice
-ERP still pays SpendOS reads and matches; the ERP pays.
-## This is how they bought before SpendOS.
-The highlighted stages now run on SpendOS.
-Before SpendOS
-Invoices arrived in many formats and were keyed and matched by hand, so approval took days.
-On SpendOS
-Request
-Sourcing
-Contract
-Purchase order
-Receipt
-Invoice
-Freedom
-Invoices are read on arrival and matched to the PO and receipt.
-Judgment
-Only mismatches reach a person, with the evidence.
-“Aerchain revolutionized our invoice processing, cutting time from days to minutes.”
-Ronan Gaeti Sr. Global Director, AB InBev
-## Could this work for you?
-We will show the same flow on your spend, with your baselines.
-Experience SpendOS →
-See the invoice matching product they use → See the consumer goods page →
-
-## Guided Buying Case Study: JDE Peet's on SpendOS
-
-URL: https://www.aerchain.io/story-jde-peets.html
-
-# JDE Peet’s runs guided buying on SpendOS, straight into SAP ECC.
-Consumer goods, with requests in plain words, punch-out catalogs and purchase orders that land in SAP ECC.
-Experience SpendOS → See where your industry leaks →
-Punch-out Supplier catalog
-PO 4500211 SAP ECC order Laptops 40 In SAP ECC
-“40 laptops for the Chicago office by January 15.”
-Illustration with sample data.
-## Here is what changed in how they buy.
-AI intake Requests in plain words. Punch -out catalogs Supplier sites inside guided buying. ECC POs to SAP POs flow to SAP ECC.
-## This is how they bought before SpendOS.
-The highlighted stages now run on SpendOS. Your ERP keeps the record and pays.
-Before SpendOS
-Requesters searched catalogs and forms on their own, and much spend went off-contract.
-On SpendOS
-Request
-Sourcing
-Contract
-Purchase order
-Receipt
-Invoice
-Freedom
-Guided buying, AI intake, catalogs, approvals and punch-out all run on SpendOS.
-Judgment
-Approvals are routed by policy, with the evidence on the card.
-## Could this work for you?
-We will show the same flow on your spend, with your baselines.
-Experience SpendOS →
-See the guided buying product they use → See the consumer goods page →
-
-## E-Auction Case Study: Manjushree Runs on SpendOS
-
-URL: https://www.aerchain.io/story-manjushree.html
-
-# Manjushree runs e-auctions on SpendOS with 87% supplier participation.
-Industrial manufacturing, with sourcing events and e-auctions on one flow, measured against last price paid.
-Experience SpendOS → See where your industry leaks →
-AUC-0612 Reverse auction
-PET preforms, two lots
-Last price paid
-7 of 8 bidding
-Illustration with sample data.
-## Here is what changed, with each figure and its baseline.
-4.5 % Last price paid On SpendOS hard cash savings The savings are measured against the last price paid for the same items. 87 % Invited Bid vendor participation In auctions run on SpendOS.
-## This is how they bought before SpendOS.
-The highlighted stages now run on SpendOS. Your ERP keeps the record and pays.
-Before SpendOS
-Auctions were set up by hand and many invited suppliers did not take part.
-On SpendOS
-Request
-Sourcing
-Contract
-Purchase order
-Receipt
-Invoice
-Freedom
-Agents set up each auction from its sourcing event.
-Judgment
-Bidders are briefed and supported, so more of them bid.
-“Aerchain dramatically increased our auction efficiency, with 87% vendor participation.”
-Ayanish Sen Head of Purchase, Manjushree
-## Could this work for you?
-We will show the same flow on your spend, with your baselines.
-Experience SpendOS →
-See the negotiation product they use → See the manufacturing page →
-
-## Procure-to-Pay Case Study: Cars24 Runs on SpendOS
-
-URL: https://www.aerchain.io/story-cars24.html
-
-# Cars24 moved procure-to-pay onto SpendOS, and 99% of its people use it.
-Retail, e-commerce and logistics, with requests, approvals and orders in one flow people actually use.
-Experience SpendOS → See where your industry leaks →
-Cars24 Invited users Active 99%
-“Office chairs for the Atlanta hub, 60 units.”
-Illustration with sample data.
-## Here is what changed, with each figure and its baseline.
-99 % Invited Active adoption rate Active over invited users. P2P procure-to-pay, end to end Request to invoice on SpendOS. ERP still pays
-## This is how they bought before SpendOS.
-The highlighted stages now run on SpendOS.
-Before SpendOS
-A fast-growing business bought through email and spreadsheets, and approvals lagged the pace of growth.
-On SpendOS
-Request
-Sourcing
-Contract
-Purchase order
-Receipt
-Invoice
-Freedom
-Requests become POs without requesters filling in forms.
-Judgment
-Approvals are routed by policy.
-“Aerchain revolutionized our P2P operations at Cars24, increasing procurement efficiency multi-fold.”
-Anupam Iyer Supply Chain Director, Cars24
-## Could this work for you?
-We will show the same flow on your spend, with your baselines.
-Experience SpendOS →
-See the guided buying product they use → See the retail page →
 
 ## Procurement Resources: Briefings and Glossary
 

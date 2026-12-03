@@ -73,7 +73,7 @@ Median time from invoice arrival to approval for payment. A global brewer.
 
 cycle time reduction on invoices
 
-AB InBev, published on aerchain.io.
+A customer, published on aerchain.io.
 
 ## Contract lifecycle management keeps every term on one record.
 
@@ -114,8 +114,6 @@ Yes. They ask the supplier assistant by email or chat. It reads the status from 
 A live session on your own spend takes about 45 minutes.
 
 Experience SpendOS
-
-See how SpendOS connects to your ERP Read the AB InBev story
 
 ---
 
