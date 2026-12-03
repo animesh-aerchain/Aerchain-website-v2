@@ -282,7 +282,7 @@ html.rv-on .rv:not(.in){ opacity:0; transform:translateY(16px); }
 
 /* ---------- Footer wordmark ---------- */
 .fw{ position:absolute; inset:0; background:repeating-linear-gradient(180deg, var(--s1200) 0 6px, transparent 6px 9px);
-  -webkit-mask:url("svg/wordmark.svg") left center / contain no-repeat; mask:url("svg/wordmark.svg") left center / contain no-repeat; }
+  -webkit-mask:url("svg/aerchain-logo.svg") left center / contain no-repeat; mask:url("svg/aerchain-logo.svg") left center / contain no-repeat; }
 
 /* audit: mid-stone needs darker secondary text (Shark 800 fails on Shark 200) */
 .s-mid .t2, .s-mid .t3, .s-mid .eyebrow, .s-mid .micro, .s-mid .tone2, .s-mid .qa summary .micro{ color:var(--s900); }

@@ -22,7 +22,7 @@
   document.querySelectorAll('[data-ws]').forEach(function (a) { a.href = 'contact.html?topic=workshop&from=brief&' + qs; });
   var d = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
   el.innerHTML =
-    '<div class="hd"><img src="assets/svg/wordmark.svg" alt="Aerchain"><div class="meta">Spend leak summary<br>' + esc(I.name) + ' · $' + R + 'B revenue<br>' + d + '</div></div>' +
+    '<div class="hd"><img src="assets/svg/aerchain-logo.svg" alt="Aerchain"><div class="meta">Spend leak summary<br>' + esc(I.name) + ' · $' + R + 'B revenue<br>' + d + '</div></div>' +
     '<h1>Where ' + (/^[aeiou]/i.test(I.noun) ? 'an ' : 'a ') + esc(I.noun) + ' loses money, <span>and how SpendOS can help plug each leak.</span></h1>' +
     '<p class="thesis">SpendOS is the AI-native procurement platform for all spend, direct and indirect. <b>Autonomous when it can be. Human where it should be.</b></p>' +
     '<div class="kp"><div><b>' + M(B) + '</b><span>Addressable spend a year</span></div><div class="lk"><b>' + M(tot) + '</b><span>Leaking a year today</span></div><div class="ok"><b>' + M(tot - aft) + '</b><span>SpendOS can help win back a year</span></div><div><b>' + M(aft) + '</b><span>Still leaks a year with SpendOS</span></div></div>' +
