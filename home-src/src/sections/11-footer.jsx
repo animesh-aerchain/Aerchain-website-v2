@@ -17,7 +17,7 @@ const FOOTER_PROPS = {
     { title: "Company", links: "About, Careers, Contact, Book a demo" },
   ],
   wordmark: "aerchain",
-  logo: { src: asset("footer-logo.svg"), alt: "" },
+  logo: { src: asset("aerchain-logo-footer.svg"), alt: "" },
   legal: "Terms of use, Privacy policy, Cookie policy, Security policy, Cookie settings",
   social: "LinkedIn, X, YouTube",
   copyright: "© 2026 Aerchain. All rights reserved.",

@@ -20,17 +20,18 @@
 /* The picker lays out by its own width: >= 1100 px it puts subtitle | tiles | results in one row,
    which only has room for the two result cards from about 1295 px (the 1440 design gives it 1296).
    - >= 1440: container as Framer (72 px), picker 1296 wide.
-   - 1295-1439: no container padding; the picker's own 72 px is the page margin, one-row layout.
+   - 1295-1439: the picker is 1296 wide and centred, as in Framer's 1200 frame (one-row layout).
    - 768-1294: the picker is held under 1100 px so it uses its stacked layout, and the container
      padding is reduced by the picker's own 40 px so the text lines up with the page margin.
    - < 768: the picker's own 20 px is the page margin (keeps the 3-column tile grid on phones). */
 @media (min-width: 1295px) and (max-width: 1439.98px) {
-  .s-industry__inner {
-    padding-inline: 0;
+  /* Framer's 1200 frame keeps this section 1296 wide and centred (35 px each side at 1366). */
+  .container.s-industry__inner {
+    padding-inline: max(0px, calc((100% - 1296px) / 2));
   }
 }
 @media (min-width: 768px) and (max-width: 1294.98px) {
-  .s-industry__inner {
+  .container.s-industry__inner {
     padding-inline: calc(var(--pad, 72px) - 40px);
   }
   .s-industry__col {
@@ -38,7 +39,7 @@
   }
 }
 @media (max-width: 767.98px) {
-  .s-industry__inner {
+  .container.s-industry__inner {
     padding-inline: 0;
   }
 }

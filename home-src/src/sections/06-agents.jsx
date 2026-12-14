@@ -87,7 +87,8 @@ function useFittedGridHeight(ref) {
 
 export default function Agents() {
   const ref = useRef(null)
-  const gridHeight = useFittedGridHeight(ref)
+  // Framer uses gridHeight 770 at every window height; keep it exact.
+  const gridHeight = AGENTS_PROPS.gridHeight
   return (
     <section id="agents" className="s-agents" data-section="agents" data-cursor="">
       <div className="container s-agents__inner">

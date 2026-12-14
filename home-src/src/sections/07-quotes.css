@@ -15,3 +15,11 @@
   width: 100%;
   min-width: 0;
 }
+
+/* Framer's 1200 frame keeps the quotes card 1296 wide and centred (35 px each side at 1366);
+   below 1296 + 2 x 20 px it keeps a 20 px margin instead of cropping as Framer does. */
+@media (min-width: 1200px) and (max-width: 1439.98px) {
+  .container.s-quotes__inner {
+    padding-inline: max(20px, calc((100% - 1296px) / 2));
+  }
+}
