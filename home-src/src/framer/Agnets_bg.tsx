@@ -45,7 +45,7 @@ type Props = {
 
 // timing (seconds)
 const MARK = 0.5 // orange mark draws behind the stopped agent
-const RESOLVE = 2.2 // the card shows what the agent did, mark returns to grey
+const RESOLVE = 3.6 // the card shows what the agent did, mark returns to grey (PATCH: was 2.2, longer to read)
 const TRACE_FADE = 1.2 // a lane's trace fades after its agent leaves
 // lane for agent k of n: spread evenly down the frame, and dealt so agents that start
 // one after another sit far apart (never on neighbouring lanes)
