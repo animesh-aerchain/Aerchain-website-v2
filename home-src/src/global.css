@@ -52,10 +52,11 @@ body {
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  /* Framer text default */
+  /* Framer text default. Line height stays "normal": Framer only sets 1.2em on its own text
+     layers, and code components inherit the browser default (measured against the live page). */
   font-family: var(--font-inter);
   font-size: 16px;
-  line-height: 1.2;
+  line-height: normal;
 }
 
 p,

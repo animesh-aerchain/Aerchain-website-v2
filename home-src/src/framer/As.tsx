@@ -359,26 +359,15 @@ export default function CustomerQuotes(props: Props) {
                         {s.measure}
                     </span>
                 )}
-                {s.link && (
-                    <a
-                        href={s.link}
-                        style={{
-                            ...sans(14, "#FFFFFF", {
-                                fontWeight: 500,
-                                textDecoration: "none",
-                                marginTop: 8,
-                                display: "inline-flex",
-                                gap: 8,
-                                alignItems: "center",
-                            }),
-                            animation: anim("cqUp", 800, 420),
-                        }}
-                    >
-                        Read the story{" "}
-                        <span style={{ color: p.accent }}>→</span>
-                    </a>
-                )}
             </div>
+            {/* PATCH(match Framer: no visible "Read the story"; the whole photo card links to the story page instead) */}
+            {s.link && (
+                <a
+                    href={s.link}
+                    aria-label={`Read the ${s.company} story`}
+                    style={{ position: "absolute", inset: 0, zIndex: 3 }}
+                />
+            )}
         </div>
     )
 

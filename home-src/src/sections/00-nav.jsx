@@ -49,8 +49,8 @@ export default function Nav() {
     <header className={`nav${open ? " nav--open" : ""}`} data-section="nav">
       <div className="nav__inner">
         <a className="nav__logo" href="index.html" aria-label="Aerchain home">
-          <img src={asset("aerchain-mark.svg")} width="17" height="19" alt="" />
-          <span>{"Aerchain "}</span>
+          {/* The owner's Aerchain logo (same as every other page of the site), in place of Framer's mark + typed name */}
+          <img src={asset("aerchain-logo.svg")} width="113" height="16" alt="Aerchain" />
         </a>
         <nav className="nav__links" aria-label="Main">
           {LINKS.map((l) => (
