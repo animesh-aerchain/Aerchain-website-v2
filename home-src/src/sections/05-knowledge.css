@@ -1,0 +1,148 @@
+/* 05 — Knowledge Hub (tSyPOkHjL). Sticky inside A.tsx: no block-axis overflow rule on any wrapper. */
+.s-knowledge {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  background: rgb(25, 27, 29);
+  padding-top: 80px;
+  overflow-x: clip;
+}
+
+/* Inner "1440" frame ysS9tnR0j: pad 0 72 80 72, z-index 2 */
+.s-knowledge__inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 80px;
+  min-width: 0;
+}
+
+/* hlq_ixl0o: vertical, gap 80, full width */
+.s-knowledge__stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 80px;
+  width: 100%;
+  min-width: 0;
+}
+
+@media (max-width: 1199.98px) {
+  .s-knowledge {
+    padding-top: 64px;
+  }
+  .s-knowledge__inner {
+    padding-bottom: 64px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .s-knowledge {
+    padding-top: 48px;
+  }
+  .s-knowledge__inner {
+    padding-bottom: 48px;
+  }
+}
+
+/* Words rendered outside the pinned screen (short windows below 1000 px), same type as A.tsx
+   in its stacked layout: centred, Newsreader 300 (56 / 34 px under 760), Bricolage body. */
+.s-knowledge__words {
+  container-type: inline-size;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+  margin-bottom: -48px; /* hlq_ixl0o gap is 80; the pinned screen adds its own top padding */
+  -webkit-font-smoothing: antialiased;
+}
+.s-knowledge__title {
+  margin: 0;
+  font-family: Newsreader, "Times New Roman", serif;
+  font-variation-settings: "opsz" 72;
+  font-weight: 300;
+  font-size: 56px;
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+  color: #eceff3;
+  text-wrap: balance;
+}
+.s-knowledge__sub {
+  margin: 0;
+  max-width: 440px;
+  font-family: "Bricolage Grotesque", -apple-system, "SF Pro Text", system-ui, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+  color: #91979e;
+  text-wrap: pretty;
+}
+.s-knowledge__links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  max-width: 440px;
+}
+.s-knowledge__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  font-family: "Bricolage Grotesque", -apple-system, "SF Pro Text", system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  color: #eceff3;
+  text-decoration: none;
+  transition: color 300ms ease;
+}
+.s-knowledge__link svg {
+  flex: none;
+  transition: transform 400ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+@media (hover: hover) {
+  .s-knowledge__link:hover {
+    color: rgb(249, 96, 24);
+  }
+  .s-knowledge__link:hover svg {
+    transform: translateX(4px);
+  }
+}
+@container (max-width: 759.98px) {
+  .s-knowledge__title {
+    font-size: 34px;
+  }
+  .s-knowledge__sub {
+    font-size: 16px;
+  }
+  .s-knowledge__link {
+    font-size: 15px;
+  }
+}
+
+/* Split mode (760–999 px wide, short window): words left-aligned like the desktop layout,
+   inset by the pinned screen's own 40 px side padding so they line up with the caption. */
+.s-knowledge__words.is-split {
+  align-items: flex-start;
+  text-align: left;
+  gap: 22px;
+  padding-inline: 40px;
+}
+.s-knowledge__words.is-split .s-knowledge__title {
+  max-width: 720px;
+}
+.s-knowledge__words.is-split .s-knowledge__links {
+  align-items: flex-start;
+  width: 100%;
+  border-top: 1px solid rgba(197, 203, 210, 0.12);
+  padding-top: 18px;
+}

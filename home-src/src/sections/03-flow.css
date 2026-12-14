@@ -1,0 +1,48 @@
+/* 03 — Flow (g79iA7kZk). No sticky inside SpendOSFlow, so the section may clip both axes
+   (Framer: overflow clip; it also trims the wedge's -3px overhang). */
+.s-flow {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgb(238, 237, 230);
+  overflow: hidden;
+  overflow: clip;
+}
+
+/* Inner "1440" frame Uy30pRRea: pad 0 72 120 72, vertical, gap 46, z-index 2 */
+.s-flow__inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 46px;
+  padding-bottom: var(--section-pad, 120px);
+}
+
+.s-flow__comp {
+  width: 100%;
+  min-width: 0;
+}
+
+/* Wedge afW8KHvjw: absolute, left 0, bottom -3px, 170×50, z-index 1 */
+.s-flow__wedge {
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  z-index: 1;
+  display: block;
+  width: 170px;
+  height: 50px;
+  max-width: none;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+@media (max-width: 767.98px) {
+  .s-flow__wedge {
+    width: 120px;
+    height: 35px;
+  }
+}

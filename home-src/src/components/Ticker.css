@@ -1,0 +1,46 @@
+.ticker {
+  position: relative;
+  overflow: hidden;
+  overflow: clip;
+  min-width: 0;
+}
+
+.ticker__track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  animation: ticker-move var(--ticker-dur, 27s) linear infinite;
+  will-change: transform;
+}
+
+.ticker__item {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ticker__item img {
+  display: block;
+  max-width: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+@keyframes ticker-move {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(var(--ticker-shift), 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker__track {
+    animation: none;
+  }
+}

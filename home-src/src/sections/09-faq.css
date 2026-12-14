@@ -1,0 +1,28 @@
+/* 09 — FAQ (Ps3w0uswH): fill rgb(247,247,243), vertical, centred, pad 120 0.
+   The FAQ title column is position: sticky, so no block-axis overflow rule here. */
+.s-faq {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgb(247, 247, 243);
+  padding-block: var(--section-pad, 120px);
+  overflow-x: clip;
+}
+/* BrsGXJi30: vertical, gap 24 */
+.s-faq__col {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 24px;
+  width: 100%;
+  min-width: 0;
+  /* Faq.tsx stacks its own grid with @container (max-width:860px) { .fq {…} }. A container query
+     never matches the container itself, so the wrapper is the query container for that rule. */
+  container-type: inline-size;
+}
+
+/* When Faq.tsx stacks (≤860px of width), the title block must scroll with the page,
+   not stay pinned under the question list. */
+@container (max-width: 860px) {
+  .s-faq__col .fq .l { position: static; }
+}
