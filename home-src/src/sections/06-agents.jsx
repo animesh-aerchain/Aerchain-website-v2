@@ -1,7 +1,7 @@
 // 06 — Agents (Framer instance fe9oqc5NT of component Z6CCqpnJP "5th fold 2", variant uNPsMK0_e)
 // AgentGrid (N1.tsx, verbatim): on desktop a sticky intro track (100vh + introLength vh).
 // No ancestor here may set overflow hidden/auto/clip in the block axis, or the pin breaks.
-import React, { useEffect, useRef, useState } from "react"
+import React, { useRef } from "react"
 import AgentGrid from "../framer/N1.tsx"
 import "./06-agents.css"
 
@@ -54,41 +54,12 @@ export const AGENTS_PROPS = {
   dFieldBeam: "#FF5A1F",
 }
 
-// Framer's gridHeight (770) assumes a tall window: on a 900 px laptop the pinned screen
-// (100vh - navOffset) is shorter than header + grid, so the heading sits under the nav for the
-// whole pin. Keep 770 where it fits; otherwise shrink the grid (not below 460) so header and
-// grid share the pinned screen. Only the desktop grid (>= breakpoint) uses gridHeight.
 const GRID_MAX = AGENTS_PROPS.gridHeight
-const GRID_MIN = 460
-function useFittedGridHeight(ref) {
-  const [h, setH] = useState(GRID_MAX)
-  useEffect(() => {
-    const el = ref.current
-    if (!el) return
-    const fit = () => {
-      const header = el.querySelector("h2")?.parentElement
-      const headerH = header ? header.offsetHeight : 180
-      // pinned box is centred in (100vh - navOffset); keep >= 16 px clear of the ~81 px nav
-      const avail = window.innerHeight - AGENTS_PROPS.navOffset - headerH - 2 * (81 - AGENTS_PROPS.navOffset + 16)
-      setH(Math.round(Math.min(GRID_MAX, Math.max(GRID_MIN, avail))))
-    }
-    fit()
-    const ro = new ResizeObserver(fit)
-    ro.observe(el)
-    window.addEventListener("resize", fit)
-    document.fonts?.ready?.then(fit)
-    return () => {
-      ro.disconnect()
-      window.removeEventListener("resize", fit)
-    }
-  }, [ref])
-  return h
-}
 
 export default function Agents() {
   const ref = useRef(null)
-  // Framer uses gridHeight 770 at every window height; keep it exact.
-  const gridHeight = AGENTS_PROPS.gridHeight
+  // Match Framer exactly at >= 1200 px: the grid keeps its 770 px height (Framer never shrinks it).
+  const gridHeight = GRID_MAX
   return (
     <section id="agents" className="s-agents" data-section="agents" data-cursor="">
       <div className="container s-agents__inner">
