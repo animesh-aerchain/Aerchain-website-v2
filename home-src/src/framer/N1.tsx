@@ -1482,7 +1482,7 @@ export default function AgentGrid(props: Props) {
                                     a.asks && front ? t.dOrange : "transparent",
                             }}
                         />
-                        {a.asks ? "Needs you" : "Done"}
+                        {a.asks ? "Ready for your decision" : "Done for you"} {/* PATCH: friendly status */}
                     </span>
                 </div>
                 {front && (
