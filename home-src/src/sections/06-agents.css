@@ -1,0 +1,30 @@
+/* 06 — Agents (Z6CCqpnJP / uNPsMK0_e). Sticky inside N1.tsx: no block-axis overflow rule on any wrapper. */
+.s-agents {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgb(25, 27, 29);
+  padding-block: var(--section-pad, 120px);
+  overflow-x: clip;
+}
+
+/* Inner "1440" frame tMB7WdVO8: pad 0 72, start-aligned, z-index 2 */
+.s-agents__inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+}
+
+/* bnuw6nHsJ: vertical, gap 24, full width */
+.s-agents__stack {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  width: 100%;
+  min-width: 0;
+}

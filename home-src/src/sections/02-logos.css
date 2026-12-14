@@ -1,0 +1,50 @@
+/* 02 — Trusted by (Framer NBBOKUh81) */
+.logos {
+  background: rgb(238, 237, 230);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logos__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 46px;
+}
+
+.logos__row {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  height: 150px;
+  overflow: hidden;
+  overflow: clip;
+}
+
+.logos__label {
+  flex: none;
+  font-family: var(--font-brico);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.2;
+  color: #000;
+  white-space: nowrap;
+}
+
+.logos__ticker {
+  flex: 1 1 0;
+  opacity: 0.54;
+  border-radius: 10px;
+}
+
+@media (max-width: 767.98px) {
+  .logos__row {
+    height: 110px;
+    gap: 20px;
+  }
+  .logos__label {
+    font-size: 15px;
+  }
+}
