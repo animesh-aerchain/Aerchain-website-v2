@@ -1093,7 +1093,7 @@ function Cards(p: {
     const status = done
         ? "Done"
         : asking
-          ? "Needs you"
+          ? "Ready for you" // PATCH: friendly status
           : beat >= 1
             ? "Working"
             : "Ready"
@@ -1452,7 +1452,7 @@ function Cards(p: {
                                 }}
                             >
                                 <Label color={p.accent}>
-                                    {replied ? "You replied" : "Needs you"}
+                                    {replied ? "You replied" : "Waiting for your answer"} {/* PATCH: friendly status */}
                                 </Label>
                                 <span style={{ ...T.ui, color: INK }}>
                                     {v.question}

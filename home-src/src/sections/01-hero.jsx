@@ -30,12 +30,13 @@ const VIDEO = {
 }
 
 const SIGNALS = [
-  "Contract expiring in 21 days | Orbit Catering asks for +14% at renewal. | Renewal brief sent to the category lead",
-  "Consolidation opportunity spotted | Three plants buy the same bearing from four suppliers. | One RFQ drafted for all three plants",
-  "Copper down 6% this month | Two index-linked cable contracts can be repriced. | Repricing request drafted for approval",
-  "Tender stuck for 20 days | RFQ-3307 is waiting on a technical sign-off. | Engineer reminded, escalates on day 22",
-  "Invoice above contract | INV-2231 is billed 8% over the agreed rate. | Payment held, dispute ready to send",
-  "Supplier certificate lapsed | A packaging supplier's ISO 9001 certificate expired. | New orders paused, renewal requested",
+  // title | detail | done line | status while it waits | status once handled
+  "Contract expiring in 21 days | Orbit Catering asks for +14% at renewal. | Renewal brief sent to the category lead | SpendOS is ready for you | SpendOS has prepared your contract",
+  "Consolidation opportunity spotted | Three plants buy the same bearing from four suppliers. | One RFQ drafted for all three plants | SpendOS found a saving for you | Your request for quotes is ready",
+  "Copper down 6% this month | Two index-linked cable contracts can be repriced. | Repricing request drafted for approval | SpendOS found a lower price for you | New prices are ready for approval",
+  "Tender stuck for 20 days | RFQ-3307 is waiting on a technical sign-off. | Engineer reminded, escalates on day 22 | SpendOS is following up for you | SpendOS has reminded the engineer",
+  "Invoice above contract | INV-2231 is billed 8% over the agreed rate. | Payment held, dispute ready to send | SpendOS checked this invoice for you | SpendOS has held the payment for you",
+  "Supplier certificate lapsed | A packaging supplier's ISO 9001 certificate expired. | New orders paused, renewal requested | SpendOS is watching your suppliers | SpendOS has asked for a renewal",
 ].join("\n")
 const CALLOUT_FONT = '-apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", system-ui, sans-serif'
 

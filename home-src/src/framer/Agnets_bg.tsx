@@ -72,7 +72,7 @@ function parseSignals(t: string) {
         .split("\n")
         .map((l) => l.split("|").map((x) => x.trim()))
         .filter((a) => a[0])
-        .map((a) => ({ title: a[0], detail: a[1] || "", done: a[2] || "" }))
+        .map((a) => ({ title: a[0], detail: a[1] || "", done: a[2] || "", ask: a[3] || "", doneStatus: a[4] || "" })) // PATCH: optional friendly status lines (fields 4 and 5)
 }
 
 const clamp = (v: number, a: number, b: number) => Math.min(b, Math.max(a, v))
@@ -372,8 +372,8 @@ export default function AgentField(raw: Props) {
                             ? "block"
                             : "none"
                         statusRef.current!.textContent = done
-                            ? "Handled by an agent"
-                            : "Needs you"
+                            ? sg.doneStatus || "SpendOS has handled this for you" // PATCH: friendly status
+                            : sg.ask || "SpendOS is ready for you" // PATCH: friendly status
                         statusRef.current!.style.color = done
                             ? p.calloutMuted
                             : p.accentColor
@@ -538,7 +538,7 @@ export default function AgentField(raw: Props) {
                     alignItems: "flex-start",
                     gap: 10,
                     width: "max-content",
-                    maxWidth: "min(300px, calc(100% - 32px))",
+                    maxWidth: "min(360px, calc(100% - 32px))", // PATCH: room for the full-sentence status
                     boxSizing: "border-box",
                     padding: "9px 13px 10px 9px",
                     borderRadius: 14,
@@ -639,7 +639,7 @@ export default function AgentField(raw: Props) {
                                 color: props.accentColor,
                             }}
                         >
-                            Needs you
+                            SpendOS is ready for you
                         </span>
                         <span
                             style={{
