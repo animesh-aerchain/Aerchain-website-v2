@@ -7,7 +7,7 @@
   height: 826px;
   overflow: hidden;
   overflow: clip;
-  background: #0d0d0d;
+  background: #070707;
 }
 /* GTX_gRZH5: Framer box is 649.5px bottom-pinned, but the published page shows the mosaic
    over the whole 826px block (ref/sections-1440/10-cta.jpg), so it fills the section. */

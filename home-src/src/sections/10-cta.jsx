@@ -23,7 +23,8 @@ const MOSAIC_PROPS = {
   flipSpeed: 0.34,
   reveal: true,
   revealDuration: 2.2,
-  background: "#0D0D0D",
+  // Gaps between the tiles: muted from Framer's #0D0D0D at the owner's request (2026-12-14), so the grid reads quieter.
+  background: "#070707",
   emptyTile: "#1A1A18",
 }
 
