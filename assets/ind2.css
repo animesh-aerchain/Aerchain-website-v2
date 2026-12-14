@@ -98,6 +98,10 @@
 .lk-top{ font:500 var(--fs-mono)/1 var(--mono); letter-spacing:.12em; text-transform:uppercase; color:var(--s800); margin-bottom:10px; }
 .lk-card h3{ font:500 var(--fs-h3)/1.1 var(--display); letter-spacing:-.015em; margin:0 0 6px; padding-right:48px; }
 .lk-card .what{ font:400 var(--fs-body)/1.45 var(--display); color:var(--s900); margin:0 0 14px; }
+/* ground-level wording (7 Dec): where in this industry the leak shows up */
+.lk-card .what:has(+ .lk-in){ margin-bottom:6px; max-width:none; }
+.lk-card{ overflow:auto; }   /* 7 Dec: shorter screens (iPad mini landscape) scroll the pop-up instead of cutting off its foot */
+.lk-card .lk-in{ font:400 var(--fs-small)/1.45 var(--display); color:var(--s800); margin:0 0 0; max-width:none; }
 .lk-vis{ display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr); gap:28px; padding:14px 0 14px; border-top:1px solid var(--s1500); border-bottom:1px solid var(--s300); }
 .lk-mh{ margin:0 0 10px; font:400 var(--fs-small)/1.3 var(--display); color:var(--s800); display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; }
 .lk-mh b{ font:300 var(--fs-h2)/1 var(--display); letter-spacing:-.02em; color:var(--s1500); font-variant-numeric:tabular-nums; }

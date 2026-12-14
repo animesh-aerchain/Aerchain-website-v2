@@ -121,6 +121,8 @@
   document.querySelectorAll('[data-beam]').forEach(function (host) {
     var L = window.LENS, X = window.LEAKX || {}; if (!L) return;
     var ID = host.dataset.beam, I = L.hh.filter(function (i) { return i.id === ID; })[0], CF = CFG[ID] && CFG[ID].beam; if (!I || !CF) return;
+    /* ground-level wording (7 Dec): each pop-up uses this industry's own example of the leak and the fix (assets/leak-ground-<id>.js); falls back to the general wording */
+    var G = (window.LEAKG || {})[ID] || {};
     var CAP = L.cap, Y = L.yh, V = L.vh, R = 10, B = R * I.spendShare, open = null, filt = null, active = null;
     var cats = CF.order.map(function (n) { return I.categories.filter(function (c) { return c.name === n; })[0]; }).filter(Boolean);
     var short = {}; CF.order.forEach(function (n, i) { short[n] = CF.short[i]; });
@@ -255,13 +257,15 @@
     document.body.appendChild(P); var lastFocus = null;
     function pop(j) {
       var md = model(), d = md.byCat[cats[open].name], r = d.rows[j], y = Y[r.id], cp = CAP[r.id], x = X[r.id] || ['', [], [], [], ''];
+      var g = (G[d.c.name] || {})[r.id], subs = g ? g.subs : [];
+      var seen = subs.length ? '<p class="lk-in">Where you see it: ' + esc(subs.length > 1 ? subs.slice(0, -1).join(', ') + ' and ' + subs[subs.length - 1] : subs[0]) + '.</p>' : '';
       var ST = window.LEAKSTAGES || [], at = (window.LEAKAT || {})[r.id] || [5, 5], back = r.today - r.after, pct = Math.round(back / r.today * 100);
       var proc = ST.map(function (s, i) { var c = (i === at[0] ? ' lk' : '') + (i === at[1] ? ' fx' : ''); return '<li class="' + c.trim() + '"><i></i><span>' + s + '</span></li>'; }).join('');
       var cap = at[1] < at[0] ? 'SpendOS steps in at <b>' + ST[at[1]] + '</b>, before the money leaves at <b>' + ST[at[0]] + '</b>.' : 'SpendOS checks it at <b>' + ST[at[1]] + '</b>, before the money is gone.';
       var opts = x[1].map(function (o, k) { return '<button type="button" role="radio" aria-checked="' + (k === 0) + '" data-o="' + k + '"><i>' + (k + 1) + '</i>' + esc(o[0]) + '</button>'; }).join('');
       P.innerHTML = '<div class="lk-card"><button class="lk-x" type="button" aria-label="Close">×</button>' +
         '<div class="lk-top">' + esc(short[d.c.name]) + ' · leak ' + (j + 1) + ' of ' + d.rows.length + '</div>' +
-        '<h3 id="lk-h">' + esc(y.label) + '</h3><p class="what">' + esc(y.what) + '</p>' +
+        '<h3 id="lk-h">' + esc(y.label) + '</h3><p class="what">' + esc(g ? g.leak : y.what) + '</p>' + seen +
         '<div class="lk-vis">' +
           '<div class="lk-money"><p class="lk-mh"><b>' + M(r.today) + '</b> lost a year today, for a company with $' + R + 'B revenue</p>' +
             '<div class="lk-bar" role="img" aria-label="' + M(back) + ' of ' + M(r.today) + ' can be won back with SpendOS"><i class="bk" style="width:' + pct + '%"></i><i class="rm"></i></div>' +
@@ -271,7 +275,7 @@
         '</div>' +
         '<div class="lk-how"><div class="lk-flow">' +
           '<div class="kh"><b>Knowledge Hub</b><em>What it already knows</em><ul>' + x[3].map(function (k) { return '<li>' + esc(k) + '</li>'; }).join('') + '</ul></div>' +
-          '<div class="lk-s fr"><span class="ax-tag">Freedom</span><em class="ax-ico-a">What agents do</em><p>' + esc(cp.does) + '</p></div>' +
+          '<div class="lk-s fr"><span class="ax-tag">Freedom</span><em class="ax-ico-a">What agents do</em><p>' + esc(g ? g.how : cp.does) + '</p></div>' +
           '<div class="lk-s jd"><span class="ax-tag">Judgment</span><em class="ax-ico-p">What you decide, with each option modeled</em><p class="q">' + esc(x[0]) + '</p><div class="op" role="radiogroup" aria-label="Options">' + opts + '</div><p class="cons">' + esc((x[1][0] || ['', ''])[1]) + '</p><p class="ck">' + esc(checked(x[2])) + '</p></div>' +
           '<div class="lk-s fo"><span class="ax-tag">Foresight</span><em class="ax-ico-a">What it will watch next. Foresight is rolling out to customers.</em><p>' + esc(x[4]) + '</p></div>' +
         '</div><div class="lk-loop"><span>Every decision and its outcome go back into the Knowledge Hub, so the next one starts better informed.</span></div></div>' +
