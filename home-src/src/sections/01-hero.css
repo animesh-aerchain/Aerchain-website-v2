@@ -115,6 +115,7 @@
   letter-spacing: 0;
   color: #fff;
   white-space: pre-wrap;
+  text-shadow: 0 1px 28px rgba(0, 0, 0, 0.35);
 }
 
 /* Framer's H1 starts with an empty line ("\nThe AI-native…") */
@@ -133,7 +134,7 @@
   flex: none;
   align-self: stretch;
   width: 4px;
-  background: rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.62);
 }
 
 .hero-serif__sub {
@@ -144,6 +145,7 @@
   font-size: 32px;
   line-height: 1.2;
   color: #fff;
+  text-shadow: 0 1px 24px rgba(0, 0, 0, 0.35);
 }
 
 .hero-serif__sub span {
@@ -151,7 +153,7 @@
 }
 
 .hero-serif__sub .hero-serif__sub2 {
-  color: rgba(255, 255, 255, 0.73);
+  color: rgba(255, 255, 255, 0.86);
 }
 
 /* ---------- button (component tbSwaBbMd) ---------- */

@@ -30,21 +30,21 @@ const VIDEO = {
 }
 
 const SIGNALS = [
-  // title | detail | done line | status while it waits | status once handled
-  "Contract expiring in 21 days | Orbit Catering asks for +14% at renewal. | Renewal brief sent to the category lead | SpendOS is ready for you | SpendOS has prepared your contract",
-  "Consolidation opportunity spotted | Three plants buy the same bearing from four suppliers. | One RFQ drafted for all three plants | SpendOS found a saving for you | Your request for quotes is ready",
-  "Copper down 6% this month | Two index-linked cable contracts can be repriced. | Repricing request drafted for approval | SpendOS found a lower price for you | New prices are ready for approval",
-  "Tender stuck for 20 days | RFQ-3307 is waiting on a technical sign-off. | Engineer reminded, escalates on day 22 | SpendOS is following up for you | SpendOS has reminded the engineer",
-  "Invoice above contract | INV-2231 is billed 8% over the agreed rate. | Payment held, dispute ready to send | SpendOS checked this invoice for you | SpendOS has held the payment for you",
-  "Supplier certificate lapsed | A packaging supplier's ISO 9001 certificate expired. | New orders paused, renewal requested | SpendOS is watching your suppliers | SpendOS has asked for a renewal",
+  // title | detail | done line | status while it waits | status once handled (kept short to read in time)
+  "Contract renews in 21 days | The supplier asks for 14% more. | Brief sent to your category lead | SpendOS is ready for you | SpendOS has prepared your contract",
+  "Three plants buy the same part | They use four different suppliers. | One request for quotes covers all three | SpendOS found a saving | Your request for quotes is ready",
+  "Copper fell 6% this month | Two cable contracts can be repriced. | The new prices wait for your approval | SpendOS found a lower price | New prices are ready for you",
+  "A tender has waited 20 days | It needs a technical sign-off. | The engineer has been reminded | SpendOS is following up | SpendOS has sent a reminder",
+  "An invoice is 8% over contract | INV-2231 is above the agreed rate. | Payment is held until it is fixed | SpendOS checked this invoice | SpendOS has held the payment",
+  "A supplier certificate expired | Their ISO 9001 certificate has lapsed. | New orders wait for the renewal | SpendOS is watching your suppliers | SpendOS has asked for a renewal",
 ].join("\n")
 const CALLOUT_FONT = '-apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", system-ui, sans-serif'
 
 // qjUMVqqNQ (Agnets_bg.tsx) on the >= 1440 variant
 const FIELD_DESKTOP = {
-  strokeWidth: 6, gap: 3, agents: 12, stopEvery: 3, focusX: 72, loop: 18, stopHold: 3.2, markLength: 72,
+  strokeWidth: 6, gap: 3, agents: 12, stopEvery: 5, focusX: 72, loop: 32, stopHold: 4.5, markLength: 72,
   previewInEditor: false, intro: false, introTime: 2.4, blinds: true, blindsBlur: 7,
-  blindsTint: "rgba(41,41,41,0.22)", showLabels: true, calloutOpacity: 0.75, calloutBand: 30,
+  blindsTint: "rgba(41,41,41,0.22)", showLabels: true, calloutOpacity: 0.62, calloutBand: 30,
   signals: SIGNALS, calloutFont: CALLOUT_FONT, calloutBg: "rgba(30,30,28,0.22)",
   calloutText: "rgba(255,255,255,0.86)", calloutMuted: "rgba(255,255,255,0.5)", background: "rgba(0,0,0,0)",
   lineColor: "#F0EEE9", traceColor: "rgba(222, 219, 211, 0.14)", agentColor: "#AFACA2", accentColor: "#FF5A1F",
@@ -52,7 +52,7 @@ const FIELD_DESKTOP = {
 
 // KzkkgJDCm (Line_1.tsx) on the 1200 variant
 const FIELD_1200 = {
-  strokeWidth: 6, gap: 3, agents: 9, stopEvery: 2, focusX: 74, loop: 18, stopHold: 3.2, markLength: 72,
+  strokeWidth: 6, gap: 3, agents: 9, stopEvery: 4, focusX: 74, loop: 32, stopHold: 4.5, markLength: 72,
   previewInEditor: true, intro: false, introTime: 2.4, blinds: true, blindsBlur: 7,
   blindsTint: "rgba(41,41,41,0.22)", showLabels: true, signals: SIGNALS, calloutFont: CALLOUT_FONT,
   calloutBg: "rgba(18, 18, 18, 0.38)", calloutText: "#FFFFFF", calloutMuted: "rgba(255,255,255,0.62)",
@@ -63,7 +63,7 @@ const FIELD_1200 = {
 // KzkkgJDCm (Line_1.tsx) on the small variant: opaque black, covers the video
 const FIELD_SMALL = {
   ...FIELD_1200,
-  strokeWidth: 12, gap: 6, agents: 11, stopEvery: 3, focusX: 60,
+  strokeWidth: 12, gap: 6, agents: 11, stopEvery: 5, focusX: 60,
   calloutBg: "rgba(30,30,28,0.38)", background: "rgb(0, 0, 0)", lineColor: "#F0EEE9",
   traceColor: "rgba(255, 255, 255, 0.1)",
 }
